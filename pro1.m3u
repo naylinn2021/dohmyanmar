@@ -1,13 +1,13 @@
 #EXTM3U
 # ===== SOURCE 2 =====
-#EXTINF:-1 group-title="EVENT 021/NOVEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", 9:30 PM မန်ချက်စတာ vs ဘရန့်ဖို့ဒ်
-https://pull.fmp.live/live/live_63689_lud.m3u8?auth_key=1795886100-0-0-16db187a51337425069a80a69ee82717|referer=https://m.fmp.live/
+#EXTINF:-1 group-title="EVENT 021/NOVEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", အာဆင်နယ် vs မန်စီးတီး
+https://pull.fmp.live/live/live_64000_lud.m3u8?auth_key=1795980990-0-0-88fbe5a2a361c512e531db1cd1567f6f|referer=https://m.fmp.live/
 
 #EXTINF:-1 group-title="EVENT 021/NOVEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", 9:30 PM မန်ချက်စတာ vs ဘရန့်ဖို့ဒ်
-https://live05.wecile.app/live/33982309.m3u8?_t=1795877891902|Referer=https://cakhiatvxbc.cc/
+#https://live05.wecile.app/live/33982309.m3u8?_t=1795877891902|Referer=https://cakhiatvxbc.cc/
 
 #EXTINF:-1 group-title="EVENT 021/NOVEMBER/2026" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", 9:30 PM မန်ချက်စတာ vs ဘရန့်ဖို့ဒ်
-https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8|Referer=https://socolivezbn.tv/
+#https://live2.streamhaulcdn.com/livecdn/channel-5.m3u8|Referer=https://socolivezbn.tv/
 
 #EXTINF:-1 tvg-logo="https://iili.io/FtSMHX9.jpg" group-title="EVENT",[ Belum Mulai ] 7:30PM WIB Real Betis vs Rayo Vallecano | Spanish La Liga  TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; SM-S908U) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.0.0 Mobile Safari/537.36
