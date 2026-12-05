@@ -235,6 +235,10 @@ https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/o2vy4a
 #EXTINF:-1 tvg-id="VIX TUDN" tvg-logo="https://www.freepreview.tv/wp-content/uploads/2022/07/ViX_Logo.png" group-title="2.SPORTS",VIX TUDN 🇲🇽
 https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/mitr07scim/out/v1/4fb1073240a549479fd2f343e6cad4ba/cenc.mpd|drmScheme=clearkey&drmLicense=cb308ff4c4ec835baa2956212507de52:aa45e839f15058df50342ace8d040a48
 
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?w=1280&h=720&fit=contain&cbg=ffffff&url=" group-title="Liga Volly Korea",SBS SPORTS
+http://mnet.x10.mx/koreaiptv/gorealra.php/.m3u8?channelPath=sbsespnpc&streamName=sbsespn2
+
+
 
 
 ############## NEWS #################
