@@ -1,15 +1,15 @@
 #EXTM3U
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", Dec5 7:00PM ချဲလ်ဆီး vs လီဗာပူးလ်
-https://pull.fmp.live/live/live_64571_lud.m3u8?auth_key=1796483569-0-0-e2f30db022d2e328bc9967ad4fa7031c|referer=https://m.fmp.live/
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", Dec5 9:30PM အက်စတွန်ဗီလာ vs ခရစ်စတယ်ပဲလေ့စ်
+https://live05.wecile.app/live/78905744.m3u8?_t=1796482147956|Referer=https://cakhiargc.cc/
+
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s",Dec5 9:30PM Leeds vs Ipswich
+https://live05.wecile.app/live/07808742.m3u8?_t=1796482338957|Referer=https://cakhiargc.cc/
+
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", Dec5 9:30PM AFC Bourne vs Hull City
+https://live05.wecile.app/live/07428422.m3u8?_t=1796482476231|Referer=https://cakhiargc.cc/
 
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s",Dec5 7:00PM ချဲလ်ဆီး vs လီဗာပူးလ်
-http://193.47.62.59/hls/HH6666Xa.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", Dec5 7:00PM ချဲလ်ဆီး vs လီဗာပူးလ်
-https://tvsen5.aynaott.com/asdfadsf/tracks-v1/mono.ts.m3u8|Referer=https://durbarsportz.pages.dev/ 
-
-#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s",Dec5 7:00PM ချဲလ်ဆီး vs လီဗာပူးလ်
-https://live05.wecile.app/live/33982309.m3u8?_t=1796472661429|Referer=https://cakhiargc.cc/
+#https://live05.wecile.app/live/33982309.m3u8?_t=1796472661429|Referer=https://cakhiargc.cc/
 
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s",Dec5 9:30PM Manchester vs Coventry City
 https://pull.fmp.live/live/live_64000_lud.m3u8?auth_key=1795980990-0-0-88fbe5a2a361c512e531db1cd1567f6f|referer=https://m.fmp.live/
