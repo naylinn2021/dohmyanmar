@@ -5,6 +5,9 @@ https://pull.fmp.live/live/live_64000_lud.m3u8?auth_key=1795980990-0-0-88fbe5a2a
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s",Dec5 7:00PM ချဲလ်ဆီး vs လီဗာပူးလ်
 http://193.47.62.55/hls/F999A.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 
+#EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s", Dec5 7:00PM ချဲလ်ဆီး vs လီဗာပူးလ်
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/y3mtc7phj2/out/v1/a48ab8dfd51c4d1f9a08774b3cd4c49e/cenc.mpd|drmScheme=clearkey&drmLicense=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681
+
 #EXTINF:-1 group-title="LIVE EVENT" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDy5HPuJNTcie0NRECtnO-fpoCoWYuykqNUJwX6uBuA&s",Dec5 9:30PM Manchester vs Coventry City
 https://pull.fmp.live/live/live_64000_lud.m3u8?auth_key=1795980990-0-0-88fbe5a2a361c512e531db1cd1567f6f|referer=https://m.fmp.live/
 
