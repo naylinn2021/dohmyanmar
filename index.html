@@ -7,33 +7,70 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#090b12;color:#fff;font-family:Arial,sans-serif}
-.header{height:125px;background:#10182b;border-bottom:1px solid #252e42;display:flex;align-items:center;padding:20px 28px;gap:25px}
-.back{width:85px;height:85px;border:4px solid #00b9d8;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:42px;color:white;flex-shrink:0;cursor:pointer}
-.header h1{color:#00b9d8;font-size:35px;font-weight:500}
-.count{margin-left:auto;color:#78849a;font-size:23px}
-.container{padding:38px}
-.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.card{background:#1c2539;border:1px solid #303a50;border-radius:43px;min-height:255px;padding:28px;cursor:pointer;transition:.2s}
-.card:active{transform:scale(.98);background:#26334c}
-.league{display:flex;align-items:center;gap:12px;color:#5597ff;font-size:20px;font-weight:600}
-.league img{width:32px;height:32px;object-fit:contain}
-.status{margin-left:auto;font-size:15px;color:#7e899e;font-weight:normal}
-.teams{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;text-align:center;margin-top:28px}
-.team img{width:75px;height:75px;object-fit:contain}
-.team-name{margin-top:12px;font-size:19px;font-weight:500;min-height:38px;display:flex;justify-content:center;align-items:center}
-.time{text-align:center}
-.day{color:#27c875;font-size:19px;margin-bottom:8px}
-.hour{font-size:27px;color:white;font-weight:600}
-.loading,.error,.empty{text-align:center;padding:45px 15px;color:#8995aa;font-size:18px}
+.header{
+  min-height:62px;background:#10182b;border-bottom:1px solid #252e42;
+  display:flex;align-items:center;padding:8px 14px;gap:12px
+}
+.back{
+  width:38px;height:38px;border:2px solid #00b9d8;border-radius:50%;
+  display:flex;justify-content:center;align-items:center;
+  font-size:25px;line-height:1;color:white;flex-shrink:0;cursor:pointer
+}
+.header h1{color:#00b9d8;font-size:clamp(16px,2.2vw,21px);font-weight:600}
+.count{margin-left:auto;color:#78849a;font-size:12px;white-space:nowrap}
+.container{padding:12px}
+.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{
+  background:#1c2539;border:1px solid #303a50;border-radius:17px;
+  min-height:142px;padding:12px;cursor:pointer;transition:transform .15s,background .15s
+}
+.card:active{transform:scale(.985);background:#26334c}
+.league{display:flex;align-items:center;gap:7px;color:#5597ff;font-size:12px;font-weight:600;min-width:0}
+.league img{width:21px;height:21px;object-fit:contain;flex-shrink:0}
+.league span:nth-child(2){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.status{margin-left:auto;font-size:10px;color:#7e899e;font-weight:normal;white-space:nowrap}
+.teams{display:grid;grid-template-columns:minmax(0,1fr) 66px minmax(0,1fr);align-items:center;text-align:center;margin-top:13px;gap:4px}
+.team img{width:42px;height:42px;object-fit:contain}
+.team-name{
+  margin-top:5px;font-size:11px;font-weight:500;min-height:26px;
+  display:flex;justify-content:center;align-items:center;line-height:1.2;
+  overflow-wrap:anywhere
+}
+.time{text-align:center;min-width:0}
+.day{color:#27c875;font-size:11px;margin-bottom:5px;font-weight:600}
+.hour{font-size:15px;color:white;font-weight:600;white-space:nowrap}
+.loading,.error,.empty{text-align:center;padding:30px 12px;color:#8995aa;font-size:14px}
 .live{color:#ff4444;font-weight:bold}
-button{border:0;border-radius:10px;background:#00b9d8;color:#07111e;padding:10px 20px;font-weight:bold;margin-top:15px}
-@media(max-width:700px){
-.header{height:85px;padding:12px;gap:12px}.back{width:55px;height:55px;font-size:30px;border-width:3px}
-.header h1{font-size:21px}.count{font-size:14px}.container{padding:12px}
-.matches{grid-template-columns:1fr;gap:15px}.card{min-height:190px;padding:18px;border-radius:25px}
-.league{font-size:15px}.league img{width:27px;height:27px}.teams{margin-top:18px}
-.team img{width:55px;height:55px}.team-name{font-size:13px;margin-top:8px}
-.day{font-size:14px}.hour{font-size:20px}
+button{border:0;border-radius:8px;background:#00b9d8;color:#07111e;padding:7px 13px;font-size:12px;font-weight:bold;margin-top:10px}
+@media(max-width:600px){
+  .header{min-height:54px;padding:7px 10px;gap:9px}
+  .back{width:34px;height:34px;font-size:22px}
+  .header h1{font-size:17px}
+  .count{font-size:11px}
+  .container{padding:8px}
+  .matches{grid-template-columns:1fr;gap:9px}
+  .card{min-height:118px;padding:10px 11px;border-radius:14px}
+  .league{font-size:11px;gap:6px}
+  .league img{width:19px;height:19px}
+  .status{font-size:9px}
+  .teams{grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr);margin-top:9px;gap:3px}
+  .team img{width:35px;height:35px}
+  .team-name{font-size:10px;margin-top:3px;min-height:22px}
+  .day{font-size:10px;margin-bottom:4px}
+  .hour{font-size:14px}
+  .loading,.error,.empty{padding:24px 10px;font-size:13px}
+}
+@media(min-width:601px) and (max-width:900px){
+  .matches{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .container{padding:10px}
+  .card{padding:10px;min-height:130px}
+  .team img{width:38px;height:38px}
+  .team-name{font-size:10px}
+  .hour{font-size:14px}
+}
+@media(min-width:1200px){
+  .matches{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .container{padding:16px}
 }
 </style>
 </head>
@@ -89,10 +126,6 @@ function getStream(match){
   return match.defaultLink||"";
 }
 
-/*
-  Match card ကိုနှိပ်တဲ့အခါ player.html ကိုသွားပြီး
-  ရွေးထားတဲ့ပွဲရဲ့ Stream URL ကို src parameter နဲ့ ပို့ပေးမယ်။
-*/
 function openPlayer(url){
   if(!url){
     alert("ဒီပွဲစဉ်အတွက် Stream URL မရရှိသေးပါ။");
@@ -110,7 +143,6 @@ function openPlayer(url){
   window.location.href=target;
 }
 
-// Always display match dates and times in Myanmar Time (UTC+06:30).
 const MYANMAR_TZ="Asia/Yangon";
 
 function getMyanmarDateKey(date){
@@ -143,9 +175,6 @@ function getDay(match){
 
   const date=new Date(Number(match.matchTime)*1000);
   const todayKey=getMyanmarDateKey(new Date());
-
-  // Calculate tomorrow using calendar-date arithmetic,
-  // independent of the device timezone.
   const todayParts=todayKey.split("-").map(Number);
 
   const tomorrowDate=new Date(Date.UTC(
@@ -157,13 +186,8 @@ function getDay(match){
   const tomorrowKey=tomorrowDate.toISOString().slice(0,10);
   const matchKey=getMyanmarDateKey(date);
 
-  if(matchKey===todayKey){
-    return "TODAY";
-  }
-
-  if(matchKey===tomorrowKey){
-    return "TOMORROW";
-  }
+  if(matchKey===todayKey)return "TODAY";
+  if(matchKey===tomorrowKey)return "TOMORROW";
 
   return new Intl.DateTimeFormat("en-US",{
     timeZone:MYANMAR_TZ,
@@ -173,13 +197,8 @@ function getDay(match){
 }
 
 function getTime(match){
-  if(String(match.matchStatus).toLowerCase()==="live"){
-    return "LIVE";
-  }
-
-  if(!match.matchTime){
-    return "--:--";
-  }
+  if(String(match.matchStatus).toLowerCase()==="live")return "LIVE";
+  if(!match.matchTime)return "--:--";
 
   return new Intl.DateTimeFormat("en-US",{
     timeZone:MYANMAR_TZ,
@@ -191,9 +210,7 @@ function getTime(match){
 
 function renderMatches(){
   const box=document.getElementById("matches");
-
-  document.getElementById("count").textContent=
-    allMatches.length+" items";
+  document.getElementById("count").textContent=allMatches.length+" items";
 
   if(!allMatches.length){
     box.innerHTML='<div class="empty">No Matches Available</div>';
@@ -208,38 +225,22 @@ function renderMatches(){
 
     return `<div class="card" onclick="playMatch(${index})">
       <div class="league">
-        <img src="${escapeHTML(league.logo||"")}"
-             onerror="this.style.display='none'">
+        <img src="${escapeHTML(league.logo||"")}" onerror="this.style.display='none'">
         <span>${escapeHTML(league.name||"FOOTBALL")}</span>
-        <span class="status ${live?"live":""}">
-          ${live?"LIVE":"UPCOMING"}
-        </span>
+        <span class="status ${live?"live":""}">${live?"LIVE":"UPCOMING"}</span>
       </div>
-
       <div class="teams">
         <div class="team">
-          <img src="${escapeHTML(home.logo||"")}"
-               onerror="this.style.visibility='hidden'">
-          <div class="team-name">
-            ${escapeHTML(home.name||"HOME")}
-          </div>
+          <img src="${escapeHTML(home.logo||"")}" onerror="this.style.visibility='hidden'">
+          <div class="team-name">${escapeHTML(home.name||"HOME")}</div>
         </div>
-
         <div class="time">
-          <div class="day" style="${live?"color:#ff4444":""}">
-            ${escapeHTML(getDay(m))}
-          </div>
-          <div class="hour">
-            ${escapeHTML(getTime(m))}
-          </div>
+          <div class="day" style="${live?"color:#ff4444":""}">${escapeHTML(getDay(m))}</div>
+          <div class="hour">${escapeHTML(getTime(m))}</div>
         </div>
-
         <div class="team">
-          <img src="${escapeHTML(away.logo||"")}"
-               onerror="this.style.visibility='hidden'">
-          <div class="team-name">
-            ${escapeHTML(away.name||"AWAY")}
-          </div>
+          <img src="${escapeHTML(away.logo||"")}" onerror="this.style.visibility='hidden'">
+          <div class="team-name">${escapeHTML(away.name||"AWAY")}</div>
         </div>
       </div>
     </div>`;
@@ -255,29 +256,18 @@ async function loadMatches(){
 
   try{
     const response=await fetch(API,{cache:"no-store"});
-
-    if(!response.ok){
-      throw new Error("API connection failed: HTTP "+response.status);
-    }
+    if(!response.ok)throw new Error("API connection failed: HTTP "+response.status);
 
     const result=await response.json();
-
-    if(!result.data){
-      throw new Error("API response did not contain match data.");
-    }
+    if(!result.data)throw new Error("API response did not contain match data.");
 
     const data=result.data;
-
-    allMatches=Array.isArray(data)
-      ? data
-      : Object.values(data);
-
+    allMatches=Array.isArray(data)?data:Object.values(data);
     allMatches.sort((a,b)=>
       (Number(a.matchTime)||0)-(Number(b.matchTime)||0)
     );
 
     renderMatches();
-
   }catch(error){
     box.innerHTML=`
       <div class="error">
@@ -292,4 +282,8 @@ loadMatches();
 setInterval(loadMatches,60000);
 </script>
 </body>
-</html>
+</html>'''
+
+path = Path("/mnt/data/index_compact.html")
+path.write_text(html, encoding="utf-8")
+print(f"Created: {path}")
