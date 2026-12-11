@@ -43,157 +43,251 @@ button{border:0;border-radius:10px;background:#00b9d8;color:#07111e;padding:10px
   <h1>HOT MATCHES</h1>
   <div class="count" id="count">0 items</div>
 </header>
-<main class="container"><div class="matches" id="matches"><div class="loading">Loading Matches...</div></div></main>
+
+<main class="container">
+  <div class="matches" id="matches">
+    <div class="loading">Loading Matches...</div>
+  </div>
+</main>
+
 <script>
 const API="https://gavangtv-api.adviceme.io/api/v1/matches?webType=gavang";
+const PLAYER_PAGE="https://dohmyanmar.vercel.app/player.html";
 let allMatches=[];
 
 function escapeHTML(value){
-  return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  return String(value??"").replace(/[&<>"']/g,c=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  }[c]));
 }
+
 function getStream(match){
   const anchors=match.anchorAppointmentVoList||[];
+
   for(const anchor of anchors){
     const urls=anchor.streamUrls||[];
+
     const found=urls.find(item=>{
-      const url=typeof item==="string"?item:(item.url||item.playUrl||"");
+      const url=typeof item==="string"
+        ? item
+        : (item.url||item.playUrl||"");
+
       return /\.(m3u8|mpd|ts|flv)(\?|$)/i.test(url);
     });
-    if(found)return typeof found==="string"?found:(found.url||found.playUrl||"");
+
+    if(found){
+      return typeof found==="string"
+        ? found
+        : (found.url||found.playUrl||"");
+    }
   }
+
   return match.defaultLink||"";
 }
+
+/*
+  Match card ကိုနှိပ်တဲ့အခါ player.html ကိုသွားပြီး
+  ရွေးထားတဲ့ပွဲရဲ့ Stream URL ကို src parameter နဲ့ ပို့ပေးမယ်။
+*/
 function openPlayer(url){
   if(!url){
     alert("ဒီပွဲစဉ်အတွက် Stream URL မရရှိသေးပါ။");
     return;
   }
 
-  // Open Android's app chooser instead of forcing one package.
-  // This lets the user select Network Stream Player if it accepts video intents.
-  const cleanUrl = String(url).trim();
+  const cleanUrl=String(url).trim();
 
   if(!/^https?:\/\//i.test(cleanUrl)){
     alert("Stream URL ပုံစံ မမှန်ပါ။");
     return;
   }
 
-  const scheme = cleanUrl.toLowerCase().startsWith("https://")
-    ? "https"
-    : "http";
-
-  const intentUrl =
-    "intent://" +
-    cleanUrl.replace(/^https?:\/\//i, "") +
-    "#Intent;" +
-    "scheme=" + scheme + ";" +
-    "action=android.intent.action.VIEW;" +
-    "type=video%2F*;" +
-    "end";
-
-  window.location.href = intentUrl;
+  const target=PLAYER_PAGE+"?src="+encodeURIComponent(cleanUrl);
+  window.location.href=target;
 }
+
 // Always display match dates and times in Myanmar Time (UTC+06:30).
-const MYANMAR_TZ = "Asia/Yangon";
+const MYANMAR_TZ="Asia/Yangon";
 
 function getMyanmarDateKey(date){
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: MYANMAR_TZ,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit"
+  const parts=new Intl.DateTimeFormat("en-CA",{
+    timeZone:MYANMAR_TZ,
+    year:"numeric",
+    month:"2-digit",
+    day:"2-digit"
   }).formatToParts(date);
 
-  const values = {};
-  parts.forEach(part => {
-    if(part.type !== "literal") values[part.type] = part.value;
+  const values={};
+
+  parts.forEach(part=>{
+    if(part.type!=="literal"){
+      values[part.type]=part.value;
+    }
   });
 
-  return values.year + "-" + values.month + "-" + values.day;
+  return values.year+"-"+values.month+"-"+values.day;
 }
 
 function getDay(match){
-  if(String(match.matchStatus).toLowerCase()==="live")return "LIVE NOW";
-  if(!match.matchTime)return "UPCOMING";
+  if(String(match.matchStatus).toLowerCase()==="live"){
+    return "LIVE NOW";
+  }
 
-  const date = new Date(Number(match.matchTime)*1000);
-  const todayKey = getMyanmarDateKey(new Date());
+  if(!match.matchTime){
+    return "UPCOMING";
+  }
 
-  // Calculate tomorrow using calendar-date arithmetic, independent of device timezone.
-  const todayParts = todayKey.split("-").map(Number);
-  const tomorrowDate = new Date(Date.UTC(
-    todayParts[0], todayParts[1]-1, todayParts[2] + 1
+  const date=new Date(Number(match.matchTime)*1000);
+  const todayKey=getMyanmarDateKey(new Date());
+
+  // Calculate tomorrow using calendar-date arithmetic,
+  // independent of the device timezone.
+  const todayParts=todayKey.split("-").map(Number);
+
+  const tomorrowDate=new Date(Date.UTC(
+    todayParts[0],
+    todayParts[1]-1,
+    todayParts[2]+1
   ));
-  const tomorrowKey = tomorrowDate.toISOString().slice(0,10);
-  const matchKey = getMyanmarDateKey(date);
 
-  if(matchKey === todayKey)return "TODAY";
-  if(matchKey === tomorrowKey)return "TOMORROW";
+  const tomorrowKey=tomorrowDate.toISOString().slice(0,10);
+  const matchKey=getMyanmarDateKey(date);
 
-  return new Intl.DateTimeFormat("en-US", {
-    timeZone: MYANMAR_TZ,
-    day: "2-digit",
-    month: "short"
+  if(matchKey===todayKey){
+    return "TODAY";
+  }
+
+  if(matchKey===tomorrowKey){
+    return "TOMORROW";
+  }
+
+  return new Intl.DateTimeFormat("en-US",{
+    timeZone:MYANMAR_TZ,
+    day:"2-digit",
+    month:"short"
   }).format(date).toUpperCase();
 }
 
 function getTime(match){
-  if(String(match.matchStatus).toLowerCase()==="live")return "LIVE";
-  if(!match.matchTime)return "--:--";
+  if(String(match.matchStatus).toLowerCase()==="live"){
+    return "LIVE";
+  }
 
-  return new Intl.DateTimeFormat("en-US", {
-    timeZone: MYANMAR_TZ,
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: true
+  if(!match.matchTime){
+    return "--:--";
+  }
+
+  return new Intl.DateTimeFormat("en-US",{
+    timeZone:MYANMAR_TZ,
+    hour:"2-digit",
+    minute:"2-digit",
+    hour12:true
   }).format(new Date(Number(match.matchTime)*1000));
 }
+
 function renderMatches(){
   const box=document.getElementById("matches");
-  document.getElementById("count").textContent=allMatches.length+" items";
-  if(!allMatches.length){box.innerHTML='<div class="empty">No Matches Available</div>';return;}
+
+  document.getElementById("count").textContent=
+    allMatches.length+" items";
+
+  if(!allMatches.length){
+    box.innerHTML='<div class="empty">No Matches Available</div>';
+    return;
+  }
+
   box.innerHTML=allMatches.map((m,index)=>{
-    const home=m.homeTeam||{},away=m.awayTeam||{},league=m.competition||{};
+    const home=m.homeTeam||{};
+    const away=m.awayTeam||{};
+    const league=m.competition||{};
     const live=String(m.matchStatus).toLowerCase()==="live";
+
     return `<div class="card" onclick="playMatch(${index})">
       <div class="league">
-        <img src="${escapeHTML(league.logo||"")}" onerror="this.style.display='none'">
+        <img src="${escapeHTML(league.logo||"")}"
+             onerror="this.style.display='none'">
         <span>${escapeHTML(league.name||"FOOTBALL")}</span>
-        <span class="status ${live?"live":""}">${live?"LIVE":"UPCOMING"}</span>
+        <span class="status ${live?"live":""}">
+          ${live?"LIVE":"UPCOMING"}
+        </span>
       </div>
+
       <div class="teams">
         <div class="team">
-          <img src="${escapeHTML(home.logo||"")}" onerror="this.style.visibility='hidden'">
-          <div class="team-name">${escapeHTML(home.name||"HOME")}</div>
+          <img src="${escapeHTML(home.logo||"")}"
+               onerror="this.style.visibility='hidden'">
+          <div class="team-name">
+            ${escapeHTML(home.name||"HOME")}
+          </div>
         </div>
+
         <div class="time">
-          <div class="day" style="${live?"color:#ff4444":""}">${escapeHTML(getDay(m))}</div>
-          <div class="hour">${escapeHTML(getTime(m))}</div>
+          <div class="day" style="${live?"color:#ff4444":""}">
+            ${escapeHTML(getDay(m))}
+          </div>
+          <div class="hour">
+            ${escapeHTML(getTime(m))}
+          </div>
         </div>
+
         <div class="team">
-          <img src="${escapeHTML(away.logo||"")}" onerror="this.style.visibility='hidden'">
-          <div class="team-name">${escapeHTML(away.name||"AWAY")}</div>
+          <img src="${escapeHTML(away.logo||"")}"
+               onerror="this.style.visibility='hidden'">
+          <div class="team-name">
+            ${escapeHTML(away.name||"AWAY")}
+          </div>
         </div>
       </div>
     </div>`;
   }).join("");
 }
-function playMatch(index){openPlayer(getStream(allMatches[index]));}
+
+function playMatch(index){
+  openPlayer(getStream(allMatches[index]));
+}
+
 async function loadMatches(){
   const box=document.getElementById("matches");
+
   try{
     const response=await fetch(API,{cache:"no-store"});
-    if(!response.ok)throw new Error("API connection failed: HTTP "+response.status);
+
+    if(!response.ok){
+      throw new Error("API connection failed: HTTP "+response.status);
+    }
+
     const result=await response.json();
-    if(!result.data)throw new Error("API response did not contain match data.");
+
+    if(!result.data){
+      throw new Error("API response did not contain match data.");
+    }
+
     const data=result.data;
-    allMatches=Array.isArray(data)?data:Object.values(data);
-    allMatches.sort((a,b)=>(Number(a.matchTime)||0)-(Number(b.matchTime)||0));
+
+    allMatches=Array.isArray(data)
+      ? data
+      : Object.values(data);
+
+    allMatches.sort((a,b)=>
+      (Number(a.matchTime)||0)-(Number(b.matchTime)||0)
+    );
+
     renderMatches();
+
   }catch(error){
-    box.innerHTML=`<div class="error">Unable to load matches.<br>${escapeHTML(error.message)}<br><button onclick="loadMatches()">RETRY</button></div>`;
+    box.innerHTML=`
+      <div class="error">
+        Unable to load matches.<br>
+        ${escapeHTML(error.message)}<br>
+        <button onclick="loadMatches()">RETRY</button>
+      </div>`;
   }
 }
+
 loadMatches();
 setInterval(loadMatches,60000);
 </script>
