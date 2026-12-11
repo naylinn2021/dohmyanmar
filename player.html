@@ -2,29 +2,62 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="theme-color" content="#000000">
 <title>GOLD PREMIUM Player</title>
 <style>
 *{box-sizing:border-box}
-html,body{width:100%;height:100%;margin:0;background:#000;overflow:hidden}
-body{display:flex;align-items:center;justify-content:center}
-video{display:block;width:100vw;height:100vh;max-width:100%;max-height:100%;background:#000;object-fit:contain}
+html,body{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+  background:#000;
+}
+#player{
+  position:absolute;
+  left:0;
+  top:0;
+  display:block;
+  width:100%;
+  height:100%;
+  margin:0;
+  padding:0;
+  border:0;
+  background:#000;
+  object-fit:contain;
+}
 </style>
 </head>
 <body>
-<video id="player" controls autoplay playsinline webkit-playsinline></video>
+<video id="player" controls autoplay playsinline webkit-playsinline preload="auto"></video>
 <script>
-const video=document.getElementById('player');
-const src=new URLSearchParams(location.search).get('src');
-if(src){
-  video.src=src;
-  video.load();
-  video.play().catch(()=>{});
-}
+(function(){
+  const video=document.getElementById('player');
+  const params=new URLSearchParams(window.location.search);
+  const src=params.get('src');
+
+  if(src){
+    video.src=src;
+    video.load();
+    video.play().catch(function(){});
+  }
+
+  // TV / box remote support
+  document.addEventListener('keydown',function(e){
+    if(e.code==='Space'||e.code==='MediaPlayPause'||e.code==='Enter'){
+      e.preventDefault();
+      if(video.paused){video.play().catch(function(){});}else{video.pause();}
+    }else if(e.code==='MediaPlay'){
+      video.play().catch(function(){});
+    }else if(e.code==='MediaPause'){
+      video.pause();
+    }
+  });
+})();
 </script>
 </body>
-</html>"""
-path = Path("/mnt/data/gold_premium_player_only.html")
-path.write_text(html, encoding="utf-8")
-print(f"Created: {path} ({path.stat().st_size} bytes)")
+</html>
