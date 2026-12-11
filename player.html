@@ -1,0 +1,32 @@
+from pathlib import Path
+
+html = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>GOLD PREMIUM Player</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;background:#000;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center}
+video{display:block;width:100vw;height:100vh;max-width:100%;max-height:100%;background:#000;object-fit:contain}
+</style>
+</head>
+<body>
+<video id="player" controls autoplay playsinline webkit-playsinline></video>
+<script>
+const video=document.getElementById('player');
+const src=new URLSearchParams(location.search).get('src');
+if(src){
+  video.src=src;
+  video.load();
+  video.play().catch(()=>{});
+}
+</script>
+</body>
+</html>"""
+path = Path("/mnt/data/gold_premium_player_only.html")
+path.write_text(html, encoding="utf-8")
+print(f"Created: {path} ({path.stat().st_size} bytes)")
