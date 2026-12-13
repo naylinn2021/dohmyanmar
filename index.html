@@ -4,283 +4,961 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HOT MATCHES</title>
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#090b12;color:#fff;font-family:Arial,sans-serif}
+
+body{
+  background:#090b12;
+  color:#fff;
+  font-family:Arial,sans-serif;
+}
+
 .header{
-  min-height:62px;background:#10182b;border-bottom:1px solid #252e42;
-  display:flex;align-items:center;padding:8px 14px;gap:12px
+  min-height:62px;
+  background:#10182b;
+  border-bottom:1px solid #252e42;
+  display:flex;
+  align-items:center;
+  padding:8px 14px;
+  gap:12px;
 }
+
 .back{
-  width:38px;height:38px;border:2px solid #00b9d8;border-radius:50%;
-  display:flex;justify-content:center;align-items:center;
-  font-size:25px;line-height:1;color:white;flex-shrink:0;cursor:pointer
+  width:38px;
+  height:38px;
+  border:2px solid #00b9d8;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:25px;
+  color:white;
+  flex-shrink:0;
+  cursor:pointer;
 }
-.header h1{color:#00b9d8;font-size:clamp(16px,2.2vw,21px);font-weight:600}
-.count{margin-left:auto;color:#78849a;font-size:12px;white-space:nowrap}
+
+.header h1{
+  color:#00b9d8;
+  font-size:clamp(16px,2.2vw,21px);
+  font-weight:600;
+}
+
+.count{
+  margin-left:auto;
+  color:#78849a;
+  font-size:12px;
+  white-space:nowrap;
+}
+
 .container{padding:12px}
-.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+
+.matches{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+
 .card{
-  background:#1c2539;border:1px solid #303a50;border-radius:17px;
-  min-height:142px;padding:12px;cursor:pointer;transition:transform .15s,background .15s
+  background:#1c2539;
+  border:1px solid #303a50;
+  border-radius:17px;
+  min-height:142px;
+  padding:12px;
+  cursor:pointer;
+  transition:transform .15s,background .15s;
 }
-.card:active{transform:scale(.985);background:#26334c}
-.league{display:flex;align-items:center;gap:7px;color:#5597ff;font-size:12px;font-weight:600;min-width:0}
-.league img{width:21px;height:21px;object-fit:contain;flex-shrink:0}
-.league span:nth-child(2){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.status{margin-left:auto;font-size:10px;color:#7e899e;font-weight:normal;white-space:nowrap}
-.teams{display:grid;grid-template-columns:minmax(0,1fr) 66px minmax(0,1fr);align-items:center;text-align:center;margin-top:13px;gap:4px}
-.team img{width:42px;height:42px;object-fit:contain}
+
+.card:active{
+  transform:scale(.985);
+  background:#26334c;
+}
+
+.league{
+  display:flex;
+  align-items:center;
+  gap:7px;
+  color:#5597ff;
+  font-size:12px;
+  font-weight:600;
+  min-width:0;
+}
+
+.league img{
+  width:21px;
+  height:21px;
+  object-fit:contain;
+  flex-shrink:0;
+}
+
+.league span:nth-child(2){
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.status{
+  margin-left:auto;
+  font-size:10px;
+  color:#7e899e;
+  font-weight:normal;
+  white-space:nowrap;
+}
+
+.teams{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 66px minmax(0,1fr);
+  align-items:center;
+  text-align:center;
+  margin-top:13px;
+  gap:4px;
+}
+
+.team img{
+  width:42px;
+  height:42px;
+  object-fit:contain;
+}
+
 .team-name{
-  margin-top:5px;font-size:11px;font-weight:500;min-height:26px;
-  display:flex;justify-content:center;align-items:center;line-height:1.2;
-  overflow-wrap:anywhere
+  margin-top:5px;
+  font-size:11px;
+  font-weight:500;
+  min-height:26px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  line-height:1.2;
+  overflow-wrap:anywhere;
 }
-.time{text-align:center;min-width:0}
-.day{color:#27c875;font-size:11px;margin-bottom:5px;font-weight:600}
-.hour{font-size:15px;color:white;font-weight:600;white-space:nowrap}
-.loading,.error,.empty{text-align:center;padding:30px 12px;color:#8995aa;font-size:14px}
-.live{color:#ff4444;font-weight:bold}
-button{border:0;border-radius:8px;background:#00b9d8;color:#07111e;padding:7px 13px;font-size:12px;font-weight:bold;margin-top:10px}
+
+.time{
+  text-align:center;
+  min-width:0;
+}
+
+.day{
+  color:#27c875;
+  font-size:11px;
+  margin-bottom:5px;
+  font-weight:600;
+}
+
+.hour{
+  font-size:15px;
+  color:white;
+  font-weight:600;
+  white-space:nowrap;
+}
+
+.loading,.error,.empty{
+  text-align:center;
+  padding:30px 12px;
+  color:#8995aa;
+  font-size:14px;
+}
+
+.live{
+  color:#ff4444;
+  font-weight:bold;
+}
+
+button{
+  border:0;
+  border-radius:8px;
+  background:#00b9d8;
+  color:#07111e;
+  padding:7px 13px;
+  font-size:12px;
+  font-weight:bold;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+/* SERVER MODAL */
+
+.server-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.82);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  padding:18px;
+  z-index:9999;
+}
+
+.server-box{
+  width:100%;
+  max-width:360px;
+  background:#151e30;
+  border:1px solid #34435e;
+  border-radius:18px;
+  padding:20px;
+  box-shadow:0 15px 50px rgba(0,0,0,.5);
+}
+
+.server-title{
+  color:#00c5e5;
+  font-size:19px;
+  font-weight:bold;
+  text-align:center;
+  margin-bottom:7px;
+}
+
+.server-subtitle{
+  text-align:center;
+  color:#8995aa;
+  font-size:12px;
+  margin-bottom:18px;
+}
+
+.server-list{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.server-btn{
+  width:100%;
+  padding:15px;
+  margin:0;
+  border-radius:11px;
+  background:#202e47;
+  border:1px solid #344968;
+  color:white;
+  font-size:14px;
+  text-align:left;
+}
+
+.server-btn:active{
+  background:#006e8a;
+}
+
+.server-number{
+  color:#00c5e5;
+  font-weight:bold;
+  display:block;
+  margin-bottom:5px;
+}
+
+.server-format{
+  color:#aab6ca;
+  font-size:11px;
+  font-weight:normal;
+}
+
+.cancel-btn{
+  width:100%;
+  background:#30394a;
+  color:#fff;
+  margin-top:15px;
+  padding:11px;
+}
+
 @media(max-width:600px){
-  .header{min-height:54px;padding:7px 10px;gap:9px}
-  .back{width:34px;height:34px;font-size:22px}
+
+  .header{
+    min-height:54px;
+    padding:7px 10px;
+    gap:9px;
+  }
+
+  .back{
+    width:34px;
+    height:34px;
+    font-size:22px;
+  }
+
   .header h1{font-size:17px}
   .count{font-size:11px}
   .container{padding:8px}
-  .matches{grid-template-columns:1fr;gap:9px}
-  .card{min-height:118px;padding:10px 11px;border-radius:14px}
-  .league{font-size:11px;gap:6px}
-  .league img{width:19px;height:19px}
+
+  .matches{
+    grid-template-columns:1fr;
+    gap:9px;
+  }
+
+  .card{
+    min-height:118px;
+    padding:10px 11px;
+    border-radius:14px;
+  }
+
+  .league{
+    font-size:11px;
+    gap:6px;
+  }
+
+  .league img{
+    width:19px;
+    height:19px;
+  }
+
   .status{font-size:9px}
-  .teams{grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr);margin-top:9px;gap:3px}
-  .team img{width:35px;height:35px}
-  .team-name{font-size:10px;margin-top:3px;min-height:22px}
-  .day{font-size:10px;margin-bottom:4px}
+
+  .teams{
+    grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr);
+    margin-top:9px;
+    gap:3px;
+  }
+
+  .team img{
+    width:35px;
+    height:35px;
+  }
+
+  .team-name{
+    font-size:10px;
+    margin-top:3px;
+    min-height:22px;
+  }
+
+  .day{
+    font-size:10px;
+    margin-bottom:4px;
+  }
+
   .hour{font-size:14px}
-  .loading,.error,.empty{padding:24px 10px;font-size:13px}
+
 }
+
 @media(min-width:601px) and (max-width:900px){
-  .matches{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+
+  .matches{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+
   .container{padding:10px}
-  .card{padding:10px;min-height:130px}
-  .team img{width:38px;height:38px}
+
+  .card{
+    padding:10px;
+    min-height:130px;
+  }
+
+  .team img{
+    width:38px;
+    height:38px;
+  }
+
   .team-name{font-size:10px}
   .hour{font-size:14px}
+
 }
+
 @media(min-width:1200px){
-  .matches{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+
+  .matches{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:14px;
+  }
+
   .container{padding:16px}
+
 }
+
 </style>
 </head>
+
 <body>
+
 <header class="header">
+
   <div class="back" onclick="history.back()">‹</div>
+
   <h1>HOT MATCHES</h1>
+
   <div class="count" id="count">0 items</div>
+
 </header>
 
 <main class="container">
+
   <div class="matches" id="matches">
     <div class="loading">Loading Matches...</div>
   </div>
+
 </main>
 
+
+<!-- SERVER SELECTION -->
+
+<div class="server-overlay" id="serverOverlay">
+
+  <div class="server-box">
+
+    <div class="server-title">SELECT SERVER</div>
+
+    <div class="server-subtitle">
+      Choose your preferred stream
+    </div>
+
+    <div class="server-list" id="serverList"></div>
+
+    <button class="cancel-btn" onclick="closeServers()">
+      CANCEL
+    </button>
+
+  </div>
+
+</div>
+
+
 <script>
-const API="https://gavangtv-api.adviceme.io/api/v1/matches?webType=gavang";
-const PLAYER_PAGE="https://dohmyanmar.vercel.app/player2.html";
-let allMatches=[];
+
+const API =
+"https://gavangtv-api.adviceme.io/api/v1/matches?webType=gavang";
+
+const PLAYER_PAGE =
+"https://dohmyanmar.vercel.app/player2.html";
+
+const MYANMAR_TZ = "Asia/Yangon";
+
+let allMatches = [];
+
+let selectedStreams = [];
+
+
+/* HTML SECURITY */
 
 function escapeHTML(value){
-  return String(value??"").replace(/[&<>"']/g,c=>({
+
+  return String(value ?? "").replace(/[&<>"']/g,c=>({
+
     "&":"&amp;",
     "<":"&lt;",
     ">":"&gt;",
     '"':"&quot;",
     "'":"&#39;"
+
   }[c]));
+
 }
 
-function getStream(match){
-  const anchors=match.anchorAppointmentVoList||[];
 
-  for(const anchor of anchors){
-    const urls=anchor.streamUrls||[];
+/* COLLECT STREAM URLS */
 
-    const found=urls.find(item=>{
-      const url=typeof item==="string"
-        ? item
-        : (item.url||item.playUrl||"");
+function getStreams(match){
 
-      return /\.(m3u8|mpd|ts|flv)(\?|$)/i.test(url);
+  const anchors = match.anchorAppointmentVoList || [];
+
+  const streams = [];
+
+
+  anchors.forEach(anchor=>{
+
+    const urls = anchor.streamUrls || [];
+
+    urls.forEach(item=>{
+
+      let url = "";
+
+      if(typeof item === "string"){
+
+        url = item;
+
+      }else if(item && typeof item === "object"){
+
+        url =
+          item.url ||
+          item.playUrl ||
+          item.streamUrl ||
+          item.link ||
+          "";
+
+      }
+
+      url = String(url).trim();
+
+      if(/^https?:\/\//i.test(url)){
+
+        if(!streams.some(s=>s.url === url)){
+
+          streams.push({
+            url:url
+          });
+
+        }
+
+      }
+
     });
 
-    if(found){
-      return typeof found==="string"
-        ? found
-        : (found.url||found.playUrl||"");
+  });
+
+
+  /* DEFAULT LINK FALLBACK */
+
+  if(streams.length === 0 && match.defaultLink){
+
+    const fallback = String(match.defaultLink).trim();
+
+    if(/^https?:\/\//i.test(fallback)){
+
+      streams.push({
+        url:fallback
+      });
+
     }
+
   }
 
-  return match.defaultLink||"";
+  return streams;
+
 }
+
+
+/* DETECT STREAM FORMAT */
+
+function getStreamFormat(url){
+
+  const clean = url.split("?")[0].split("#")[0].toLowerCase();
+
+  if(clean.endsWith(".m3u8")) return "M3U8";
+
+  if(clean.endsWith(".flv")) return "FLV";
+
+  if(clean.endsWith(".mpd")) return "MPEG-DASH";
+
+  if(clean.endsWith(".ts")) return "MPEG-TS";
+
+  return "STREAM";
+
+}
+
+
+/* OPEN PLAYER PAGE */
 
 function openPlayer(url){
+
   if(!url){
-    alert("ဒီပွဲစဉ်အတွက် Stream URL မရရှိသေးပါ။");
+
+    alert("Stream URL Not Available");
+
     return;
+
   }
 
-  const cleanUrl=String(url).trim();
+  const cleanUrl = String(url).trim();
 
   if(!/^https?:\/\//i.test(cleanUrl)){
-    alert("Stream URL ပုံစံ မမှန်ပါ။");
+
+    alert("Invalid Stream URL");
+
     return;
+
   }
 
-  const target=PLAYER_PAGE+"?src="+encodeURIComponent(cleanUrl);
-  window.location.href=target;
+  const target =
+    PLAYER_PAGE + "?src=" + encodeURIComponent(cleanUrl);
+
+  window.location.href = target;
+
 }
 
-const MYANMAR_TZ="Asia/Yangon";
+
+/* MATCH CLICK */
+
+function playMatch(index){
+
+  const streams = getStreams(allMatches[index]);
+
+  if(!streams.length){
+
+    alert("No Stream Available For This Match");
+
+    return;
+
+  }
+
+  if(streams.length === 1){
+
+    openPlayer(streams[0].url);
+
+    return;
+
+  }
+
+  showServers(streams);
+
+}
+
+
+/* SHOW SERVERS */
+
+function showServers(streams){
+
+  selectedStreams = streams;
+
+  const list = document.getElementById("serverList");
+
+  list.innerHTML = streams.map((stream,index)=>{
+
+    const format = getStreamFormat(stream.url);
+
+    return `
+
+      <button
+        class="server-btn"
+        onclick="selectServer(${index})">
+
+        <span class="server-number">
+          SERVER ${index+1}
+        </span>
+
+        <span>
+          ▶ PLAY STREAM
+        </span>
+
+        <div class="server-format">
+          ${escapeHTML(format)}
+        </div>
+
+      </button>
+
+    `;
+
+  }).join("");
+
+
+  document.getElementById("serverOverlay").style.display =
+    "flex";
+
+}
+
+
+/* SELECT SERVER */
+
+function selectServer(index){
+
+  const stream = selectedStreams[index];
+
+  closeServers();
+
+  if(stream){
+
+    openPlayer(stream.url);
+
+  }
+
+}
+
+
+/* CLOSE MODAL */
+
+function closeServers(){
+
+  document.getElementById("serverOverlay").style.display =
+    "none";
+
+}
+
+
+document.getElementById("serverOverlay").addEventListener(
+  "click",
+  function(event){
+
+    if(event.target === this){
+
+      closeServers();
+
+    }
+
+  }
+);
+
+
+/* MYANMAR DATE */
 
 function getMyanmarDateKey(date){
-  const parts=new Intl.DateTimeFormat("en-CA",{
+
+  const parts = new Intl.DateTimeFormat("en-CA",{
+
     timeZone:MYANMAR_TZ,
     year:"numeric",
     month:"2-digit",
     day:"2-digit"
+
   }).formatToParts(date);
 
-  const values={};
+  const values = {};
 
   parts.forEach(part=>{
-    if(part.type!=="literal"){
-      values[part.type]=part.value;
+
+    if(part.type !== "literal"){
+
+      values[part.type] = part.value;
+
     }
+
   });
 
-  return values.year+"-"+values.month+"-"+values.day;
+  return values.year + "-" +
+         values.month + "-" +
+         values.day;
+
 }
 
+
+/* MATCH DAY */
+
 function getDay(match){
-  if(String(match.matchStatus).toLowerCase()==="live"){
+
+  if(String(match.matchStatus).toLowerCase() === "live"){
+
     return "LIVE NOW";
+
   }
 
   if(!match.matchTime){
+
     return "UPCOMING";
+
   }
 
-  const date=new Date(Number(match.matchTime)*1000);
-  const todayKey=getMyanmarDateKey(new Date());
-  const todayParts=todayKey.split("-").map(Number);
+  const date = new Date(Number(match.matchTime)*1000);
 
-  const tomorrowDate=new Date(Date.UTC(
+  const todayKey = getMyanmarDateKey(new Date());
+
+  const todayParts = todayKey.split("-").map(Number);
+
+  const tomorrowDate = new Date(Date.UTC(
     todayParts[0],
     todayParts[1]-1,
     todayParts[2]+1
   ));
 
-  const tomorrowKey=tomorrowDate.toISOString().slice(0,10);
-  const matchKey=getMyanmarDateKey(date);
+  const tomorrowKey = tomorrowDate.toISOString().slice(0,10);
 
-  if(matchKey===todayKey)return "TODAY";
-  if(matchKey===tomorrowKey)return "TOMORROW";
+  const matchKey = getMyanmarDateKey(date);
+
+  if(matchKey === todayKey) return "TODAY";
+
+  if(matchKey === tomorrowKey) return "TOMORROW";
 
   return new Intl.DateTimeFormat("en-US",{
+
     timeZone:MYANMAR_TZ,
     day:"2-digit",
     month:"short"
+
   }).format(date).toUpperCase();
+
 }
 
+
+/* MATCH TIME */
+
 function getTime(match){
-  if(String(match.matchStatus).toLowerCase()==="live")return "LIVE";
-  if(!match.matchTime)return "--:--";
+
+  if(String(match.matchStatus).toLowerCase() === "live"){
+
+    return "LIVE";
+
+  }
+
+  if(!match.matchTime){
+
+    return "--:--";
+
+  }
 
   return new Intl.DateTimeFormat("en-US",{
+
     timeZone:MYANMAR_TZ,
     hour:"2-digit",
     minute:"2-digit",
     hour12:true
+
   }).format(new Date(Number(match.matchTime)*1000));
+
 }
+
+
+/* RENDER MATCHES */
 
 function renderMatches(){
-  const box=document.getElementById("matches");
-  document.getElementById("count").textContent=allMatches.length+" items";
+
+  const box = document.getElementById("matches");
+
+  document.getElementById("count").textContent =
+    allMatches.length + " items";
+
 
   if(!allMatches.length){
-    box.innerHTML='<div class="empty">No Matches Available</div>';
+
+    box.innerHTML =
+      '<div class="empty">No Matches Available</div>';
+
     return;
+
   }
 
-  box.innerHTML=allMatches.map((m,index)=>{
-    const home=m.homeTeam||{};
-    const away=m.awayTeam||{};
-    const league=m.competition||{};
-    const live=String(m.matchStatus).toLowerCase()==="live";
 
-    return `<div class="card" onclick="playMatch(${index})">
-      <div class="league">
-        <img src="${escapeHTML(league.logo||"")}" onerror="this.style.display='none'">
-        <span>${escapeHTML(league.name||"FOOTBALL")}</span>
-        <span class="status ${live?"live":""}">${live?"LIVE":"UPCOMING"}</span>
+  box.innerHTML = allMatches.map((m,index)=>{
+
+    const home = m.homeTeam || {};
+
+    const away = m.awayTeam || {};
+
+    const league = m.competition || {};
+
+    const live =
+      String(m.matchStatus).toLowerCase() === "live";
+
+
+    return `
+
+      <div class="card" onclick="playMatch(${index})">
+
+        <div class="league">
+
+          <img
+            src="${escapeHTML(league.logo || "")}"
+            onerror="this.style.display='none'">
+
+          <span>
+            ${escapeHTML(league.name || "FOOTBALL")}
+          </span>
+
+          <span class="status ${live ? "live" : ""}">
+            ${live ? "LIVE" : "UPCOMING"}
+          </span>
+
+        </div>
+
+
+        <div class="teams">
+
+          <div class="team">
+
+            <img
+              src="${escapeHTML(home.logo || "")}"
+              onerror="this.style.visibility='hidden'">
+
+            <div class="team-name">
+              ${escapeHTML(home.name || "HOME")}
+            </div>
+
+          </div>
+
+
+          <div class="time">
+
+            <div
+              class="day"
+              style="${live ? "color:#ff4444" : ""}">
+
+              ${escapeHTML(getDay(m))}
+
+            </div>
+
+            <div class="hour">
+              ${escapeHTML(getTime(m))}
+            </div>
+
+          </div>
+
+
+          <div class="team">
+
+            <img
+              src="${escapeHTML(away.logo || "")}"
+              onerror="this.style.visibility='hidden'">
+
+            <div class="team-name">
+              ${escapeHTML(away.name || "AWAY")}
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
-      <div class="teams">
-        <div class="team">
-          <img src="${escapeHTML(home.logo||"")}" onerror="this.style.visibility='hidden'">
-          <div class="team-name">${escapeHTML(home.name||"HOME")}</div>
-        </div>
-        <div class="time">
-          <div class="day" style="${live?"color:#ff4444":""}">${escapeHTML(getDay(m))}</div>
-          <div class="hour">${escapeHTML(getTime(m))}</div>
-        </div>
-        <div class="team">
-          <img src="${escapeHTML(away.logo||"")}" onerror="this.style.visibility='hidden'">
-          <div class="team-name">${escapeHTML(away.name||"AWAY")}</div>
-        </div>
-      </div>
-    </div>`;
+
+    `;
+
   }).join("");
+
 }
 
-function playMatch(index){
-  openPlayer(getStream(allMatches[index]));
-}
+
+/* LOAD API */
 
 async function loadMatches(){
-  const box=document.getElementById("matches");
+
+  const box = document.getElementById("matches");
 
   try{
-    const response=await fetch(API,{cache:"no-store"});
-    if(!response.ok)throw new Error("API connection failed: HTTP "+response.status);
 
-    const result=await response.json();
-    if(!result.data)throw new Error("API response did not contain match data.");
+    const response = await fetch(API,{
+      cache:"no-store"
+    });
 
-    const data=result.data;
-    allMatches=Array.isArray(data)?data:Object.values(data);
+    if(!response.ok){
+
+      throw new Error(
+        "API connection failed: HTTP " + response.status
+      );
+
+    }
+
+    const result = await response.json();
+
+    if(!result.data){
+
+      throw new Error(
+        "API response did not contain match data."
+      );
+
+    }
+
+    const data = result.data;
+
+    allMatches = Array.isArray(data)
+      ? data
+      : Object.values(data);
+
+
     allMatches.sort((a,b)=>
-      (Number(a.matchTime)||0)-(Number(b.matchTime)||0)
+      (Number(a.matchTime)||0) -
+      (Number(b.matchTime)||0)
     );
 
+
     renderMatches();
+
   }catch(error){
-    box.innerHTML=`
+
+    box.innerHTML = `
+
       <div class="error">
+
         Unable to load matches.<br>
+
         ${escapeHTML(error.message)}<br>
-        <button onclick="loadMatches()">RETRY</button>
-      </div>`;
+
+        <button onclick="loadMatches()">
+          RETRY
+        </button>
+
+      </div>
+
+    `;
+
   }
+
 }
 
+
+/* AUTO REFRESH */
+
 loadMatches();
+
 setInterval(loadMatches,60000);
+
 </script>
+
 </body>
 </html>
-
