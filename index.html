@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -49,6 +50,98 @@ body{
   color:#78849a;
   font-size:12px;
   white-space:nowrap;
+}
+
+/* LIVE SCORE TICKER */
+
+.ticker-wrap{
+  display:none;
+  align-items:center;
+  background:#141d30;
+  border-bottom:1px solid #293750;
+  height:42px;
+  overflow:hidden;
+}
+
+.ticker-label{
+  flex-shrink:0;
+  height:100%;
+  display:flex;
+  align-items:center;
+  padding:0 12px;
+  background:#c62828;
+  color:white;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:.4px;
+  z-index:2;
+}
+
+.ticker-window{
+  flex:1;
+  min-width:0;
+  overflow:hidden;
+}
+
+.ticker-track{
+  display:flex;
+  width:max-content;
+  align-items:center;
+  animation:tickerMove 30s linear infinite;
+}
+
+.ticker-wrap:active .ticker-track{
+  animation-play-state:paused;
+}
+
+.ticker-group{
+  display:flex;
+  align-items:center;
+  flex-shrink:0;
+}
+
+.ticker-item{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  padding:0 18px;
+  height:42px;
+  border-right:1px solid #34415a;
+  white-space:nowrap;
+  font-size:11px;
+}
+
+.ticker-team{
+  color:#dce5f5;
+  max-width:105px;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+
+.ticker-score{
+  color:#00d8f5;
+  font-size:15px;
+  font-weight:bold;
+}
+
+.ticker-minute{
+  color:#ff6464;
+  font-size:10px;
+  font-weight:bold;
+}
+
+.ticker-dot{
+  color:#ff4545;
+  font-size:9px;
+}
+
+@keyframes tickerMove{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .ticker-track{animation:none}
 }
 
 .container{padding:12px}
@@ -148,6 +241,23 @@ body{
   font-size:15px;
   color:white;
   font-weight:600;
+  white-space:nowrap;
+}
+
+.live-score{
+  font-size:23px;
+  color:#00d8f5;
+  font-weight:800;
+  white-space:nowrap;
+  letter-spacing:1px;
+  line-height:1.2;
+}
+
+.live-minute{
+  color:#ff5555;
+  font-size:10px;
+  font-weight:bold;
+  margin-top:4px;
   white-space:nowrap;
 }
 
@@ -321,6 +431,9 @@ button{
 
   .hour{font-size:14px}
 
+  .live-score{font-size:21px}
+  .live-minute{font-size:9px}
+
 }
 
 @media(min-width:601px) and (max-width:900px){
@@ -357,7 +470,6 @@ button{
   .container{padding:16px}
 
 }
-
 </style>
 </head>
 
@@ -373,6 +485,20 @@ button{
 
 </header>
 
+<!-- LIVE SCORE SCROLL -->
+
+<div class="ticker-wrap" id="liveTickerWrap">
+
+  <div class="ticker-label">● LIVE SCORE</div>
+
+  <div class="ticker-window">
+
+    <div class="ticker-track" id="liveTicker"></div>
+
+  </div>
+
+</div>
+
 <main class="container">
 
   <div class="matches" id="matches">
@@ -380,7 +506,6 @@ button{
   </div>
 
 </main>
-
 
 <!-- SERVER SELECTION -->
 
@@ -404,7 +529,6 @@ button{
 
 </div>
 
-
 <script>
 
 const API =
@@ -416,35 +540,73 @@ const PLAYER_PAGE =
 const MYANMAR_TZ = "Asia/Yangon";
 
 let allMatches = [];
-
 let selectedStreams = [];
-
 
 /* HTML SECURITY */
 
 function escapeHTML(value){
 
   return String(value ?? "").replace(/[&<>"']/g,c=>({
-
     "&":"&amp;",
     "<":"&lt;",
     ">":"&gt;",
     '"':"&quot;",
     "'":"&#39;"
-
   }[c]));
 
 }
 
+/* LIVE CHECK */
+
+function isLive(match){
+
+  return String(match.matchStatus || "").toLowerCase() === "live";
+
+}
+
+/* GET SCORE */
+
+function getLiveScore(match){
+
+  const homeScores = match.homeScores;
+  const awayScores = match.awayScores;
+
+  if(
+    !Array.isArray(homeScores) ||
+    !Array.isArray(awayScores) ||
+    homeScores.length === 0 ||
+    awayScores.length === 0
+  ){
+
+    return null;
+
+  }
+
+  const home = Number(homeScores[0]);
+  const away = Number(awayScores[0]);
+
+  if(!Number.isFinite(home) || !Number.isFinite(away)){
+    return null;
+  }
+
+  return home + " - " + away;
+
+}
+
+/* LIVE MATCH TIME */
+
+function getLiveMinute(match){
+
+  return String(match.matchNormalizedTime || "LIVE").trim();
+
+}
 
 /* COLLECT STREAM URLS */
 
 function getStreams(match){
 
   const anchors = match.anchorAppointmentVoList || [];
-
   const streams = [];
-
 
   anchors.forEach(anchor=>{
 
@@ -475,9 +637,7 @@ function getStreams(match){
 
         if(!streams.some(s=>s.url === url)){
 
-          streams.push({
-            url:url
-          });
+          streams.push({url:url});
 
         }
 
@@ -487,7 +647,6 @@ function getStreams(match){
 
   });
 
-
   /* DEFAULT LINK FALLBACK */
 
   if(streams.length === 0 && match.defaultLink){
@@ -496,9 +655,7 @@ function getStreams(match){
 
     if(/^https?:\/\//i.test(fallback)){
 
-      streams.push({
-        url:fallback
-      });
+      streams.push({url:fallback});
 
     }
 
@@ -508,7 +665,6 @@ function getStreams(match){
 
 }
 
-
 /* DETECT STREAM FORMAT */
 
 function getStreamFormat(url){
@@ -516,38 +672,28 @@ function getStreamFormat(url){
   const clean = url.split("?")[0].split("#")[0].toLowerCase();
 
   if(clean.endsWith(".m3u8")) return "M3U8";
-
   if(clean.endsWith(".flv")) return "FLV";
-
   if(clean.endsWith(".mpd")) return "MPEG-DASH";
-
   if(clean.endsWith(".ts")) return "MPEG-TS";
 
   return "STREAM";
 
 }
 
-
 /* OPEN PLAYER PAGE */
 
 function openPlayer(url){
 
   if(!url){
-
     alert("Stream URL Not Available");
-
     return;
-
   }
 
   const cleanUrl = String(url).trim();
 
   if(!/^https?:\/\//i.test(cleanUrl)){
-
     alert("Invalid Stream URL");
-
     return;
-
   }
 
   const target =
@@ -557,7 +703,6 @@ function openPlayer(url){
 
 }
 
-
 /* MATCH CLICK */
 
 function playMatch(index){
@@ -565,25 +710,18 @@ function playMatch(index){
   const streams = getStreams(allMatches[index]);
 
   if(!streams.length){
-
     alert("No Stream Available For This Match");
-
     return;
-
   }
 
   if(streams.length === 1){
-
     openPlayer(streams[0].url);
-
     return;
-
   }
 
   showServers(streams);
 
 }
-
 
 /* SHOW SERVERS */
 
@@ -598,7 +736,6 @@ function showServers(streams){
     const format = getStreamFormat(stream.url);
 
     return `
-
       <button
         class="server-btn"
         onclick="selectServer(${index})">
@@ -607,26 +744,20 @@ function showServers(streams){
           SERVER ${index+1}
         </span>
 
-        <span>
-          ▶ PLAY STREAM
-        </span>
+        <span>▶ PLAY STREAM</span>
 
         <div class="server-format">
           ${escapeHTML(format)}
         </div>
 
       </button>
-
     `;
 
   }).join("");
 
-
-  document.getElementById("serverOverlay").style.display =
-    "flex";
+  document.getElementById("serverOverlay").style.display = "flex";
 
 }
-
 
 /* SELECT SERVER */
 
@@ -637,37 +768,29 @@ function selectServer(index){
   closeServers();
 
   if(stream){
-
     openPlayer(stream.url);
-
   }
 
 }
-
 
 /* CLOSE MODAL */
 
 function closeServers(){
 
-  document.getElementById("serverOverlay").style.display =
-    "none";
+  document.getElementById("serverOverlay").style.display = "none";
 
 }
-
 
 document.getElementById("serverOverlay").addEventListener(
   "click",
   function(event){
 
     if(event.target === this){
-
       closeServers();
-
     }
 
   }
 );
-
 
 /* MYANMAR DATE */
 
@@ -687,9 +810,7 @@ function getMyanmarDateKey(date){
   parts.forEach(part=>{
 
     if(part.type !== "literal"){
-
       values[part.type] = part.value;
-
     }
 
   });
@@ -700,21 +821,16 @@ function getMyanmarDateKey(date){
 
 }
 
-
 /* MATCH DAY */
 
 function getDay(match){
 
-  if(String(match.matchStatus).toLowerCase() === "live"){
-
+  if(isLive(match)){
     return "LIVE NOW";
-
   }
 
   if(!match.matchTime){
-
     return "UPCOMING";
-
   }
 
   const date = new Date(Number(match.matchTime)*1000);
@@ -734,7 +850,6 @@ function getDay(match){
   const matchKey = getMyanmarDateKey(date);
 
   if(matchKey === todayKey) return "TODAY";
-
   if(matchKey === tomorrowKey) return "TOMORROW";
 
   return new Intl.DateTimeFormat("en-US",{
@@ -747,21 +862,16 @@ function getDay(match){
 
 }
 
-
 /* MATCH TIME */
 
 function getTime(match){
 
-  if(String(match.matchStatus).toLowerCase() === "live"){
-
+  if(isLive(match)){
     return "LIVE";
-
   }
 
   if(!match.matchTime){
-
     return "--:--";
-
   }
 
   return new Intl.DateTimeFormat("en-US",{
@@ -775,6 +885,69 @@ function getTime(match){
 
 }
 
+/* RENDER LIVE SCORE TICKER */
+
+function renderTicker(){
+
+  const wrap = document.getElementById("liveTickerWrap");
+  const track = document.getElementById("liveTicker");
+
+  const liveMatches = allMatches.filter(m=>
+    isLive(m) && getLiveScore(m) !== null
+  );
+
+  if(!liveMatches.length){
+
+    wrap.style.display = "none";
+    track.innerHTML = "";
+    return;
+
+  }
+
+  const items = liveMatches.map(m=>{
+
+    const home = m.homeTeam || {};
+    const away = m.awayTeam || {};
+
+    return `
+      <div class="ticker-item">
+
+        <span class="ticker-dot">●</span>
+
+        <span class="ticker-team">
+          ${escapeHTML(home.name || "HOME")}
+        </span>
+
+        <span class="ticker-score">
+          ${escapeHTML(getLiveScore(m))}
+        </span>
+
+        <span class="ticker-team">
+          ${escapeHTML(away.name || "AWAY")}
+        </span>
+
+        <span class="ticker-minute">
+          ${escapeHTML(getLiveMinute(m))}
+        </span>
+
+      </div>
+    `;
+
+  }).join("");
+
+  /* DUPLICATE FOR CONTINUOUS SCROLL */
+
+  track.innerHTML = `
+    <div class="ticker-group">${items}</div>
+    <div class="ticker-group" aria-hidden="true">${items}</div>
+  `;
+
+  wrap.style.display = "flex";
+
+  track.style.animationDuration =
+    Math.max(18,liveMatches.length * 9) + "s";
+
+}
 
 /* RENDER MATCHES */
 
@@ -785,28 +958,24 @@ function renderMatches(){
   document.getElementById("count").textContent =
     allMatches.length + " items";
 
-
   if(!allMatches.length){
 
     box.innerHTML =
       '<div class="empty">No Matches Available</div>';
 
+    renderTicker();
     return;
 
   }
 
-
   box.innerHTML = allMatches.map((m,index)=>{
 
     const home = m.homeTeam || {};
-
     const away = m.awayTeam || {};
-
     const league = m.competition || {};
 
-    const live =
-      String(m.matchStatus).toLowerCase() === "live";
-
+    const live = isLive(m);
+    const score = live ? getLiveScore(m) : null;
 
     return `
 
@@ -823,11 +992,10 @@ function renderMatches(){
           </span>
 
           <span class="status ${live ? "live" : ""}">
-            ${live ? "LIVE" : "UPCOMING"}
+            ${live ? "● LIVE" : "UPCOMING"}
           </span>
 
         </div>
-
 
         <div class="teams">
 
@@ -843,23 +1011,35 @@ function renderMatches(){
 
           </div>
 
-
           <div class="time">
 
-            <div
-              class="day"
-              style="${live ? "color:#ff4444" : ""}">
+            ${
+              live && score !== null
+              ? `
+                <div class="live-score">
+                  ${escapeHTML(score)}
+                </div>
 
-              ${escapeHTML(getDay(m))}
+                <div class="live-minute">
+                  ${escapeHTML(getLiveMinute(m))}
+                </div>
+              `
+              : `
+                <div
+                  class="day"
+                  style="${live ? "color:#ff4444" : ""}">
 
-            </div>
+                  ${escapeHTML(getDay(m))}
 
-            <div class="hour">
-              ${escapeHTML(getTime(m))}
-            </div>
+                </div>
+
+                <div class="hour">
+                  ${escapeHTML(getTime(m))}
+                </div>
+              `
+            }
 
           </div>
-
 
           <div class="team">
 
@@ -881,8 +1061,9 @@ function renderMatches(){
 
   }).join("");
 
-}
+  renderTicker();
 
+}
 
 /* LOAD API */
 
@@ -920,37 +1101,38 @@ async function loadMatches(){
       ? data
       : Object.values(data);
 
-
     allMatches.sort((a,b)=>
       (Number(a.matchTime)||0) -
       (Number(b.matchTime)||0)
     );
 
-
     renderMatches();
 
   }catch(error){
 
-    box.innerHTML = `
+    if(!allMatches.length){
 
-      <div class="error">
+      box.innerHTML = `
 
-        Unable to load matches.<br>
+        <div class="error">
 
-        ${escapeHTML(error.message)}<br>
+          Unable to load matches.<br>
 
-        <button onclick="loadMatches()">
-          RETRY
-        </button>
+          ${escapeHTML(error.message)}<br>
 
-      </div>
+          <button onclick="loadMatches()">
+            RETRY
+          </button>
 
-    `;
+        </div>
+
+      `;
+
+    }
 
   }
 
 }
-
 
 /* AUTO REFRESH */
 
