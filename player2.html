@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#080b12">
+
 <title>GOLD MATCHES PLAYER</title>
 
 <style>
@@ -16,68 +17,59 @@
 
 html,body{
   width:100%;
-  min-height:100%;
+  height:100%;
+  overflow:hidden;
   background:#080b12;
-  color:#fff;
+  color:white;
   font-family:Arial,sans-serif;
 }
 
-body{
-  min-height:100dvh;
-}
-
 .header{
-  height:58px;
+  height:48px;
   background:#10182b;
   border-bottom:1px solid #27334b;
   display:flex;
   align-items:center;
-  padding:0 14px;
-  gap:12px;
+  padding:0 12px;
+  gap:10px;
 }
 
 .back{
-  width:36px;
-  height:36px;
+  width:34px;
+  height:34px;
   border:1px solid #00c5e5;
   border-radius:50%;
   color:#00c5e5;
   display:flex;
   align-items:center;
   justify-content:center;
-  font-size:25px;
+  font-size:24px;
   cursor:pointer;
-  flex-shrink:0;
 }
 
 .brand{
-  font-size:16px;
+  font-size:14px;
   font-weight:bold;
   color:#00c5e5;
-  letter-spacing:.5px;
-}
-
-.header-right{
-  margin-left:auto;
-  color:#8c9bb4;
-  font-size:11px;
 }
 
 .main{
   width:100%;
-  max-width:1100px;
-  margin:auto;
-  padding:12px;
+  height:calc(100dvh - 48px);
+  padding:8px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
 }
 
 .player-box{
   position:relative;
   width:100%;
-  aspect-ratio:16/9;
-  max-height:75vh;
+  flex:1;
+  min-height:0;
   background:#000;
   border:1px solid #29364d;
-  border-radius:12px;
+  border-radius:10px;
   overflow:hidden;
 }
 
@@ -101,13 +93,11 @@ video{
   background:rgba(0,0,0,.65);
   color:#dce6f5;
   font-size:13px;
-  text-align:center;
-  padding:15px;
 }
 
 .spinner{
-  width:34px;
-  height:34px;
+  width:32px;
+  height:32px;
   border:3px solid #39465c;
   border-top-color:#00c5e5;
   border-radius:50%;
@@ -127,43 +117,39 @@ video{
   justify-content:center;
   flex-direction:column;
   text-align:center;
-  padding:22px;
-  background:rgba(0,0,0,.93);
-  color:#fff;
-  font-size:14px;
+  padding:20px;
+  background:rgba(0,0,0,.94);
+  color:white;
+  font-size:13px;
   line-height:1.6;
 }
 
 .message-title{
   color:#ff6868;
-  font-size:17px;
+  font-size:16px;
   font-weight:bold;
   margin-bottom:8px;
 }
 
 .control-panel{
+  flex-shrink:0;
   background:#141d30;
   border:1px solid #293750;
-  border-radius:12px;
-  padding:12px;
-  margin-top:12px;
-}
-
-.control-title{
-  font-size:12px;
-  color:#8fa1bb;
-  margin-bottom:10px;
+  border-radius:10px;
+  padding:8px;
 }
 
 .controls{
   display:flex;
+  justify-content:center;
+  align-items:center;
   flex-wrap:wrap;
-  gap:8px;
+  gap:7px;
 }
 
 .control-btn{
   flex:1;
-  min-width:75px;
+  min-width:65px;
   min-height:40px;
   background:#202e47;
   border:1px solid #354968;
@@ -174,125 +160,132 @@ video{
   cursor:pointer;
 }
 
-.control-btn:active{
+.control-btn:active,
+.control-btn:focus{
   background:#006d87;
+  outline:2px solid #00c5e5;
 }
 
-.control-btn.primary{
+.primary{
   background:#00b9d8;
   color:#07111e;
   border-color:#00b9d8;
 }
 
-.control-btn:focus-visible{
-  outline:2px solid #00d8f5;
-  outline-offset:2px;
-}
-
 .volume-row{
   display:flex;
   align-items:center;
-  gap:12px;
-  margin-top:13px;
-  color:#aab8cc;
-  font-size:12px;
+  gap:10px;
+  margin-top:9px;
+}
+
+.volume-btn{
+  width:40px;
+  height:35px;
+  border:1px solid #354968;
+  border-radius:8px;
+  background:#202e47;
+  color:white;
+  font-size:17px;
 }
 
 .volume-row input{
   flex:1;
-  accent-color:#00c5e5;
   min-width:0;
+  accent-color:#00c5e5;
 }
 
-.info{
-  margin-top:12px;
-  padding:14px;
-  background:#141d30;
-  border:1px solid #293750;
-  border-radius:12px;
-}
-
-.info-title{
-  color:#00c5e5;
-  font-size:13px;
-  font-weight:bold;
-  margin-bottom:10px;
-}
-
-.info-row{
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  font-size:12px;
-  color:#9aa9bf;
-  padding:6px 0;
-  border-bottom:1px solid #27334a;
-}
-
-.info-row:last-child{
-  border-bottom:0;
-}
-
-.info-value{
-  color:white;
-  text-align:right;
-  overflow-wrap:anywhere;
-}
-
-.server-area{
-  margin-top:12px;
-  padding:14px;
-  background:#141d30;
-  border:1px solid #293750;
-  border-radius:12px;
-}
-
-.server-heading{
-  color:#00c5e5;
-  font-size:13px;
-  font-weight:bold;
-  margin-bottom:10px;
-}
-
-.server-status{
-  color:#8796ad;
+.volume-value{
+  color:#aab8cc;
   font-size:11px;
-  line-height:1.5;
+  min-width:32px;
+  text-align:right;
 }
 
-.footer{
-  text-align:center;
-  padding:20px 10px;
-  color:#59677d;
-  font-size:10px;
+.external-buttons{
+  display:flex;
+  gap:7px;
 }
 
-@media(min-width:700px){
-  .main{padding:18px}
-  .player-box{border-radius:15px}
-  .control-panel,.info,.server-area{padding:16px}
+.external-buttons button{
+  flex:1;
+  min-width:0;
+  min-height:38px;
+  padding:5px;
+  border:1px solid #354968;
+  border-radius:8px;
+  background:#202e47;
+  color:white;
+  font-size:11px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.external-buttons button:focus{
+  outline:2px solid #00c5e5;
+}
+
+.external-buttons button:active{
+  background:#006d87;
 }
 
 @media(max-width:500px){
-  .header{height:52px;padding:0 10px}
-  .brand{font-size:14px}
-  .main{padding:8px}
-  .player-box{border-radius:8px}
-  .control-panel,.info,.server-area{padding:10px}
-  .control-btn{min-width:65px;font-size:11px}
+
+  .header{
+    height:43px;
+  }
+
+  .main{
+    height:calc(100dvh - 43px);
+    padding:5px;
+    gap:5px;
+  }
+
+  .control-panel{
+    padding:6px;
+  }
+
+  .control-btn{
+    min-height:36px;
+    font-size:11px;
+  }
+
+  .external-buttons button{
+    min-height:35px;
+    font-size:10px;
+  }
+
 }
 
-@media(orientation:landscape) and (max-height:500px){
-  .header{height:42px}
-  .main{padding:5px}
-  .player-box{
-    aspect-ratio:auto;
-    height:calc(100dvh - 52px);
-    max-height:none;
-    border:0;
-  }
-  .control-panel,.info,.server-area,.footer{
+@media(orientation:landscape) and (min-width:600px){
+
+  .header{
     display:none;
+  }
+
+  .main{
+    height:100dvh;
+    padding:5px;
+    gap:5px;
+  }
+
+  .player-box{
+    flex:1;
+  }
+
+  .control-panel{
+    padding:5px;
+  }
+
+  .volume-row{
+    margin-top:5px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+  .spinner{
+    animation:none;
   }
 }
 </style>
@@ -305,8 +298,6 @@ video{
   <div class="back" onclick="goBack()">‹</div>
 
   <div class="brand">GOLD MATCHES</div>
-
-  <div class="header-right">LIVE PLAYER</div>
 
 </header>
 
@@ -337,25 +328,23 @@ video{
 
       <button class="control-btn primary"
         onclick="retryStream()"
-        style="max-width:150px;margin-top:15px">
+        style="max-width:140px;margin-top:12px">
         RETRY
       </button>
 
       <button class="control-btn"
         onclick="goBack()"
-        style="max-width:150px;margin-top:8px">
-        BACK TO MATCHES
+        style="max-width:140px;margin-top:7px">
+        BACK
       </button>
 
     </div>
 
   </div>
 
-  <!-- PLAYER CONTROLS -->
+  <!-- PLAYER BUTTONS -->
 
   <section class="control-panel">
-
-    <div class="control-title">PLAYER CONTROLS</div>
 
     <div class="controls">
 
@@ -383,7 +372,8 @@ video{
 
     <div class="volume-row">
 
-      <span>VOLUME</span>
+      <button class="volume-btn"
+        onclick="toggleMute()">🔊</button>
 
       <input
         type="range"
@@ -393,94 +383,41 @@ video{
         value="80"
         oninput="changeVolume(this.value)">
 
-      <span id="volumeValue">80%</span>
+      <span class="volume-value" id="volumeValue">
+        80%
+      </span>
 
     </div>
 
   </section>
 
-  <!-- EXTERNAL PLAYERS -->
+  <!-- EXTERNAL PLAYER BUTTONS -->
 
   <section class="control-panel">
 
-    <div class="control-title">
-      OPEN WITH EXTERNAL PLAYER
-    </div>
+    <div class="external-buttons">
 
-    <div class="controls">
-
-      <button class="control-btn primary"
-        onclick="openExternal('com.genuine.leone')">
+      <button onclick="openExternal('com.genuine.leone')">
         NETWORK PLAYER
       </button>
 
-      <button class="control-btn"
-        onclick="openExternal('org.videolan.vlc')">
-        VLC PLAYER
+      <button onclick="openExternal('org.videolan.vlc')">
+        VLC
       </button>
 
-      <button class="control-btn"
-        onclick="openExternal('com.mxtech.videoplayer.ad')">
+      <button onclick="openExternal('com.mxtech.videoplayer.ad')">
         MX PLAYER
       </button>
 
-    </div>
-
-    <div style="color:#71819a;font-size:10px;margin-top:10px;line-height:1.5">
-      External player apps must be installed on your device.
-      Playback support depends on the selected app.
-    </div>
-
-  </section>
-
-  <!-- STREAM INFORMATION -->
-
-  <section class="info">
-
-    <div class="info-title">STREAM INFORMATION</div>
-
-    <div class="info-row">
-      <span>FORMAT</span>
-      <span class="info-value" id="format">Detecting...</span>
-    </div>
-
-    <div class="info-row">
-      <span>PLAYER MODE</span>
-      <span class="info-value" id="mode">Browser Player</span>
-    </div>
-
-    <div class="info-row">
-      <span>STATUS</span>
-      <span class="info-value" id="status">Initializing...</span>
-    </div>
-
-  </section>
-
-  <section class="server-area">
-
-    <div class="server-heading">PLAYBACK INFORMATION</div>
-
-    <div class="server-status" id="serverInfo">
-      Preparing stream...
     </div>
 
   </section>
 
 </main>
 
-<div class="footer">
-  GOLD MATCHES PLAYER
-</div>
-
-<!-- HLS.JS -->
-
 <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
 
-<!-- DASH.JS -->
-
 <script src="https://cdn.dashjs.org/latest/dash.all.min.js"></script>
-
-<!-- MPEGTS.JS -->
 
 <script src="https://cdn.jsdelivr.net/npm/mpegts.js@latest/dist/mpegts.min.js"></script>
 
@@ -490,34 +427,9 @@ video{
 
 "use strict";
 
-/* URL AND MATCH DATA */
-
 const params = new URLSearchParams(location.search);
 
 let streamURL = params.get("src") || "";
-
-let matchData = {};
-
-try{
-
-  const saved = sessionStorage.getItem("hotMatchData");
-
-  if(saved){
-    matchData = JSON.parse(saved);
-  }
-
-}catch(e){
-
-  matchData = {};
-
-}
-
-if(!streamURL && matchData.streams &&
-   matchData.streams.length){
-
-  streamURL = matchData.streams[0].url || "";
-
-}
 
 const video = document.getElementById("video");
 const loading = document.getElementById("loading");
@@ -527,17 +439,8 @@ const message = document.getElementById("message");
 let hlsInstance = null;
 let dashInstance = null;
 let mpegInstance = null;
-let currentMode = "Browser Player";
-let lastError = "";
-let playerStarted = false;
 
-/* BASIC HELPERS */
-
-function setStatus(text){
-
-  document.getElementById("status").textContent = text;
-
-}
+/* BASIC */
 
 function setLoading(text){
 
@@ -557,12 +460,9 @@ function showError(title,text){
   hideLoading();
 
   document.getElementById("messageTitle").textContent = title;
-
   document.getElementById("messageText").textContent = text;
 
   message.style.display = "flex";
-
-  setStatus("ERROR");
 
 }
 
@@ -586,32 +486,6 @@ function validURL(url){
     return false;
 
   }
-
-}
-
-function getFormat(url){
-
-  const path = url.split("?")[0].split("#")[0].toLowerCase();
-
-  if(path.endsWith(".m3u8")) return "HLS / M3U8";
-
-  if(path.endsWith(".mpd")) return "MPEG-DASH / MPD";
-
-  if(path.endsWith(".ts")) return "MPEG-TS";
-
-  if(path.endsWith(".flv")) return "FLV";
-
-  if(path.endsWith(".mp4")) return "MP4";
-
-  if(path.endsWith(".m4v")) return "M4V";
-
-  return "AUTO / STREAM";
-
-}
-
-function getExtension(url){
-
-  return url.split("?")[0].split("#")[0].toLowerCase();
 
 }
 
@@ -650,7 +524,7 @@ function destroyPlayers(){
 
 }
 
-/* PLAY REQUEST */
+/* PLAY */
 
 function tryPlay(){
 
@@ -660,9 +534,7 @@ function tryPlay(){
 
     promise.catch(function(){
 
-      setStatus("READY - PRESS PLAY");
-
-      setLoading("Stream Ready - Press PLAY to start");
+      setLoading("Press PLAY to start");
 
     });
 
@@ -674,73 +546,54 @@ function tryPlay(){
 
 function playHLS(url){
 
-  setLoading("Loading HLS Stream...");
-
-  setStatus("LOADING HLS");
+  setLoading("Loading...");
 
   if(video.canPlayType("application/vnd.apple.mpegurl")){
 
-    currentMode = "Native HLS";
-
     video.src = url;
-
     tryPlay();
-
     return;
 
   }
 
   if(window.Hls && Hls.isSupported()){
 
-    currentMode = "Hls.js";
-
     hlsInstance = new Hls({
 
       enableWorker:true,
-
       lowLatencyMode:true,
-
       backBufferLength:30,
-
       maxBufferLength:30
 
     });
 
     hlsInstance.loadSource(url);
-
     hlsInstance.attachMedia(video);
 
     hlsInstance.on(Hls.Events.MANIFEST_PARSED,function(){
 
       hideError();
-
       tryPlay();
 
     });
 
     hlsInstance.on(Hls.Events.ERROR,function(event,data){
 
-      console.error("HLS Error:",data);
-
       if(data && data.fatal){
 
         if(data.type === Hls.ErrorTypes.NETWORK_ERROR){
 
-          setStatus("NETWORK ERROR");
-
           hlsInstance.startLoad();
 
         }else if(data.type === Hls.ErrorTypes.MEDIA_ERROR){
-
-          setStatus("RECOVERING MEDIA");
 
           hlsInstance.recoverMediaError();
 
         }else{
 
           showError(
-            "HLS PLAYBACK ERROR",
-            "ဒီ Stream ကို Browser Player မှာ ဖွင့်မရပါ။ External Player နဲ့ စမ်းကြည့်ပါ။"
+            "HLS ERROR",
+            "Stream ကို ဖွင့်မရပါ။ External Player ကို စမ်းကြည့်ပါ။"
           );
 
         }
@@ -754,137 +607,109 @@ function playHLS(url){
   }
 
   showError(
-    "HLS NOT SUPPORTED",
-    "ဒီ Browser မှာ HLS Playback Support မရှိပါ။ External Player ကို စမ်းကြည့်ပါ။"
+    "NOT SUPPORTED",
+    "HLS ကို ဒီ Browser မှာ ဖွင့်မရပါ။"
   );
 
 }
 
-/* MPEG DASH */
+/* DASH */
 
 function playDASH(url){
 
-  setLoading("Loading MPEG-DASH Stream...");
-
-  setStatus("LOADING DASH");
+  setLoading("Loading...");
 
   if(!window.dashjs){
 
-    showError(
-      "DASH LIBRARY ERROR",
-      "dash.js Library ကို မဖွင့်နိုင်ပါ။"
-    );
-
+    showError("ERROR","DASH Library မရရှိပါ။");
     return;
 
   }
-
-  currentMode = "dash.js";
 
   dashInstance = dashjs.MediaPlayer().create();
 
   dashInstance.initialize(video,url,true);
 
-  dashInstance.on(dashjs.MediaPlayer.events.STREAM_INITIALIZED,function(){
+  dashInstance.on(
+    dashjs.MediaPlayer.events.STREAM_INITIALIZED,
+    function(){
 
-    hideError();
+      hideError();
+      tryPlay();
 
-    tryPlay();
+    }
+  );
 
-  });
+  dashInstance.on(
+    dashjs.MediaPlayer.events.ERROR,
+    function(){
 
-  dashInstance.on(dashjs.MediaPlayer.events.ERROR,function(event){
+      showError(
+        "DASH ERROR",
+        "MPD Stream ကို ဖွင့်မရပါ။"
+      );
 
-    console.error("DASH Error:",event);
-
-    showError(
-      "DASH PLAYBACK ERROR",
-      "MPD Stream ကို ဖွင့်မရပါ။ Stream Server သို့မဟုတ် Browser Support ကို စစ်ဆေးပါ။"
-    );
-
-  });
+    }
+  );
 
 }
 
-/* MPEG-TS / FLV */
+/* TS / FLV */
 
 function playMPEGTS(url,isFLV){
 
-  setLoading("Loading " + (isFLV ? "FLV" : "MPEG-TS") + " Stream...");
-
-  setStatus("LOADING STREAM");
+  setLoading("Loading...");
 
   if(!window.mpegts || !mpegts.isSupported()){
 
     showError(
-      "STREAM NOT SUPPORTED",
-      "ဒီ Browser မှာ MPEG-TS / FLV Playback Support မရှိပါ။ External Player ကို စမ်းကြည့်ပါ။"
+      "NOT SUPPORTED",
+      "TS / FLV ကို ဒီ Browser မှာ ဖွင့်မရပါ။"
     );
 
     return;
 
   }
 
-  currentMode = "mpegts.js";
-
   mpegInstance = mpegts.createPlayer({
 
     type:isFLV ? "flv" : "mpegts",
-
     isLive:true,
-
     url:url
 
   },{
 
     enableWorker:true,
-
-    enableStashBuffer:false,
-
-    stashInitialSize:128
+    enableStashBuffer:false
 
   });
 
   mpegInstance.attachMediaElement(video);
-
   mpegInstance.load();
-
-  mpegInstance.on(mpegts.Events.ERROR,function(type,detail,info){
-
-    console.error("MPEGTS Error:",type,detail,info);
-
-    showError(
-      "STREAM PLAYBACK ERROR",
-      "TS / FLV Stream ကို ဖွင့်မရပါ။ External Player ကို စမ်းကြည့်ပါ။"
-    );
-
-  });
-
-  mpegInstance.on(mpegts.Events.LOADING_COMPLETE,function(){
-
-    setStatus("STREAM ENDED");
-
-  });
 
   mpegInstance.on(mpegts.Events.MEDIA_INFO,function(){
 
     hideError();
-
     tryPlay();
+
+  });
+
+  mpegInstance.on(mpegts.Events.ERROR,function(){
+
+    showError(
+      "STREAM ERROR",
+      "Stream ကို ဖွင့်မရပါ။"
+    );
 
   });
 
 }
 
-/* DIRECT VIDEO */
+/* DIRECT */
 
 function playDirect(url){
 
-  currentMode = "Native HTML5";
-
-  setLoading("Loading Video...");
-
-  setStatus("LOADING");
+  setLoading("Loading...");
 
   video.src = url;
 
@@ -892,7 +717,7 @@ function playDirect(url){
 
 }
 
-/* START PLAYER */
+/* START */
 
 function startPlayer(){
 
@@ -900,15 +725,11 @@ function startPlayer(){
 
   hideError();
 
-  setLoading("Preparing Stream...");
-
-  playerStarted = false;
-
   if(!streamURL){
 
     showError(
-      "STREAM NOT FOUND",
-      "Stream URL မရရှိပါ။ HOT MATCHES မှ ပြန်ရွေးချယ်ပါ။"
+      "NO STREAM",
+      "Stream URL မရရှိပါ။"
     );
 
     return;
@@ -918,7 +739,7 @@ function startPlayer(){
   if(!validURL(streamURL)){
 
     showError(
-      "INVALID STREAM",
+      "INVALID URL",
       "Stream URL ပုံစံ မမှန်ပါ။"
     );
 
@@ -926,10 +747,10 @@ function startPlayer(){
 
   }
 
-  document.getElementById("format").textContent =
-    getFormat(streamURL);
-
-  const path = getExtension(streamURL);
+  const path = streamURL
+    .split("?")[0]
+    .split("#")[0]
+    .toLowerCase();
 
   if(path.endsWith(".m3u8")){
 
@@ -939,13 +760,13 @@ function startPlayer(){
 
     playDASH(streamURL);
 
-  }else if(path.endsWith(".flv")){
-
-    playMPEGTS(streamURL,true);
-
   }else if(path.endsWith(".ts")){
 
     playMPEGTS(streamURL,false);
+
+  }else if(path.endsWith(".flv")){
+
+    playMPEGTS(streamURL,true);
 
   }else{
 
@@ -953,33 +774,20 @@ function startPlayer(){
 
   }
 
-  document.getElementById("mode").textContent =
-    currentMode;
-
-  document.getElementById("serverInfo").textContent =
-    "Format: " + getFormat(streamURL) +
-    " | Playback: " + currentMode;
-
 }
 
 /* VIDEO EVENTS */
 
 video.addEventListener("playing",function(){
 
-  playerStarted = true;
-
   hideLoading();
   hideError();
-
-  setStatus("PLAYING");
 
 });
 
 video.addEventListener("waiting",function(){
 
   setLoading("Buffering...");
-
-  setStatus("BUFFERING");
 
 });
 
@@ -989,39 +797,20 @@ video.addEventListener("canplay",function(){
 
 });
 
-video.addEventListener("pause",function(){
-
-  if(!video.ended){
-    setStatus("PAUSED");
-  }
-
-});
-
-video.addEventListener("ended",function(){
-
-  setStatus("ENDED");
-
-  showError(
-    "STREAM ENDED",
-    "ဒီ Stream ပြီးဆုံးသွားပါပြီ။"
-  );
-
-});
-
 video.addEventListener("error",function(){
 
   if(!hlsInstance && !dashInstance && !mpegInstance){
 
     showError(
       "VIDEO ERROR",
-      "ဒီ Video Format ကို Browser က ဖွင့်မရပါ။ External Player ကို စမ်းကြည့်ပါ။"
+      "ဒီ Stream ကို Browser မှာ ဖွင့်မရပါ။"
     );
 
   }
 
 });
 
-/* BUTTON CONTROLS */
+/* CONTROLS */
 
 window.togglePlay = function(){
 
@@ -1044,8 +833,6 @@ window.toggleMute = function(){
 
   video.muted = !video.muted;
 
-  setStatus(video.muted ? "MUTED" : "PLAYING");
-
 };
 
 window.changeVolume = function(value){
@@ -1055,7 +842,7 @@ window.changeVolume = function(value){
   document.getElementById("volumeValue").textContent =
     value + "%";
 
-  if(Number(value) > 0){
+  if(Number(value)>0){
     video.muted = false;
   }
 
@@ -1103,18 +890,9 @@ window.retryStream = function(){
 
 window.openExternal = function(packageName){
 
-  if(!streamURL){
+  if(!streamURL || !validURL(streamURL)){
 
     alert("Stream URL မရှိပါ။");
-
-    return;
-
-  }
-
-  if(!validURL(streamURL)){
-
-    alert("Invalid Stream URL");
-
     return;
 
   }
@@ -1131,8 +909,6 @@ window.openExternal = function(packageName){
     "package=" + packageName + ";" +
     "type=video/*;" +
     "end";
-
-  setStatus("OPENING EXTERNAL PLAYER");
 
   window.location.href = intentURL;
 
@@ -1154,9 +930,11 @@ window.goBack = function(){
 
 };
 
-/* ANDROID TV / BOX REMOTE */
+/* TV / BOX REMOTE */
 
 document.addEventListener("keydown",function(event){
+
+  const active = document.activeElement;
 
   if(
     event.key === "Backspace" ||
@@ -1182,45 +960,13 @@ document.addEventListener("keydown",function(event){
 
   if(
     event.key === " " ||
-    event.key === "Enter" ||
     event.key === "MediaPlayPause"
   ){
-
-    const active = document.activeElement;
 
     if(active && active.tagName === "BUTTON") return;
 
     event.preventDefault();
-
     togglePlay();
-
-  }
-
-  if(event.key === "ArrowUp"){
-
-    event.preventDefault();
-
-    video.volume = Math.min(1,video.volume + 0.1);
-
-    document.getElementById("volume").value =
-      Math.round(video.volume*100);
-
-    document.getElementById("volumeValue").textContent =
-      Math.round(video.volume*100) + "%";
-
-  }
-
-  if(event.key === "ArrowDown"){
-
-    event.preventDefault();
-
-    video.volume = Math.max(0,video.volume - 0.1);
-
-    document.getElementById("volume").value =
-      Math.round(video.volume*100);
-
-    document.getElementById("volumeValue").textContent =
-      Math.round(video.volume*100) + "%";
 
   }
 
@@ -1233,6 +979,34 @@ document.addEventListener("keydown",function(event){
   if(event.key === "MediaPause"){
 
     video.pause();
+
+  }
+
+  if(event.key === "ArrowUp" && active.tagName !== "INPUT"){
+
+    event.preventDefault();
+
+    video.volume = Math.min(1,video.volume + .1);
+
+    document.getElementById("volume").value =
+      Math.round(video.volume*100);
+
+    document.getElementById("volumeValue").textContent =
+      Math.round(video.volume*100)+"%";
+
+  }
+
+  if(event.key === "ArrowDown" && active.tagName !== "INPUT"){
+
+    event.preventDefault();
+
+    video.volume = Math.max(0,video.volume - .1);
+
+    document.getElementById("volume").value =
+      Math.round(video.volume*100);
+
+    document.getElementById("volumeValue").textContent =
+      Math.round(video.volume*100)+"%";
 
   }
 
