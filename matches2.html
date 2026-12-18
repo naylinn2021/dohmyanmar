@@ -13,7 +13,6 @@
  --gold:#c49a42;
  --gold2:#ffe2a0;
  --text:#f4f1e9;
- --muted:#999;
  --line:#44351b;
 }
 
@@ -54,19 +53,11 @@ header{
 
 .logo span{color:white}
 
-.live-indicator{
- color:#ff5555;
- font-size:9px;
- font-weight:bold;
-}
-
 .container{
  max-width:1100px;
  margin:auto;
  padding:9px;
 }
-
-/* COMPACT HERO */
 
 .hero{
  background:linear-gradient(120deg,#2b210f,#111);
@@ -80,7 +71,6 @@ header{
  display:flex;
  align-items:center;
  justify-content:space-between;
- gap:5px;
 }
 
 .hero h1{
@@ -95,6 +85,12 @@ header{
  font-size:9px;
 }
 
+.live-indicator{
+ color:#ff5555;
+ font-size:9px;
+ font-weight:bold;
+}
+
 .stats{
  display:flex;
  gap:5px;
@@ -103,7 +99,6 @@ header{
 
 .stat{
  flex:1;
- min-width:0;
  background:#ffffff09;
  border:1px solid #ffffff15;
  border-radius:5px;
@@ -112,7 +107,6 @@ header{
 }
 
 .stat strong{
- display:inline;
  color:var(--gold2);
  font-size:15px;
 }
@@ -123,8 +117,6 @@ header{
  font-size:8px;
  margin-top:2px;
 }
-
-/* RETRO BUTTONS */
 
 .toolbar{
  display:flex;
@@ -137,7 +129,6 @@ header{
 .search{
  flex:1;
  min-width:120px;
- width:100%;
  background:#14120e;
  border:1px solid #514124;
  color:white;
@@ -158,19 +149,7 @@ header{
  font-size:9px;
  font-weight:bold;
  cursor:pointer;
- box-shadow:inset 0 1px #ffffff20,
- 0 2px 2px #000;
- transition:.15s;
-}
-
-.retro:active{
- transform:translateY(1px);
-}
-
-.retro.active{
- background:linear-gradient(#f2d28a,#a87828);
- color:#171109;
- border-color:#ffe3a0;
+ box-shadow:inset 0 1px #ffffff20,0 2px 2px #000;
 }
 
 .retro:focus-visible,
@@ -179,10 +158,10 @@ header{
  outline-offset:2px;
 }
 
-.controls{
- display:flex;
- gap:5px;
- flex-wrap:wrap;
+.retro.active{
+ background:linear-gradient(#f2d28a,#a87828);
+ color:#171109;
+ border-color:#ffe3a0;
 }
 
 .section-title{
@@ -202,8 +181,6 @@ header{
  color:#888;
  font-size:9px;
 }
-
-/* MATCH CARDS */
 
 .matches{
  display:grid;
@@ -326,8 +303,6 @@ header{
  padding:16px 5px;
 }
 
-/* PLAYER */
-
 .player-page{
  display:none;
  position:fixed;
@@ -343,18 +318,9 @@ header{
  margin:auto;
 }
 
-.back{
- margin-bottom:8px;
-}
-
 .player-heading{
  text-align:center;
  padding:10px 5px;
-}
-
-.player-heading h2{
- color:var(--gold2);
- font-size:16px;
 }
 
 .player-teams{
@@ -434,25 +400,14 @@ header{
  margin-top:10px;
 }
 
-/* RESPONSIVE */
-
 @media(max-width:700px){
- .matches{
-  grid-template-columns:repeat(2,minmax(0,1fr));
- }
+ .matches{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
 @media(max-width:420px){
- .matches{
-  grid-template-columns:1fr;
- }
- .match{padding:10px}
+ .matches{grid-template-columns:1fr}
 }
 
-@media(min-width:1100px){
- .container{padding:12px}
- .matches{gap:9px}
-}
 </style>
 </head>
 
@@ -460,13 +415,17 @@ header{
 
 <header>
  <div class="nav">
+
   <div class="logo">G⚽LD <span>PREMIUM</span></div>
-  <div class="controls">
+
+  <div style="display:flex;gap:5px">
    <button class="retro" id="langBtn"
     onclick="toggleLanguage()">🇲🇲 MM</button>
+
    <button class="retro" id="refreshBtn"
     onclick="loadMatches()">↻ REFRESH</button>
   </div>
+
  </div>
 </header>
 
@@ -490,7 +449,7 @@ header{
 
   <div class="stat">
    <strong id="total">0</strong>
-   <small data-en="TOTAL" data-mm="ပွဲစဉ်">TOTAL</small>
+   <small data-en="TOTAL" data-mm="စုစုပေါင်း">TOTAL</small>
   </div>
 
   <div class="stat">
@@ -535,9 +494,7 @@ header{
  <div class="loading">LOADING MATCHES...</div>
 </div>
 
-<div class="footer">
- GOLD PREMIUM SPORTS
-</div>
+<div class="footer">GOLD PREMIUM SPORTS</div>
 
 </main>
 
@@ -545,7 +502,7 @@ header{
 
  <div class="player-box">
 
-  <button class="retro back" onclick="closePlayer()">
+  <button class="retro" onclick="closePlayer()">
    ← <span data-en="BACK" data-mm="နောက်သို့">BACK</span>
   </button>
 
@@ -595,7 +552,6 @@ const EXTERNAL_PACKAGE="com.genuine.leone";
 
 let allMatches=[];
 let currentFilter="all";
-let selectedMatch=null;
 let currentLanguage="en";
 let currentStreams=[];
 let isLoading=false;
@@ -604,7 +560,7 @@ const translations={
  en:{
   search:"Search team or league...",
   loading:"LOADING MATCHES...",
-  unavailable:"Unable to load matches. Please check API connection or CORS settings.",
+  unavailable:"Unable to load matches. Check API connection.",
   empty:"NO MATCHES FOUND",
   time:"Time unavailable",
   updated:"UPDATED",
@@ -614,15 +570,12 @@ const translations={
   details:"▶ MATCH DETAILS",
   noStream:"No available stream",
   refresh:"↻ REFRESH",
-  refreshing:"LOADING...",
-  total:"TOTAL",
-  liveCount:"LIVE",
-  upcomingCount:"UPCOMING"
+  refreshing:"LOADING..."
  },
  mm:{
   search:"အသင်း သို့မဟုတ် လိဂ် ရှာရန်...",
   loading:"ပွဲစဉ်များ ရယူနေသည်...",
-  unavailable:"ပွဲစဉ်များ ရယူ၍မရပါ။ API Connection ကိုစစ်ဆေးပါ။",
+  unavailable:"API ချိတ်ဆက်မှု မအောင်မြင်ပါ။",
   empty:"ပွဲစဉ် မတွေ့ရှိပါ",
   time:"အချိန် မရရှိပါ",
   updated:"ပြင်ဆင်ချိန်",
@@ -632,10 +585,7 @@ const translations={
   details:"▶ ပွဲစဉ်အသေးစိတ်",
   noStream:"Stream မရရှိသေးပါ",
   refresh:"↻ ပြန်တင်",
-  refreshing:"ရယူနေသည်...",
-  total:"စုစုပေါင်း",
-  liveCount:"တိုက်ရိုက်",
-  upcomingCount:"လာမည်"
+  refreshing:"ရယူနေသည်..."
  }
 };
 
@@ -643,7 +593,93 @@ function tr(key){
  return translations[currentLanguage][key];
 }
 
+/* LEAGUE ENGLISH DICTIONARY */
+
+const leagueMap={
+
+ "ngoại hạng anh":"Premier League",
+ "ngoai hang anh":"Premier League",
+ "premier league":"Premier League",
+
+ "vđqg tây ban nha":"La Liga",
+ "vđqg tbn":"La Liga",
+ "la liga":"La Liga",
+
+ "vđqg đức":"Bundesliga",
+ "vđqg duc":"Bundesliga",
+ "bundesliga":"Bundesliga",
+
+ "vđqg ý":"Serie A",
+ "vđqg y":"Serie A",
+ "serie a":"Serie A",
+
+ "vđqg pháp":"Ligue 1",
+ "vđqg phap":"Ligue 1",
+ "ligue 1":"Ligue 1",
+
+ "cúp c1 châu âu":"UEFA Champions League",
+ "cup c1 chau au":"UEFA Champions League",
+ "uefa champions league":"UEFA Champions League",
+
+ "cúp c2 châu âu":"UEFA Europa League",
+ "cup c2 chau au":"UEFA Europa League",
+ "uefa europa league":"UEFA Europa League",
+
+ "cúp c3 châu âu":"UEFA Conference League",
+ "uefa conference league":"UEFA Conference League",
+
+ "vđqg việt nam":"V.League 1",
+ "v-league":"V.League 1",
+
+ "vđqg nhật bản":"J1 League",
+ "j1 league":"J1 League",
+
+ "vđqg hàn quốc":"K League 1",
+ "k league 1":"K League 1",
+
+ "vđqg bồ đào nha":"Primeira Liga",
+ "primeira liga":"Primeira Liga",
+
+ "vđqg hà lan":"Eredivisie",
+ "eredivisie":"Eredivisie",
+
+ "vđqg mỹ":"MLS",
+ "major league soccer":"MLS",
+
+ "cúp fa anh":"FA Cup",
+ "fa cup":"FA Cup",
+
+ "cúp liên đoàn anh":"EFL Cup",
+ "efl cup":"EFL Cup",
+
+ "siêu cúp châu âu":"UEFA Super Cup",
+ "uefa super cup":"UEFA Super Cup",
+
+ "vđqg thổ nhĩ kỳ":"Süper Lig",
+ "super lig":"Süper Lig",
+
+ "vđqg brazil":"Brasileirão",
+ "brasileirao":"Brasileirão"
+
+};
+
+function getLeague(m){
+
+ const raw=String(
+  m.competitionName ??
+  m.competition?.name ??
+  "SPORTS"
+ ).trim();
+
+ const key=raw.toLocaleLowerCase();
+
+ return leagueMap[key] || raw;
+}
+
+/* LANGUAGE */
+
 function toggleLanguage(){
+
  currentLanguage=currentLanguage==="en"?"mm":"en";
 
  document.getElementById("langBtn").textContent=
@@ -654,12 +690,16 @@ function toggleLanguage(){
  });
 
  document.getElementById("search").placeholder=tr("search");
- document.getElementById("refreshBtn").textContent=tr("refresh");
 
  renderMatches();
+
+ document.getElementById("refreshBtn").textContent=tr("refresh");
 }
 
+/* STATUS */
+
 function getStatus(m){
+
  let s=String(
   m.match_status??m.matchStatus??""
  ).toLowerCase();
@@ -674,6 +714,7 @@ function getStatus(m){
 }
 
 function getTime(m){
+
  let t=Number(m.match_time??m.matchTime??0);
 
  if(!t)return tr("time");
@@ -692,6 +733,7 @@ function getTime(m){
 }
 
 function getScores(m){
+
  let h=m.homeScore??m.home_scores??[];
  let a=m.awayScore??m.away_scores??[];
 
@@ -705,6 +747,7 @@ function getScores(m){
 }
 
 function normalize(data){
+
  let source=data.matches??data.data??data.result??data;
  let list=[];
 
@@ -721,6 +764,7 @@ function normalize(data){
 }
 
 function getTeam(m,side){
+
  if(side==="home"){
   return {
    name:m.homeTeamName??m.home_team?.name??"Home",
@@ -734,49 +778,42 @@ function getTeam(m,side){
  };
 }
 
-function getLeague(m){
- return m.competitionName??
-  m.competition?.name??"SPORTS";
+function getLeagueLogo(m){
+ return m.competitionLogo??m.competition?.logo??"";
 }
 
-function getLeagueLogo(m){
- return m.competitionLogo??
-  m.competition?.logo??"";
-}
+/* STREAMS */
 
 function getStreams(m){
+
  let result=[];
  let anchors=m.anchorAppointmentVoList;
 
  if(Array.isArray(anchors)){
+
   anchors.forEach(anchor=>{
+
    if(!anchor)return;
 
-   if(anchor.playStreamAddress2){
-    result.push({
-     url:anchor.playStreamAddress2
-    });
-   }
+   if(anchor.playStreamAddress2)
+    result.push({url:anchor.playStreamAddress2});
 
    if(Array.isArray(anchor.servers)){
     anchor.servers.forEach(url=>{
-     if(typeof url==="string"){
+     if(typeof url==="string")
       result.push({url});
-     }
     });
    }
 
-   if(anchor.playStreamAddress){
-    result.push({
-     url:anchor.playStreamAddress
-    });
-   }
+   if(anchor.playStreamAddress)
+    result.push({url:anchor.playStreamAddress});
+
   });
+
  }
 
- if(m.video_url){
+ if(m.video_url)
   result.push({url:m.video_url});
- }
 
  return result.filter((v,i,a)=>
   v.url&&/^https?:\/\//i.test(v.url)&&
@@ -789,6 +826,7 @@ function getStreams(m){
 async function loadMatches(){
 
  if(isLoading)return;
+
  isLoading=true;
 
  const btn=document.getElementById("refreshBtn");
@@ -801,13 +839,12 @@ async function loadMatches(){
    {cache:"no-store"}
   );
 
-  if(!response.ok)throw new Error("API failed");
+  if(!response.ok)
+   throw new Error("API connection failed");
 
   const data=await response.json();
 
-  let list=normalize(data);
-
-  allMatches=list.filter(m=>{
+  allMatches=normalize(data).filter(m=>{
    const sport=Number(m.sportId??m.sport_id??1);
    return sport===1;
   });
@@ -833,9 +870,10 @@ async function loadMatches(){
   btn.textContent=tr("refresh");
 
  }
+
 }
 
-/* RENDER */
+/* RENDER MATCHES */
 
 function renderMatches(){
 
@@ -939,18 +977,19 @@ function renderMatches(){
   `;
 
  }).join("");
+
 }
 
 /* OPEN MATCH */
 
 function openMatch(index){
 
- selectedMatch=allMatches[index];
+ const m=allMatches[index];
 
- if(!selectedMatch)return;
+ if(!m)return;
 
- const home=getTeam(selectedMatch,"home");
- const away=getTeam(selectedMatch,"away");
+ const home=getTeam(m,"home");
+ const away=getTeam(m,"away");
 
  document.getElementById("homeName").textContent=home.name;
  document.getElementById("awayName").textContent=away.name;
@@ -958,19 +997,17 @@ function openMatch(index){
  document.getElementById("homeLogo").src=home.logo;
  document.getElementById("awayLogo").src=away.logo;
 
- document.getElementById("playerLeague").textContent=
-  getLeague(selectedMatch);
+ document.getElementById("playerLeague").textContent=getLeague(m);
+ document.getElementById("playerTime").textContent=getTime(m);
 
- document.getElementById("playerTime").textContent=
-  getTime(selectedMatch);
-
- renderServers(selectedMatch);
+ renderServers(m);
 
  document.getElementById("playerPage").style.display="block";
  document.body.style.overflow="hidden";
+
 }
 
-/* SERVER */
+/* SERVERS */
 
 function renderServers(m){
 
@@ -979,7 +1016,8 @@ function renderServers(m){
  currentStreams=getStreams(m);
 
  if(!currentStreams.length){
-  box.innerHTML='<div style="color:#aaa;font-size:11px">'+
+  box.innerHTML=
+   '<div style="color:#aaa;font-size:11px">'+
    tr("noStream")+'</div>';
   return;
  }
@@ -989,6 +1027,7 @@ function renderServers(m){
    ▶ SERVER ${i+1}
   </button>
  `).join("");
+
 }
 
 /* EXTERNAL PLAYER */
@@ -1022,6 +1061,8 @@ function launchPlayer(index){
 
 }
 
+/* CLOSE */
+
 function closePlayer(){
 
  document.getElementById("playerPage").style.display="none";
@@ -1051,7 +1092,7 @@ document.querySelectorAll("[data-filter]").forEach(btn=>{
 document.getElementById("search")
  .addEventListener("input",renderMatches);
 
-/* AUTO REFRESH 60 SECONDS */
+/* AUTO REFRESH */
 
 loadMatches();
 
@@ -1060,5 +1101,6 @@ setInterval(()=>{
 },60000);
 
 </script>
+
 </body>
 </html>
