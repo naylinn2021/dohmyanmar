@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'api/live-channels.json '
+      - 'api/live-channels'
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
