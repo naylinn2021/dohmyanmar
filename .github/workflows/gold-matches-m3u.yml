@@ -86,7 +86,7 @@ jobs:
                       ):
                           streams.append(stream_url)
 
-              for index, stream in enumerate(streams[:3], start=1):
+              for index, stream in enumerate(streams[:4], start=1):
 
                   channel_name = f"{title} | Server {index}"
 
