@@ -1,0 +1,91 @@
+name: Generate Live Channels M3U
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'api/live-channels'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-m3u:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Convert JSON to M3U
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+
+          with open("api/live-channels", "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          channels = data.get("channels", [])
+          lines = ["#EXTM3U"]
+
+          for ch in channels:
+              name = str(ch.get("name", "Unknown"))
+              url = (
+                  ch.get("streamUrl")
+                  or ch.get("stream_url")
+                  or ch.get("primaryUrl")
+                  or ch.get("url")
+                  or ""
+              )
+
+              if not url:
+                  continue
+
+              logo = (
+                  ch.get("logoUrl")
+                  or ch.get("logo_url")
+                  or ch.get("logo")
+                  or ""
+              )
+
+              group = (
+                  ch.get("group")
+                  or ch.get("category")
+                  or ch.get("country")
+                  or "Other"
+              )
+
+              channel_id = ch.get("id", "")
+
+              def clean(value):
+                  return str(value).replace('"', "'").replace("\n", " ")
+
+              lines.append(
+                  f'#EXTINF:-1 tvg-id="{clean(channel_id)}" '
+                  f'tvg-logo="{clean(logo)}" '
+                  f'group-title="{clean(group)}",{clean(name)}'
+              )
+              lines.append(str(url).strip())
+
+          os.makedirs("api", exist_ok=True)
+
+          with open("api/live-channels.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(lines) + "\n")
+
+          print(f"Converted {len(channels)} channels.")
+          PY
+
+      - name: Commit generated M3U
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/live-channels.m3u
+          if ! git diff --cached --quiet; then
+            git commit -m "Update live channels M3U"
+            git push
+          else
+            echo "No M3U changes."
+          fi
