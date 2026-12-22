@@ -42,6 +42,7 @@ jobs:
           count = 0
 
           for match in matches.values():
+
               home = match.get("homeTeam") or {}
               away = match.get("awayTeam") or {}
               competition = match.get("competition") or {}
@@ -70,17 +71,24 @@ jobs:
               streams = []
 
               for anchor in match.get("anchorAppointmentVoList", []):
-                  for url in anchor.get("streamUrls", []):
-                      parsed = urlparse(url)
+                  for stream_url in anchor.get("streamUrls", []):
 
-                      if parsed.scheme == "https" and parsed.netloc and parsed.path.endswith(".m3u8"):
-                          if url not in streams:
-                              streams.append(url)
+                      if not isinstance(stream_url, str):
+                          continue
 
-              for index, stream in enumerate(streams, start=1):
-                  channel_name = title
-                  if len(streams) > 1:
-                      channel_name += f" | Server {index}"
+                      parsed = urlparse(stream_url)
+
+                      if (
+                          parsed.scheme == "https"
+                          and parsed.netloc
+                          and parsed.path.lower().endswith((".m3u8", ".flv"))
+                          and stream_url not in streams
+                      ):
+                          streams.append(stream_url)
+
+              for index, stream in enumerate(streams[:3], start=1):
+
+                  channel_name = f"{title} | Server {index}"
 
                   lines.append(
                       f'#EXTINF:-1{logo_attr} group-title="{league}",{channel_name}'
@@ -92,12 +100,14 @@ jobs:
               file.write("\n".join(lines) + "\n")
 
           print(f"Generated {count} M3U entries")
+
           PY
 
       - name: Commit M3U
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add gold-matches.m3u
 
           if ! git diff --cached --quiet; then
@@ -106,3 +116,4 @@ jobs:
           else
             echo "No M3U changes"
           fi
+
