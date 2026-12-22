@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'https://gavangtv-api.adviceme.io/api/v1/matches?webType=gavang'
+      - 'api/live-channels.json '
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
