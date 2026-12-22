@@ -1,59 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/df2ae58b9e658494b940b0bd782901b8.png" group-title="Vietnam National Champion League",Hoang Anh Gia Lai vs Hong Linh Ha Tinh | LIVE | Hiệp 2: 91' | Server 1
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/df2ae58b9e658494b940b0bd782901b8.png" group-title="Vietnam National Champion League",Hoang Anh Gia Lai vs Hong Linh Ha Tinh | LIVE | Hiệp 2: 91' | Server 2
-https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png" group-title="Vietnam National Champion League",Ninh Binh FC vs The Cong-Viettel | LIVE | Hiệp 1: 46' | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png" group-title="Vietnam National Champion League",Ninh Binh FC vs The Cong-Viettel | LIVE | Hiệp 1: 46' | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e968db5c732912f533c10dd5eb9da8fd.png" group-title="Thai League 1",Rayong FC vs Sisaket United | LIVE | Hiệp 1: 46' | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e968db5c732912f533c10dd5eb9da8fd.png" group-title="Thai League 1",Rayong FC vs Sisaket United | LIVE | Hiệp 1: 46' | Server 2
-https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="Indian Super League",Bengaluru FC vs Minerva Punjab | LIVE | Hiệp 1: 16' | Server 1
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="Indian Super League",Bengaluru FC vs Minerva Punjab | LIVE | Hiệp 1: 16' | Server 2
-https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png" group-title="Turkish Cup",Konyaspor vs Umraniyespor | LIVE | Hiệp 1: 16' | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png" group-title="Turkish Cup",Konyaspor vs Umraniyespor | LIVE | Hiệp 1: 16' | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="Thai League 1",True Bangkok United vs Singha Chiangrai United | LIVE | 19:00 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="Thai League 1",True Bangkok United vs Singha Chiangrai United | LIVE | Hiệp 2: 78' | Server 1
 https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="Thai League 1",True Bangkok United vs Singha Chiangrai United | LIVE | 19:00 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="Thai League 1",True Bangkok United vs Singha Chiangrai United | LIVE | Hiệp 2: 78' | Server 2
 https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png" group-title="Indonesian Super League",Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri | LIVE | 19:00 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png" group-title="Indonesian Super League",Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri | LIVE | Hiệp 2: 78' | Server 1
 https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png" group-title="Indonesian Super League",Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri | LIVE | 19:00 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png" group-title="Indonesian Super League",Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri | LIVE | Hiệp 2: 78' | Server 2
 https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta | LIVE | 19:00 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta | LIVE | HT | Server 1
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta | LIVE | 19:00 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta | LIVE | HT | Server 2
 https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png" group-title="Saudi Arabia Division 1",Al-Raed SFC vs Al-Jandal | LIVE | 19:15 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png" group-title="Saudi Arabia Division 1",Al-Raed SFC vs Al-Jandal | LIVE | Hiệp 2: 63' | Server 1
 https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png" group-title="Saudi Arabia Division 1",Al-Raed SFC vs Al-Jandal | LIVE | 19:15 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png" group-title="Saudi Arabia Division 1",Al-Raed SFC vs Al-Jandal | LIVE | Hiệp 2: 63' | Server 2
 https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png" group-title="Saudi Arabia Division 1",Al Zulfi vs Al Okhdood | LIVE | 19:15 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png" group-title="Saudi Arabia Division 1",Al Zulfi vs Al Okhdood | LIVE | Hiệp 2: 63' | Server 1
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png" group-title="Saudi Arabia Division 1",Al Zulfi vs Al Okhdood | LIVE | 19:15 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png" group-title="Saudi Arabia Division 1",Al Zulfi vs Al Okhdood | LIVE | Hiệp 2: 63' | Server 2
 https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f7125ac52f62da0cb062b5b97076979.png" group-title="Oman Professional League",Samail vs Oman Club | 19:45 22/12 | Server 1
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f7125ac52f62da0cb062b5b97076979.png" group-title="Oman Professional League",Samail vs Oman Club | 19:45 22/12 | Server 2
-https://live2.zktsva.app/live/303098.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png" group-title="Oman Professional League",Dhofar SCSC vs Bahla SC | 20:10 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png" group-title="Oman Professional League",Dhofar SCSC vs Bahla SC | LIVE | Hiệp 1: 23' | Server 1
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png" group-title="Oman Professional League",Dhofar SCSC vs Bahla SC | 20:10 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png" group-title="Oman Professional League",Dhofar SCSC vs Bahla SC | LIVE | Hiệp 1: 23' | Server 2
 https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png" group-title="Turkish Cup",Kasimpasa vs Yeni Malatyaspor | 20:30 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png" group-title="Turkish Cup",Kasimpasa vs Yeni Malatyaspor | LIVE | Hiệp 1: 3' | Server 1
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png" group-title="Turkish Cup",Kasimpasa vs Yeni Malatyaspor | 20:30 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png" group-title="Turkish Cup",Kasimpasa vs Yeni Malatyaspor | LIVE | Hiệp 1: 3' | Server 2
 https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c510dae5d95168f431d517cb0d7fdad9.png" group-title="Indian Super League",FC Goa vs Mohun Bagan Super Giant | 21:00 22/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c510dae5d95168f431d517cb0d7fdad9.png" group-title="Indian Super League",FC Goa vs Mohun Bagan Super Giant | LIVE | 21:00 22/12 | Server 1
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c510dae5d95168f431d517cb0d7fdad9.png" group-title="Indian Super League",FC Goa vs Mohun Bagan Super Giant | 21:00 22/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c510dae5d95168f431d517cb0d7fdad9.png" group-title="Indian Super League",FC Goa vs Mohun Bagan Super Giant | LIVE | 21:00 22/12 | Server 2
 https://live2.zktsva.app/live/307240.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/46e02b8dea22b2951976d1262dd0279f.png" group-title="Azerbaijan Premier League",Sumgayit FK vs FK Kapaz Ganca | 22:00 22/12 | Server 1
 https://live2.zktsva.app/live/289650.m3u8
