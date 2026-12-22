@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'api/live-channels'
+      - 'https://admin.durbarsportz.workers.dev/api/matches?_t=1796868924398'
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
