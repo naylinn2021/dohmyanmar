@@ -1,20 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e9f797958c647b62a4fc004c20e48a05.png" group-title="Mexico Liga MX Femenil",Club America Women vs Monterrey Women | LIVE | Hiệp 1: 49' | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e9f797958c647b62a4fc004c20e48a05.png" group-title="Mexico Liga MX Femenil",Club America Women vs Monterrey Women | LIVE | Hiệp 1: 49' | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/320ff18ba51acdf34c92311dec8186a7.png" group-title="Indonesian Super League",Madura United vs Persita Tangerang | 15:30 23/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/320ff18ba51acdf34c92311dec8186a7.png" group-title="Indonesian Super League",Madura United vs Persita Tangerang | 15:30 23/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol | 16:30 23/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol | LIVE | 16:30 23/12 | Server 1
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol | 16:30 23/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png" group-title="Japanese Emperor's Cup",Machida Zelvia vs Kashiwa Reysol | LIVE | 16:30 23/12 | Server 2
 https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png" group-title="Japanese Emperor's Cup",Sanfrecce Hiroshima vs Gamba Osaka | 16:30 23/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png" group-title="Japanese Emperor's Cup",Sanfrecce Hiroshima vs Gamba Osaka | LIVE | 16:30 23/12 | Server 1
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png" group-title="Japanese Emperor's Cup",Sanfrecce Hiroshima vs Gamba Osaka | 16:30 23/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png" group-title="Japanese Emperor's Cup",Sanfrecce Hiroshima vs Gamba Osaka | LIVE | 16:30 23/12 | Server 2
 https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/320ff18ba51acdf34c92311dec8186a7.png" group-title="Indonesian Super League",Madura United vs Persita Tangerang | LIVE | HT | Server 1
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/320ff18ba51acdf34c92311dec8186a7.png" group-title="Indonesian Super League",Madura United vs Persita Tangerang | LIVE | HT | Server 2
+https://live2.zktsva.app/live/307240.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9dbbcf5ac9247c588c24a99cc0a0e8f5.png" group-title="Turkish Cup",Bandirmaspor vs Genclerbirligi S.K. | 17:00 23/12 | Server 1
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9dbbcf5ac9247c588c24a99cc0a0e8f5.png" group-title="Turkish Cup",Bandirmaspor vs Genclerbirligi S.K. | 17:00 23/12 | Server 2
@@ -175,6 +171,10 @@ https://live2.zktsva.app/live/931452.flv
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5e5f56f16382d66ff8bcdb20bd309169.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Nasr Dubai vs Khor Fakkan SSC | 19:50 24/12 | Server 2
 https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/41c77ffca92885bc3f98f8a76f4698b3.png" group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien | 20:00 24/12 | Server 1
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/41c77ffca92885bc3f98f8a76f4698b3.png" group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien | 20:00 24/12 | Server 2
+https://live2.zktsva.app/live/289650.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/80e44a97384b61801716ab030c10bfd1.png" group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC | 20:00 24/12 | Server 1
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/80e44a97384b61801716ab030c10bfd1.png" group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC | 20:00 24/12 | Server 2
