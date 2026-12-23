@@ -1,39 +1,35 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png" group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr | LIVE | Hiệp 1: 18' | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png" group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr | LIVE | HT | Server 1
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png" group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr | LIVE | Hiệp 1: 18' | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png" group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr | LIVE | HT | Server 2
 https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0688ed133dadf5f09bb94c8414ec5565.png" group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon | LIVE | Hiệp 1: 18' | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0688ed133dadf5f09bb94c8414ec5565.png" group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon | LIVE | HT | Server 1
 https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0688ed133dadf5f09bb94c8414ec5565.png" group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon | LIVE | Hiệp 1: 18' | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0688ed133dadf5f09bb94c8414ec5565.png" group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon | LIVE | HT | Server 2
 https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png" group-title="Saudi Arabia Division 1",Hajer vs Damac | LIVE | Hiệp 2: 88' | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png" group-title="Saudi Arabia Division 1",Hajer vs Damac | LIVE | Hiệp 2: 88' | Server 2
-https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png" group-title="Egyptian Premier League",Al Masry vs El Gounah | LIVE | Hiệp 2: 63' | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png" group-title="Egyptian Premier League",Al Masry vs El Gounah | LIVE | Hiệp 2: 93' | Server 1
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png" group-title="Egyptian Premier League",Al Masry vs El Gounah | LIVE | Hiệp 2: 63' | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png" group-title="Egyptian Premier League",Al Masry vs El Gounah | LIVE | Hiệp 2: 93' | Server 2
 https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="Greek Cup",AE Kifisias vs Kalamata F.C | LIVE | Hiệp 2: 63' | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="Greek Cup",AE Kifisias vs Kalamata F.C | LIVE | Hiệp 2: 93' | Server 1
 https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="Greek Cup",AE Kifisias vs Kalamata F.C | LIVE | Hiệp 2: 63' | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="Greek Cup",AE Kifisias vs Kalamata F.C | LIVE | Hiệp 2: 93' | Server 2
 https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png" group-title="Greek Cup",OFI Crete FC vs Asteras Aktor | LIVE | Hiệp 2: 63' | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png" group-title="Greek Cup",OFI Crete FC vs Asteras Aktor | LIVE | Hiệp 2: 93' | Server 1
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png" group-title="Greek Cup",OFI Crete FC vs Asteras Aktor | LIVE | Hiệp 2: 63' | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png" group-title="Greek Cup",OFI Crete FC vs Asteras Aktor | LIVE | Hiệp 2: 93' | Server 2
 https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f32f196f677a402e01f3c8807a2318a1.png" group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC | LIVE | Hiệp 1: 43' | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f32f196f677a402e01f3c8807a2318a1.png" group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC | LIVE | Hiệp 2: 58' | Server 1
 https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f32f196f677a402e01f3c8807a2318a1.png" group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC | LIVE | Hiệp 1: 43' | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f32f196f677a402e01f3c8807a2318a1.png" group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC | LIVE | Hiệp 2: 58' | Server 2
 https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c57a2fc40564fdcb7c1428215105372a.png" group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon | LIVE | Hiệp 1: 18' | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c57a2fc40564fdcb7c1428215105372a.png" group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon | LIVE | HT | Server 1
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c57a2fc40564fdcb7c1428215105372a.png" group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon | LIVE | Hiệp 1: 18' | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c57a2fc40564fdcb7c1428215105372a.png" group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon | LIVE | HT | Server 2
 https://live2.zktsva.app/live/303098.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4d15f8d9d3cdbbe522ac63ff1dff3b3b.png" group-title="Greek Cup",PAOK Saloniki vs AEL Larisa | 00:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4d15f8d9d3cdbbe522ac63ff1dff3b3b.png" group-title="Greek Cup",PAOK Saloniki vs AEL Larisa | LIVE | 00:00 24/12 | Server 1
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4d15f8d9d3cdbbe522ac63ff1dff3b3b.png" group-title="Greek Cup",PAOK Saloniki vs AEL Larisa | 00:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4d15f8d9d3cdbbe522ac63ff1dff3b3b.png" group-title="Greek Cup",PAOK Saloniki vs AEL Larisa | LIVE | 00:00 24/12 | Server 2
 https://live2.zktsva.app/live/301238.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cafa9c1ed9b974a8306fd1a5b1f4ae16.png" group-title="Albanian Super league",Vllaznia Shkoder vs FK Vora | 00:30 24/12 | Server 1
 https://live2.zktsva.app/live/289650.m3u8
