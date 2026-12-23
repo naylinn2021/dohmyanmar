@@ -1,59 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png" group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr | LIVE | HT | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png" group-title="Saudi Arabia Super Cup",Al Ahli SC vs Al Nassr | LIVE | HT | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0688ed133dadf5f09bb94c8414ec5565.png" group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon | LIVE | HT | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0688ed133dadf5f09bb94c8414ec5565.png" group-title="Turkish Cup",Alanyaspor vs Hekimoglu Trabzon | LIVE | HT | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png" group-title="Egyptian Premier League",Al Masry vs El Gounah | LIVE | Hiệp 2: 93' | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png" group-title="Egyptian Premier League",Al Masry vs El Gounah | LIVE | Hiệp 2: 93' | Server 2
-https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="Greek Cup",AE Kifisias vs Kalamata F.C | LIVE | Hiệp 2: 93' | Server 1
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png" group-title="Greek Cup",AE Kifisias vs Kalamata F.C | LIVE | Hiệp 2: 93' | Server 2
-https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png" group-title="Greek Cup",OFI Crete FC vs Asteras Aktor | LIVE | Hiệp 2: 93' | Server 1
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png" group-title="Greek Cup",OFI Crete FC vs Asteras Aktor | LIVE | Hiệp 2: 93' | Server 2
-https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f32f196f677a402e01f3c8807a2318a1.png" group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC | LIVE | Hiệp 2: 58' | Server 1
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f32f196f677a402e01f3c8807a2318a1.png" group-title="United Arab Emirates Adnoc Pro-League",Ajman vs Al-Wasl SC | LIVE | Hiệp 2: 58' | Server 2
-https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c57a2fc40564fdcb7c1428215105372a.png" group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon | LIVE | HT | Server 1
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c57a2fc40564fdcb7c1428215105372a.png" group-title="Jordan Premier League",Al-Hussein SC (Irbid) vs Shabab Al Ordon | LIVE | HT | Server 2
-https://live2.zktsva.app/live/303098.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4d15f8d9d3cdbbe522ac63ff1dff3b3b.png" group-title="Greek Cup",PAOK Saloniki vs AEL Larisa | LIVE | 00:00 24/12 | Server 1
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4d15f8d9d3cdbbe522ac63ff1dff3b3b.png" group-title="Greek Cup",PAOK Saloniki vs AEL Larisa | LIVE | 00:00 24/12 | Server 2
-https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cafa9c1ed9b974a8306fd1a5b1f4ae16.png" group-title="Albanian Super league",Vllaznia Shkoder vs FK Vora | 00:30 24/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cafa9c1ed9b974a8306fd1a5b1f4ae16.png" group-title="Albanian Super league",Vllaznia Shkoder vs FK Vora | 00:30 24/12 | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/00276be302a64fa38a7856a6318826ec.png" group-title="Turkish Cup",Galatasaray vs Musspor | 00:30 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/00276be302a64fa38a7856a6318826ec.png" group-title="Turkish Cup",Galatasaray vs Musspor | LIVE | Hiệp 2: 82' | Server 1
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/00276be302a64fa38a7856a6318826ec.png" group-title="Turkish Cup",Galatasaray vs Musspor | 00:30 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/00276be302a64fa38a7856a6318826ec.png" group-title="Turkish Cup",Galatasaray vs Musspor | LIVE | Hiệp 2: 82' | Server 2
 https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1df992d91eb0877558c872a18ea605f0.png" group-title="Greek Super League",Olympiacos Piraeus vs AEK Athens | 01:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cafa9c1ed9b974a8306fd1a5b1f4ae16.png" group-title="Albanian Super league",Vllaznia Shkoder vs FK Vora | LIVE | Hiệp 2: 82' | Server 1
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cafa9c1ed9b974a8306fd1a5b1f4ae16.png" group-title="Albanian Super league",Vllaznia Shkoder vs FK Vora | LIVE | Hiệp 2: 82' | Server 2
+https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1df992d91eb0877558c872a18ea605f0.png" group-title="Greek Super League",Olympiacos Piraeus vs AEK Athens | LIVE | Hiệp 2: 52' | Server 1
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1df992d91eb0877558c872a18ea605f0.png" group-title="Greek Super League",Olympiacos Piraeus vs AEK Athens | 01:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1df992d91eb0877558c872a18ea605f0.png" group-title="Greek Super League",Olympiacos Piraeus vs AEK Athens | LIVE | Hiệp 2: 52' | Server 2
 https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0cc2d287567257415606ae2958332363.png" group-title="Liga Portugal 2",Portimonense SC vs Lusitania FC | 01:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0cc2d287567257415606ae2958332363.png" group-title="Liga Portugal 2",Portimonense SC vs Lusitania FC | LIVE | Hiệp 2: 52' | Server 1
 https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0cc2d287567257415606ae2958332363.png" group-title="Liga Portugal 2",Portimonense SC vs Lusitania FC | 01:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0cc2d287567257415606ae2958332363.png" group-title="Liga Portugal 2",Portimonense SC vs Lusitania FC | LIVE | Hiệp 2: 52' | Server 2
 https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2859c6dc44290631fe151b7d306dfde6.png" group-title="Egyptian Premier League",Smouha SC vs Pyramids FC | 01:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2859c6dc44290631fe151b7d306dfde6.png" group-title="Egyptian Premier League",Smouha SC vs Pyramids FC | LIVE | HT | Server 1
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2859c6dc44290631fe151b7d306dfde6.png" group-title="Egyptian Premier League",Smouha SC vs Pyramids FC | 01:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2859c6dc44290631fe151b7d306dfde6.png" group-title="Egyptian Premier League",Smouha SC vs Pyramids FC | LIVE | HT | Server 2
 https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png" group-title="Egyptian Premier League",Zamalek SC vs Tala'ea El Gaish | 01:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png" group-title="Egyptian Premier League",Zamalek SC vs Tala'ea El Gaish | LIVE | HT | Server 1
 https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png" group-title="Egyptian Premier League",Zamalek SC vs Tala'ea El Gaish | 01:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png" group-title="Egyptian Premier League",Zamalek SC vs Tala'ea El Gaish | LIVE | HT | Server 2
 https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4640a8c2881298c36b5c67927ce820f8.png" group-title="Liga Portugal 2",CD Tondela vs SL Benfica B | 03:15 24/12 | Server 1
 https://live2.zktsva.app/live/303098.m3u8
