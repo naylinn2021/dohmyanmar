@@ -1,47 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | LIVE | Hiệp 1: 5' | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | LIVE | Hiệp 1: 5' | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa6d9f240dd67791dd86ff4de072d846.png" group-title="Azerbaijan First Division",Karvan Evlakh vs Sabail FC | 17:00 24/12 | Server 1
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa6d9f240dd67791dd86ff4de072d846.png" group-title="Azerbaijan First Division",Karvan Evlakh vs Sabail FC | 17:00 24/12 | Server 2
-https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/afd11580da1ff691b68dcb564d9d10e5.png" group-title="Azerbaijan First Division",Baku Sporting FK vs Cebrayil | 17:00 24/12 | Server 1
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/afd11580da1ff691b68dcb564d9d10e5.png" group-title="Azerbaijan First Division",Baku Sporting FK vs Cebrayil | 17:00 24/12 | Server 2
-https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1d590fbc66db477bb5cb14304cd00c84.png" group-title="Turkish Cup",Gaziantep Futbol Kulübü vs Balikesirspor | 17:00 24/12 | Server 1
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1d590fbc66db477bb5cb14304cd00c84.png" group-title="Turkish Cup",Gaziantep Futbol Kulübü vs Balikesirspor | 17:00 24/12 | Server 2
-https://live2.zktsva.app/live/303098.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c17bc22e026047ba98faea388090d549.png" group-title="Thai League 1",Pattani vs Chonburi FC | 18:00 24/12 | Server 1
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c17bc22e026047ba98faea388090d549.png" group-title="Thai League 1",Pattani vs Chonburi FC | 18:00 24/12 | Server 2
-https://live2.zktsva.app/live/294335.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4ae0f663455112a2fdc1594e3810aff2.png" group-title="Thai League 1",Lamphun Warriors vs Ratchaburi FC | 19:00 24/12 | Server 1
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4ae0f663455112a2fdc1594e3810aff2.png" group-title="Thai League 1",Lamphun Warriors vs Ratchaburi FC | 19:00 24/12 | Server 2
-https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2718e84e04244406833ef56977bd8e4.png" group-title="Jordan Premier League",Al-Jazeera vs Al-Arabi(JOR) | 19:00 24/12 | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2718e84e04244406833ef56977bd8e4.png" group-title="Jordan Premier League",Al-Jazeera vs Al-Arabi(JOR) | 19:00 24/12 | Server 2
-https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8c04d7e93c287878ef0ddc9f8d214491.png" group-title="Turkish Cup",Ankara Keciorengucu vs Kocaelispor | 19:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8c04d7e93c287878ef0ddc9f8d214491.png" group-title="Turkish Cup",Ankara Keciorengucu vs Kocaelispor | LIVE | Hiệp 2: 58' | Server 1
 https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8c04d7e93c287878ef0ddc9f8d214491.png" group-title="Turkish Cup",Ankara Keciorengucu vs Kocaelispor | 19:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8c04d7e93c287878ef0ddc9f8d214491.png" group-title="Turkish Cup",Ankara Keciorengucu vs Kocaelispor | LIVE | Hiệp 2: 58' | Server 2
 https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5e5f56f16382d66ff8bcdb20bd309169.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Nasr Dubai vs Khor Fakkan SSC | 19:50 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5e5f56f16382d66ff8bcdb20bd309169.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Nasr Dubai vs Khor Fakkan SSC | LIVE | Hiệp 1: 23' | Server 1
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5e5f56f16382d66ff8bcdb20bd309169.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Nasr Dubai vs Khor Fakkan SSC | 19:50 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5e5f56f16382d66ff8bcdb20bd309169.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Nasr Dubai vs Khor Fakkan SSC | LIVE | Hiệp 1: 23' | Server 2
 https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/41c77ffca92885bc3f98f8a76f4698b3.png" group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien | 20:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4ae0f663455112a2fdc1594e3810aff2.png" group-title="Thai League 1",Lamphun Warriors vs Ratchaburi FC | LIVE | Hiệp 2: 58' | Server 1
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4ae0f663455112a2fdc1594e3810aff2.png" group-title="Thai League 1",Lamphun Warriors vs Ratchaburi FC | LIVE | Hiệp 2: 58' | Server 2
+https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2718e84e04244406833ef56977bd8e4.png" group-title="Jordan Premier League",Al-Jazeera vs Al-Arabi(JOR) | LIVE | Hiệp 2: 58' | Server 1
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2718e84e04244406833ef56977bd8e4.png" group-title="Jordan Premier League",Al-Jazeera vs Al-Arabi(JOR) | LIVE | Hiệp 2: 58' | Server 2
+https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/41c77ffca92885bc3f98f8a76f4698b3.png" group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien | LIVE | Hiệp 1: 13' | Server 1
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/41c77ffca92885bc3f98f8a76f4698b3.png" group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien | 20:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/41c77ffca92885bc3f98f8a76f4698b3.png" group-title="Tunisian Professional League 1",Olympique de Beja vs CS Sfaxien | LIVE | Hiệp 1: 13' | Server 2
 https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/80e44a97384b61801716ab030c10bfd1.png" group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC | 20:00 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/80e44a97384b61801716ab030c10bfd1.png" group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC | LIVE | Hiệp 1: 13' | Server 1
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/80e44a97384b61801716ab030c10bfd1.png" group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC | 20:00 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/80e44a97384b61801716ab030c10bfd1.png" group-title="Iraq Stars League",Al-Kahraba Club vs Mosul FC | LIVE | Hiệp 1: 13' | Server 2
 https://live2.zktsva.app/live/307240.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f05792a374a09fe90bc276305f1dc1e1.png" group-title="Turkish Cup",Goztepe vs Corum FK | 21:00 24/12 | Server 1
 https://live2.zktsva.app/live/795819.m3u8
