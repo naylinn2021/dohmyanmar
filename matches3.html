@@ -3,9 +3,10 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090908">
-<title>GOLD PREMIUM BACKUP</title>
+
+<title>GOLD PREMIUM</title>
 
 <style>
 *{box-sizing:border-box}
@@ -42,6 +43,7 @@ header{
  font-weight:bold;
  color:#f3d993;
  letter-spacing:1px;
+ white-space:nowrap;
 }
 
 .header-buttons{
@@ -169,8 +171,6 @@ input:focus{
  color:#888;
  font-weight:normal;
 }
-
-/* COMPACT MATCH GRID */
 
 .matches{
  display:grid;
@@ -300,7 +300,7 @@ footer{
  padding:15px;
 }
 
-/* SERVER DIALOG */
+/* SERVER MODAL */
 
 #modal{
  display:none;
@@ -325,22 +325,77 @@ footer{
 }
 
 .modal-box h3{
- font-size:16px;
+ font-size:18px;
  color:var(--gold);
  margin:0 0 12px;
 }
 
+/* FOOTBALL ANIMATION SERVERS */
+
 .server-btn{
  width:100%;
- display:block;
- text-align:left;
- margin:7px 0;
- padding:12px;
+ min-height:65px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ padding:10px 15px;
+ margin:9px 0;
+ background:linear-gradient(110deg,#211b10,#151515);
+ border:1px solid #80652c;
+ border-radius:9px;
+ color:#f1d58f;
+ font-size:15px;
+ font-weight:bold;
+ cursor:pointer;
+ overflow:hidden;
+}
+
+.server-btn:hover,
+.server-btn:focus{
+ background:#342817;
+ border-color:#f1d58f;
+ outline:2px solid #d9b45e;
+}
+
+.server-label{
+ display:flex;
+ align-items:center;
+ gap:10px;
+}
+
+.server-animation{
+ display:flex;
+ align-items:center;
+ gap:5px;
+}
+
+.runner{
+ display:inline-block;
+ font-size:27px;
+ animation:footballRun .65s infinite alternate ease-in-out;
+}
+
+.football{
+ display:inline-block;
+ font-size:21px;
+ animation:ballMove .65s infinite linear;
+}
+
+@keyframes footballRun{
+ from{transform:translateX(-5px) rotate(-12deg)}
+ to{transform:translateX(5px) rotate(12deg)}
+}
+
+@keyframes ballMove{
+ from{transform:rotate(0deg)}
+ to{transform:rotate(360deg)}
 }
 
 .close{
  width:100%;
  margin-top:8px;
+ padding:12px;
 }
 
 /* TABLET */
@@ -351,21 +406,23 @@ footer{
  }
 }
 
-/* TV */
+/* ANDROID TV */
 
 @media(min-width:1051px){
  .container{padding:12px 18px}
+
  .matches{
   grid-template-columns:repeat(4,minmax(0,1fr));
   gap:10px;
  }
- .match{
-  padding:10px 12px;
- }
+
+ .match{padding:10px 12px}
+
  .team img{
   width:37px;
   height:37px;
  }
+
  .team-name{font-size:12px}
  .score{font-size:20px}
  .logo{font-size:29px}
@@ -380,31 +437,53 @@ footer{
 /* PHONE */
 
 @media(max-width:520px){
+
  header{padding:9px 12px}
+
  .logo{font-size:22px}
+
  .container{padding:9px}
- .header-buttons button{font-size:11px;padding:9px}
+
+ .header-buttons button{
+  font-size:11px;
+  padding:9px;
+ }
+
  .search-row{flex-wrap:wrap}
+
  .filters{width:100%}
- .filters button{flex:1;padding:9px 5px}
+
+ .filters button{
+  flex:1;
+  padding:9px 5px;
+ }
+
  .matches{grid-template-columns:1fr}
+
  .match{padding:10px 12px}
- .team img{width:35px;height:35px}
+
+ .team img{
+  width:35px;
+  height:35px;
+ }
+
  .team-name{font-size:12px}
  .score{font-size:19px}
 }
-
 </style>
 </head>
 
 <body>
 
 <header>
+
  <div class="logo">G⚽LD PREMIUM</div>
+
  <div class="header-buttons">
   <button id="langBtn" onclick="toggleLanguage()">🇲🇲 MM</button>
   <button onclick="loadMatches()">↻ REFRESH</button>
  </div>
+
 </header>
 
 <div class="container">
@@ -417,6 +496,7 @@ footer{
   </div>
 
   <div class="stats">
+
    <div class="stat">
     <strong id="total">0</strong>
     <span id="totalLabel">TOTAL</span>
@@ -431,6 +511,7 @@ footer{
     <strong id="upcoming">0</strong>
     <span id="upcomingLabel">UPCOMING</span>
    </div>
+
   </div>
 
  </div>
@@ -443,12 +524,10 @@ footer{
    oninput="renderMatches()">
 
   <div class="filters">
-
    <button class="active" onclick="setFilter('all',this)">ALL</button>
    <button onclick="setFilter('live',this)">LIVE</button>
    <button onclick="setFilter('next',this)">NEXT</button>
    <button onclick="setFilter('end',this)">END</button>
-
   </div>
 
  </div>
@@ -467,16 +546,25 @@ footer{
 <footer>GOLD PREMIUM BACKUP · FOOTBALL CENTER</footer>
 
 <div id="modal">
+
  <div class="modal-box">
-  <h3 id="modalTitle">SELECT STREAM SERVER</h3>
+
+  <h3 id="modalTitle">SELECT SERVER</h3>
+
   <div id="serverList"></div>
+
   <button class="close" onclick="closeModal()">CLOSE</button>
+
  </div>
+
 </div>
 
 <script>
 
+/* API */
+
 const API="https://api.gvapi.cc/api/matches?t=";
+
 const PLAYER_PACKAGE="com.genuine.leone";
 
 let allMatches=[];
@@ -495,7 +583,7 @@ const words={
   error:"Unable to load API. Please refresh.",
   empty:"No matches found",
   updated:"UPDATED",
-  select:"SELECT STREAM SERVER",
+  select:"SELECT SERVER",
   close:"CLOSE",
   details:"▶ DETAILS",
   next:"UPCOMING",
@@ -523,7 +611,10 @@ function t(key){
  return words[burmese?"mm":"en"][key];
 }
 
+/* LANGUAGE */
+
 function toggleLanguage(){
+
  burmese=!burmese;
 
  document.getElementById("langBtn").textContent=
@@ -539,6 +630,8 @@ function toggleLanguage(){
  renderMatches();
 }
 
+/* MATCH STATUS */
+
 function getStatus(m){
 
  const s=String(m.match_status||"").toLowerCase();
@@ -546,7 +639,8 @@ function getStatus(m){
  const now=Date.now()/1000;
  const time=Number(m.matchTime||m.match_time||0);
 
- if(["live","playing","in_play"].includes(s))return "live";
+ if(["live","playing","in_play"].includes(s))
+  return "live";
 
  if(["finished","end","ended","complete"].includes(s))
   return "end";
@@ -560,26 +654,38 @@ function getStatus(m){
  return "end";
 }
 
+/* SCORE */
+
 function scoreValue(arr){
+
  if(!Array.isArray(arr))return 0;
+
  return arr.reduce((a,b)=>a+(Number(b)||0),0);
 }
 
 function getScores(m){
+
  return {
   home:scoreValue(m.homeScore||m.home_scores),
   away:scoreValue(m.awayScore||m.away_scores)
  };
 }
 
+/* SAFE URL */
+
 function safeUrl(url){
+
  try{
   const u=new URL(url);
+
   return ["https:","http:"].includes(u.protocol);
+
  }catch(e){
   return false;
  }
 }
+
+/* MYANMAR TIME */
 
 function formatTime(m){
 
@@ -597,7 +703,10 @@ function formatTime(m){
  }).format(new Date(ts*1000))+" MM";
 }
 
+/* HTML ESCAPE */
+
 function escapeHTML(s){
+
  return String(s??"").replace(/[&<>"']/g,c=>({
   "&":"&amp;",
   "<":"&lt;",
@@ -607,10 +716,14 @@ function escapeHTML(s){
  }[c]));
 }
 
+/* LOAD API */
+
 async function loadMatches(){
 
  const box=document.getElementById("matches");
- box.innerHTML='<div class="empty">'+t("loading")+'</div>';
+
+ box.innerHTML=
+  '<div class="empty">'+t("loading")+'</div>';
 
  try{
 
@@ -645,10 +758,13 @@ async function loadMatches(){
 
   console.error(error);
 
-  box.innerHTML='<div class="empty">'+t("error")+'</div>';
+  box.innerHTML=
+   '<div class="empty">'+t("error")+'</div>';
 
  }
 }
+
+/* STATISTICS */
 
 function updateStats(){
 
@@ -661,6 +777,8 @@ function updateStats(){
  document.getElementById("upcoming").textContent=
   allMatches.filter(m=>getStatus(m)==="next").length;
 }
+
+/* FILTER */
 
 function setFilter(filter,btn){
 
@@ -675,9 +793,12 @@ function setFilter(filter,btn){
  renderMatches();
 }
 
+/* FILTERED DATA */
+
 function getFilteredMatches(){
 
- const query=document.getElementById("search").value.toLowerCase();
+ const query=
+  document.getElementById("search").value.toLowerCase();
 
  return allMatches.filter(m=>{
 
@@ -697,28 +818,44 @@ function getFilteredMatches(){
  });
 }
 
+/* RENDER MATCHES */
+
 function renderMatches(){
 
  const filtered=getFilteredMatches();
+
  const box=document.getElementById("matches");
 
  if(!filtered.length){
-  box.innerHTML='<div class="empty">'+t("empty")+'</div>';
+
+  box.innerHTML=
+   '<div class="empty">'+t("empty")+'</div>';
+
   return;
  }
 
  box.innerHTML=filtered.map((m,i)=>{
 
-  const home=m.homeTeamName||m.home_team?.name||"Home";
-  const away=m.awayTeamName||m.away_team?.name||"Away";
+  const home=
+   m.homeTeamName||m.home_team?.name||"Home";
 
-  const homeLogo=m.homeTeamLogo||m.home_team?.logo||"";
-  const awayLogo=m.awayTeamLogo||m.away_team?.logo||"";
+  const away=
+   m.awayTeamName||m.away_team?.name||"Away";
 
-  const league=m.competitionName||m.competition?.name||"Football";
-  const leagueLogo=m.competitionLogo||m.competition?.logo||"";
+  const homeLogo=
+   m.homeTeamLogo||m.home_team?.logo||"";
+
+  const awayLogo=
+   m.awayTeamLogo||m.away_team?.logo||"";
+
+  const league=
+   m.competitionName||m.competition?.name||"Football";
+
+  const leagueLogo=
+   m.competitionLogo||m.competition?.logo||"";
 
   const status=getStatus(m);
+
   const score=getScores(m);
 
   let statusText="● LIVE";
@@ -748,10 +885,13 @@ function renderMatches(){
     <div class="league">
 
      ${safeUrl(leagueLogo)?
-      `<img src="${escapeHTML(leagueLogo)}" onerror="this.style.display='none'">`
+      `<img src="${escapeHTML(leagueLogo)}"
+       onerror="this.style.display='none'">`
       :""}
 
-     <span class="league-name">${escapeHTML(league)}</span>
+     <span class="league-name">
+      ${escapeHTML(league)}
+     </span>
 
      <span class="status ${statusClass}">
       ${statusText}
@@ -764,10 +904,13 @@ function renderMatches(){
      <div class="team">
 
       ${safeUrl(homeLogo)?
-       `<img src="${escapeHTML(homeLogo)}" onerror="this.style.visibility='hidden'">`
+       `<img src="${escapeHTML(homeLogo)}"
+        onerror="this.style.visibility='hidden'">`
        :""}
 
-      <div class="team-name">${escapeHTML(home)}</div>
+      <div class="team-name">
+       ${escapeHTML(home)}
+      </div>
 
      </div>
 
@@ -776,18 +919,28 @@ function renderMatches(){
      <div class="team">
 
       ${safeUrl(awayLogo)?
-       `<img src="${escapeHTML(awayLogo)}" onerror="this.style.visibility='hidden'">`
+       `<img src="${escapeHTML(awayLogo)}"
+        onerror="this.style.visibility='hidden'">`
        :""}
 
-      <div class="team-name">${escapeHTML(away)}</div>
+      <div class="team-name">
+       ${escapeHTML(away)}
+      </div>
 
      </div>
 
     </div>
 
     <div class="match-bottom">
-     <span class="match-time">${formatTime(m)}</span>
-     <span class="details">${t("details")}</span>
+
+     <span class="match-time">
+      ${formatTime(m)}
+     </span>
+
+     <span class="details">
+      ${t("details")}
+     </span>
+
     </div>
 
    </div>
@@ -795,10 +948,9 @@ function renderMatches(){
   `;
 
  }).join("");
-
 }
 
-/* STREAM SERVER */
+/* OPEN MATCH SERVER LIST */
 
 function openMatch(index){
 
@@ -815,7 +967,6 @@ function openMatch(index){
   if(!sources.some(s=>s.url===url)){
    sources.push({url,name});
   }
-
  }
 
  add(m.videoUrl||m.video_url,"Main Stream");
@@ -824,18 +975,20 @@ function openMatch(index){
 
  anchors.forEach((a,i)=>{
 
-  add(a.playStreamAddress2,"Stream "+(i+1)+" · M3U8");
+  add(a.playStreamAddress2,"Stream "+(i+1));
 
-  add(a.playStreamAddress,"Stream "+(i+1)+" · FLV");
+  add(a.playStreamAddress,"Stream "+(i+1));
 
-  (a.servers||[]).forEach((url,j)=>{
-   add(url,"Stream "+(i+1)+" · Server "+(j+1));
+  (a.servers||[]).forEach(url=>{
+   add(url,"Stream "+(i+1));
   });
 
  });
 
  if(!sources.length){
+
   alert("No available stream for this match.");
+
   return;
  }
 
@@ -845,19 +998,32 @@ function openMatch(index){
   (m.homeTeamName||"Home")+" VS "+
   (m.awayTeamName||"Away");
 
+ /* ANIMATED SERVER BUTTONS */
+
  document.getElementById("serverList").innerHTML=
+
   sources.map((s,i)=>`
 
    <button class="server-btn"
     onclick="launchPlayer(${i})">
-    ▶ ${escapeHTML(s.name)}
+
+    <span class="server-label">
+     ⚽ SERVER ${i+1}
+    </span>
+
+    <span class="server-animation">
+     <span class="runner">🏃‍♂️</span>
+     <span class="football">⚽</span>
+    </span>
+
    </button>
 
   `).join("");
 
  document.getElementById("modal").style.display="flex";
-
 }
+
+/* NETWORK STREAM PLAYER */
 
 function launchPlayer(index){
 
@@ -879,16 +1045,23 @@ function launchPlayer(index){
  closeModal();
 
  window.location.href=target;
-
 }
 
+/* CLOSE MODAL */
+
 function closeModal(){
+
  document.getElementById("modal").style.display="none";
 }
 
 document.getElementById("modal").addEventListener("click",e=>{
- if(e.target.id==="modal")closeModal();
+
+ if(e.target.id==="modal")
+  closeModal();
+
 });
+
+/* AUTO REFRESH */
 
 loadMatches();
 
