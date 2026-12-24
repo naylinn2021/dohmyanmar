@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png" group-title="Costa Rica Primera Division",LD Alajuelense vs CS Cartagines | LIVE | 09:00 24/12 | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png" group-title="Costa Rica Primera Division",LD Alajuelense vs CS Cartagines | LIVE | 09:00 24/12 | Server 2
-https://live2.zktsva.app/live/931452.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | 15:30 24/12 | Server 1
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | 15:30 24/12 | Server 2
