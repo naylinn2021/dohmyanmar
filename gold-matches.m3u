@@ -1,7 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | 15:30 24/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | LIVE | Hiệp 1: 5' | Server 1
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | 15:30 24/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Arema FC | LIVE | Hiệp 1: 5' | Server 2
 https://live2.zktsva.app/live/306290.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa6d9f240dd67791dd86ff4de072d846.png" group-title="Azerbaijan First Division",Karvan Evlakh vs Sabail FC | 17:00 24/12 | Server 1
 https://live2.zktsva.app/live/796315.m3u8
@@ -151,9 +151,9 @@ https://live2.zktsva.app/live/307240.flv
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1eabcf4f6eb3d6c739699f06a3033217.png" group-title="Bahrain Premier League",Manama Club vs Najma Manama | 22:00 25/12 | Server 2
 https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png" group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Al Wahda(UAE) | 22:40 25/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png" group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Al Wahda(UAE) | 22:35 25/12 | Server 1
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png" group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Al Wahda(UAE) | 22:40 25/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png" group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Al Wahda(UAE) | 22:35 25/12 | Server 2
 https://live2.zktsva.app/live/303098.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8488d5d93a28b78eaeae55758ad25fb5.png" group-title="Chinese Hong Kong Senior Challenge Shield",Lee Man vs Kowloon City | 14:00 26/12 | Server 1
 https://live2.zktsva.app/live/289650.m3u8
