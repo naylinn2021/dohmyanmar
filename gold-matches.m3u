@@ -1,67 +1,43 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8488d5d93a28b78eaeae55758ad25fb5.png" group-title="Chinese Hong Kong Senior Challenge Shield",Lee Man vs Kowloon City | LIVE | 14:00 26/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8488d5d93a28b78eaeae55758ad25fb5.png" group-title="Chinese Hong Kong Senior Challenge Shield",Lee Man vs Kowloon City | LIVE | 14:00 26/12 | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/09fe2ecf88f68970da755f8655d5da8a.png" group-title="Indonesian Super League",Bali United vs Persebaya Surabaya | 15:30 26/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/09fe2ecf88f68970da755f8655d5da8a.png" group-title="Indonesian Super League",Bali United vs Persebaya Surabaya | 15:30 26/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ea7dbf964cabadda453a005b21ba87b5.png" group-title="Indonesian Super League",Java United F.C. vs Dewa United FC | 15:30 26/12 | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ea7dbf964cabadda453a005b21ba87b5.png" group-title="Indonesian Super League",Java United F.C. vs Dewa United FC | 15:30 26/12 | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="Australia A-League",Western Sydney Wanderers FC vs Newcastle Jets | 15:40 26/12 | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="Australia A-League",Western Sydney Wanderers FC vs Newcastle Jets | 15:40 26/12 | Server 2
-https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/649a85f258f62ec83a62983488e4b347.png" group-title="Thai League 1",Buriram United vs True Bangkok United | 18:00 26/12 | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/649a85f258f62ec83a62983488e4b347.png" group-title="Thai League 1",Buriram United vs True Bangkok United | 18:00 26/12 | Server 2
-https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8c93ecb503f1153597997e095e0e3bc2.png" group-title="Thai League 1",PT Prachuap FC vs Ayutthaya United | 18:30 26/12 | Server 1
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8c93ecb503f1153597997e095e0e3bc2.png" group-title="Thai League 1",PT Prachuap FC vs Ayutthaya United | 18:30 26/12 | Server 2
-https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="Thai League 1",Port FC vs Uthai Thani Forest | 19:00 26/12 | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="Thai League 1",Port FC vs Uthai Thani Forest | 19:00 26/12 | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png" group-title="Indonesian Super League",Garudayaksa FC vs Isenmulang Kalteng | 19:00 26/12 | Server 1
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png" group-title="Indonesian Super League",Garudayaksa FC vs Isenmulang Kalteng | 19:00 26/12 | Server 2
-https://live2.zktsva.app/live/303098.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Makassar | 19:00 26/12 | Server 1
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Makassar | 19:00 26/12 | Server 2
-https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png" group-title="Indonesian Super League",PSS Sleman vs Persatuan Sepakbola Indonesia Jakarta | 19:00 26/12 | Server 1
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png" group-title="Indonesian Super League",PSS Sleman vs Persatuan Sepakbola Indonesia Jakarta | 19:00 26/12 | Server 2
-https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png" group-title="Vietnam National Champion League",Cong An Ho Chi Minh City vs Dong Nai | 19:15 26/12 | Server 1
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png" group-title="Vietnam National Champion League",Cong An Ho Chi Minh City vs Dong Nai | 19:15 26/12 | Server 2
-https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png" group-title="English Premier League",Aston Villa vs Leeds United | 19:30 26/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png" group-title="English Premier League",Aston Villa vs Leeds United | LIVE | Hiệp 2: 60' | Server 1
 https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png" group-title="English Premier League",Aston Villa vs Leeds United | 19:30 26/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png" group-title="English Premier League",Aston Villa vs Leeds United | LIVE | Hiệp 2: 60' | Server 2
 https://live2.zktsva.app/live/294335.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png" group-title="Belgian Pro League",Club Brugge vs RC Sporting Charleroi | 19:30 26/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png" group-title="Belgian Pro League",Club Brugge vs RC Sporting Charleroi | 19:30 26/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png" group-title="English Football League Championship",Bolton Wanderers vs Burnley | 19:30 26/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png" group-title="Vietnam National Champion League",Cong An Ho Chi Minh City vs Dong Nai | LIVE | Hiệp 2: 75' | Server 1
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png" group-title="Vietnam National Champion League",Cong An Ho Chi Minh City vs Dong Nai | LIVE | Hiệp 2: 75' | Server 2
+https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png" group-title="English Football League Championship",Bolton Wanderers vs Burnley | LIVE | Hiệp 2: 60' | Server 1
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png" group-title="English Football League Championship",Bolton Wanderers vs Burnley | 19:30 26/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2c3f4f15f3330c4ea9ea9638ae5fb9ce.png" group-title="English Football League Championship",Bolton Wanderers vs Burnley | LIVE | Hiệp 2: 60' | Server 2
 https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png" group-title="English Football League Championship",Sheffield United vs Middlesbrough | 19:30 26/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png" group-title="English Football League Championship",Sheffield United vs Middlesbrough | LIVE | Hiệp 2: 60' | Server 1
 https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png" group-title="English Football League Championship",Sheffield United vs Middlesbrough | 19:30 26/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png" group-title="English Football League Championship",Sheffield United vs Middlesbrough | LIVE | Hiệp 2: 60' | Server 2
 https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png" group-title="Thai League 1",Singha Chiangrai United vs Rayong FC | 19:30 26/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="Thai League 1",Port FC vs Uthai Thani Forest | LIVE | Hiệp 2: 90' | Server 1
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png" group-title="Thai League 1",Port FC vs Uthai Thani Forest | LIVE | Hiệp 2: 90' | Server 2
+https://live2.zktsva.app/live/931452.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png" group-title="Indonesian Super League",Garudayaksa FC vs Isenmulang Kalteng | LIVE | Hiệp 2: 90' | Server 1
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png" group-title="Indonesian Super League",Garudayaksa FC vs Isenmulang Kalteng | LIVE | Hiệp 2: 90' | Server 2
+https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Makassar | LIVE | Hiệp 2: 90' | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Indonesian Super League",Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Makassar | LIVE | Hiệp 2: 90' | Server 2
+https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png" group-title="Indonesian Super League",PSS Sleman vs Persatuan Sepakbola Indonesia Jakarta | LIVE | Hiệp 2: 90' | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png" group-title="Indonesian Super League",PSS Sleman vs Persatuan Sepakbola Indonesia Jakarta | LIVE | Hiệp 2: 90' | Server 2
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png" group-title="Belgian Pro League",Club Brugge vs RC Sporting Charleroi | LIVE | Hiệp 2: 60' | Server 1
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png" group-title="Belgian Pro League",Club Brugge vs RC Sporting Charleroi | LIVE | Hiệp 2: 60' | Server 2
+https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png" group-title="Thai League 1",Singha Chiangrai United vs Rayong FC | LIVE | Hiệp 2: 60' | Server 1
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png" group-title="Thai League 1",Singha Chiangrai United vs Rayong FC | 19:30 26/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png" group-title="Thai League 1",Singha Chiangrai United vs Rayong FC | LIVE | Hiệp 2: 60' | Server 2
 https://live2.zktsva.app/live/289650.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4952d00987ef86afeda3204d66ac3fd6.png" group-title="Scottish Premiership",Celtic FC vs Motherwell F.C. | 22:00 26/12 | Server 1
 https://live2.zktsva.app/live/301263.m3u8
@@ -127,6 +103,10 @@ https://live2.zktsva.app/live/126492.flv
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png" group-title="Costa Rica Primera Division",CS Cartagines vs LD Alajuelense | 09:00 27/12 | Server 2
 https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d272859d78eb8ca7a14753f4293fbf45.png" group-title="Japanese Emperor's Cup",Kashiwa Reysol vs Gamba Osaka | 11:10 27/12 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d272859d78eb8ca7a14753f4293fbf45.png" group-title="Japanese Emperor's Cup",Kashiwa Reysol vs Gamba Osaka | 11:10 27/12 | Server 2
+https://live2.zktsva.app/live/301263.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6d2cab607ba1b908c2c71225581b06ee.png" group-title="Australia W-League",Melbourne City Women vs Sydney FC Women | 11:15 27/12 | Server 1
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6d2cab607ba1b908c2c71225581b06ee.png" group-title="Australia W-League",Melbourne City Women vs Sydney FC Women | 11:15 27/12 | Server 2
@@ -135,6 +115,10 @@ https://live2.zktsva.app/live/741294.flv
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a79a11cfb91e468fed7174e9a6b58f3.png" group-title="Australia W-League",Adelaide United Women vs Central Coast Mariners Women | 12:50 27/12 | Server 2
 https://live2.zktsva.app/live/931452.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Yokohama FC | 13:05 27/12 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Yokohama FC | 13:05 27/12 | Server 2
+https://live2.zktsva.app/live/306290.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c24f327d053d80fe6584b4c42d5cca13.png" group-title="Australia A-League",Melbourne City vs Auckland FC | 14:00 27/12 | Server 1
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c24f327d053d80fe6584b4c42d5cca13.png" group-title="Australia A-League",Melbourne City vs Auckland FC | 14:00 27/12 | Server 2
@@ -156,9 +140,9 @@ https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d410490bcdb98830e91041cfa544b809.png" group-title="Thai League 1",Chonburi FC vs Sukhothai FC | 18:00 27/12 | Server 2
 https://live2.zktsva.app/live/301238.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ca2b8d70931647840c78209be51763a3.png" group-title="Thai League 1",Ratchaburi FC vs Rasisalai United | 18:00 27/12 | Server 1
-https://live2.zktsva.app/live/301263.m3u8
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ca2b8d70931647840c78209be51763a3.png" group-title="Thai League 1",Ratchaburi FC vs Rasisalai United | 18:00 27/12 | Server 2
-https://live2.zktsva.app/live/301263.flv
+https://live2.zktsva.app/live/303098.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/49fd8e61435ffb68f10b8e9353f948fc.png" group-title="Thai League 1",Sisaket United vs Pattani | 18:30 27/12 | Server 1
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/49fd8e61435ffb68f10b8e9353f948fc.png" group-title="Thai League 1",Sisaket United vs Pattani | 18:30 27/12 | Server 2
