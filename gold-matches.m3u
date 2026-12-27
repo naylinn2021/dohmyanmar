@@ -1,88 +1,44 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="Australia A-League",Adelaide United vs Central Coast Mariners | LIVE | Hiệp 1: 32' | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="Australia A-League",Adelaide United vs Central Coast Mariners | LIVE | Hiệp 1: 32' | Server 2
-https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png" group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri | LIVE | Hiệp 1: 22' | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png" group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri | LIVE | Hiệp 1: 22' | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d44ba3c0bbe2a8f6535aa75e9867b38.png" group-title="Liga Portugal 2",GD Chaves vs SCU Torreense | 18:00 27/12 | Server 1
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d44ba3c0bbe2a8f6535aa75e9867b38.png" group-title="Liga Portugal 2",GD Chaves vs SCU Torreense | 18:00 27/12 | Server 2
-https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d410490bcdb98830e91041cfa544b809.png" group-title="Thai League 1",Chonburi FC vs Sukhothai FC | 18:00 27/12 | Server 1
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d410490bcdb98830e91041cfa544b809.png" group-title="Thai League 1",Chonburi FC vs Sukhothai FC | 18:00 27/12 | Server 2
-https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ca2b8d70931647840c78209be51763a3.png" group-title="Thai League 1",Ratchaburi FC vs Rasisalai United | 18:00 27/12 | Server 1
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ca2b8d70931647840c78209be51763a3.png" group-title="Thai League 1",Ratchaburi FC vs Rasisalai United | 18:00 27/12 | Server 2
-https://live2.zktsva.app/live/303098.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/49fd8e61435ffb68f10b8e9353f948fc.png" group-title="Thai League 1",Sisaket United vs Pattani | 18:30 27/12 | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/49fd8e61435ffb68f10b8e9353f948fc.png" group-title="Thai League 1",Sisaket United vs Pattani | 18:30 27/12 | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1091d2c6b54a61ad817885847b4ac7a8.png" group-title="Italian Serie B",Modena vs Palermo | 18:30 27/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1091d2c6b54a61ad817885847b4ac7a8.png" group-title="Italian Serie B",Modena vs Palermo | 18:30 27/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12fe4d3ee5c01134d48584015c4646f3.png" group-title="Thai League 1",BG Pathum United vs Lamphun Warriors | 19:00 27/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12fe4d3ee5c01134d48584015c4646f3.png" group-title="Thai League 1",BG Pathum United vs Lamphun Warriors | 19:00 27/12 | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png" group-title="Indonesian Super League",Persib Bandung vs PSIM Yogyakarta | 19:00 27/12 | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png" group-title="Indonesian Super League",Persib Bandung vs PSIM Yogyakarta | 19:00 27/12 | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png" group-title="Malaysian Super League",Kuching City FC vs Star City Football Club | 19:15 27/12 | Server 1
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png" group-title="Malaysian Super League",Kuching City FC vs Star City Football Club | 19:15 27/12 | Server 2
-https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png" group-title="Belgian Pro League",Anderlecht vs Sint-Truidense | 19:30 27/12 | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png" group-title="Belgian Pro League",Anderlecht vs Sint-Truidense | 19:30 27/12 | Server 2
-https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | 21:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | LIVE | HT | Server 1
 https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | 21:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | LIVE | HT | Server 2
 https://live2.zktsva.app/live/294335.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | 21:00 27/12 | Server 3
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | LIVE | HT | Server 3
 https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | 21:00 27/12 | Server 4
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Chelsea | LIVE | HT | Server 4
 https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/54a1c4ce61684e24789083f545049753.png" group-title="Liga Portugal 2",AVS Futebol SAD vs Porto B | 21:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/142f3c0514bb9729cd759402938856f4.png" group-title="Malaysian Super League",Kelantan Red Warrior vs Melaka FC | LIVE | Hiệp 2: 100' | Server 1
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/142f3c0514bb9729cd759402938856f4.png" group-title="Malaysian Super League",Kelantan Red Warrior vs Melaka FC | LIVE | Hiệp 2: 100' | Server 2
+https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/54a1c4ce61684e24789083f545049753.png" group-title="Liga Portugal 2",AVS Futebol SAD vs Porto B | LIVE | HT | Server 1
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/54a1c4ce61684e24789083f545049753.png" group-title="Liga Portugal 2",AVS Futebol SAD vs Porto B | 21:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/54a1c4ce61684e24789083f545049753.png" group-title="Liga Portugal 2",AVS Futebol SAD vs Porto B | LIVE | HT | Server 2
 https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b0e25267dabd15c405070329df5fbdb.png" group-title="Italian Serie B",Cremonese vs Ascoli | 21:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b0e25267dabd15c405070329df5fbdb.png" group-title="Italian Serie B",Cremonese vs Ascoli | LIVE | HT | Server 1
 https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b0e25267dabd15c405070329df5fbdb.png" group-title="Italian Serie B",Cremonese vs Ascoli | 21:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b0e25267dabd15c405070329df5fbdb.png" group-title="Italian Serie B",Cremonese vs Ascoli | LIVE | HT | Server 2
 https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b5108109574f7844f3c6c8e6f7b635e4.png" group-title="Italian Serie B",ACD Virtus Entella vs Benevento | 21:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b5108109574f7844f3c6c8e6f7b635e4.png" group-title="Italian Serie B",ACD Virtus Entella vs Benevento | LIVE | HT | Server 1
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b5108109574f7844f3c6c8e6f7b635e4.png" group-title="Italian Serie B",ACD Virtus Entella vs Benevento | 21:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b5108109574f7844f3c6c8e6f7b635e4.png" group-title="Italian Serie B",ACD Virtus Entella vs Benevento | LIVE | HT | Server 2
 https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/adf79e68db478e32f1a2b2fe39df4668.png" group-title="Italian Serie B",Mantova vs Padova | 21:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/adf79e68db478e32f1a2b2fe39df4668.png" group-title="Italian Serie B",Mantova vs Padova | LIVE | HT | Server 1
 https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/adf79e68db478e32f1a2b2fe39df4668.png" group-title="Italian Serie B",Mantova vs Padova | 21:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/adf79e68db478e32f1a2b2fe39df4668.png" group-title="Italian Serie B",Mantova vs Padova | LIVE | HT | Server 2
 https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d290c25a10a287144ecd5bc93183c967.png" group-title="Italian Serie B",SudTirol vs Carrarese | 21:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d290c25a10a287144ecd5bc93183c967.png" group-title="Italian Serie B",SudTirol vs Carrarese | LIVE | HT | Server 1
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d290c25a10a287144ecd5bc93183c967.png" group-title="Italian Serie B",SudTirol vs Carrarese | 21:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d290c25a10a287144ecd5bc93183c967.png" group-title="Italian Serie B",SudTirol vs Carrarese | LIVE | HT | Server 2
 https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png" group-title="Belgian Pro League",Racing Genk vs KVSK Lommel | 22:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png" group-title="Belgian Pro League",Racing Genk vs KVSK Lommel | LIVE | 22:00 27/12 | Server 1
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png" group-title="Belgian Pro League",Racing Genk vs KVSK Lommel | 22:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png" group-title="Belgian Pro League",Racing Genk vs KVSK Lommel | LIVE | 22:00 27/12 | Server 2
 https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png" group-title="Egyptian Premier League",Enppi vs Bank El Ahly | 22:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png" group-title="Egyptian Premier League",Enppi vs Bank El Ahly | LIVE | 22:00 27/12 | Server 1
 https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png" group-title="Egyptian Premier League",Enppi vs Bank El Ahly | 22:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png" group-title="Egyptian Premier League",Enppi vs Bank El Ahly | LIVE | 22:00 27/12 | Server 2
 https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/405f6ac55cfe7e97ae3e397f4f2b95ce.png" group-title="Ghana Premier League",Accra Hearts of Oak vs Ashanti Gold | 22:00 27/12 | Server 1
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/405f6ac55cfe7e97ae3e397f4f2b95ce.png" group-title="Ghana Premier League",Accra Hearts of Oak vs Ashanti Gold | 22:00 27/12 | Server 2
-https://live2.zktsva.app/live/304565.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png" group-title="Portuguese Primeria Liga",Santa Clara vs CF Estrela Amadora SAD | 22:30 27/12 | Server 1
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png" group-title="Portuguese Primeria Liga",Santa Clara vs CF Estrela Amadora SAD | 22:30 27/12 | Server 2
