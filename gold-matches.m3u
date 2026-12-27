@@ -1,24 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c24f327d053d80fe6584b4c42d5cca13.png" group-title="Australia A-League",Melbourne City vs Auckland FC | LIVE | HT | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c24f327d053d80fe6584b4c42d5cca13.png" group-title="Australia A-League",Melbourne City vs Auckland FC | LIVE | HT | Server 2
-https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Yokohama FC | LIVE | Hiệp 2: 90' | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Yokohama FC | LIVE | Hiệp 2: 90' | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png" group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri | 15:30 27/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png" group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri | 15:30 27/12 | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="Australia A-League",Adelaide United vs Central Coast Mariners | 16:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="Australia A-League",Adelaide United vs Central Coast Mariners | LIVE | Hiệp 1: 32' | Server 1
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="Australia A-League",Adelaide United vs Central Coast Mariners | 16:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="Australia A-League",Adelaide United vs Central Coast Mariners | LIVE | Hiệp 1: 32' | Server 2
 https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d44ba3c0bbe2a8f6535aa75e9867b38.png" group-title="Liga Portugal 2",GD Chaves vs SCU Torreense | 18:00 27/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png" group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri | LIVE | Hiệp 1: 22' | Server 1
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d44ba3c0bbe2a8f6535aa75e9867b38.png" group-title="Liga Portugal 2",GD Chaves vs SCU Torreense | 18:00 27/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png" group-title="Indonesian Super League",Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri | LIVE | Hiệp 1: 22' | Server 2
 https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d44ba3c0bbe2a8f6535aa75e9867b38.png" group-title="Liga Portugal 2",GD Chaves vs SCU Torreense | 18:00 27/12 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d44ba3c0bbe2a8f6535aa75e9867b38.png" group-title="Liga Portugal 2",GD Chaves vs SCU Torreense | 18:00 27/12 | Server 2
+https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d410490bcdb98830e91041cfa544b809.png" group-title="Thai League 1",Chonburi FC vs Sukhothai FC | 18:00 27/12 | Server 1
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d410490bcdb98830e91041cfa544b809.png" group-title="Thai League 1",Chonburi FC vs Sukhothai FC | 18:00 27/12 | Server 2
@@ -36,9 +28,9 @@ https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1091d2c6b54a61ad817885847b4ac7a8.png" group-title="Italian Serie B",Modena vs Palermo | 18:30 27/12 | Server 2
 https://live2.zktsva.app/live/307240.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12fe4d3ee5c01134d48584015c4646f3.png" group-title="Thai League 1",BG Pathum United vs Lamphun Warriors | 19:00 27/12 | Server 1
-https://live2.zktsva.app/live/795819.m3u8
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12fe4d3ee5c01134d48584015c4646f3.png" group-title="Thai League 1",BG Pathum United vs Lamphun Warriors | 19:00 27/12 | Server 2
-https://live2.zktsva.app/live/795819.flv
+https://live2.zktsva.app/live/289650.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png" group-title="Indonesian Super League",Persib Bandung vs PSIM Yogyakarta | 19:00 27/12 | Server 1
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png" group-title="Indonesian Super League",Persib Bandung vs PSIM Yogyakarta | 19:00 27/12 | Server 2
