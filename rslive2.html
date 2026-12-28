@@ -3,165 +3,293 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101014">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090a0d">
 <title>GOLD PREMIUM BACKUP</title>
 
 <style>
 :root {
-  --gold:#d6ad55;
-  --bg:#101014;
-  --card:#1c1c22;
+  --bg:#090a0d;
+  --card:#15171d;
+  --gold:#d9ad48;
+  --gold2:#ffdf83;
+  --text:#f4f4f4;
+  --muted:#92949c;
+  --green:#18c982;
+  --red:#ff4d55;
 }
 * {box-sizing:border-box}
 body {
   margin:0;
   background:var(--bg);
-  color:white;
+  color:var(--text);
   font-family:Arial,sans-serif;
 }
 header {
-  background:#141418;
-  padding:18px 12px;
+  padding:17px 14px;
+  background:#101116;
+  border-bottom:1px solid #39301e;
   text-align:center;
-  border-bottom:1px solid #443619;
 }
 .logo {
+  color:var(--gold2);
   font-size:23px;
-  font-weight:bold;
-  color:var(--gold);
+  font-weight:900;
   letter-spacing:2px;
 }
-.sub {font-size:11px;color:#aaa;margin-top:5px}
-.container {max-width:950px;margin:auto;padding:12px}
+.sublogo {
+  color:#aaa;
+  font-size:10px;
+  letter-spacing:3px;
+  margin-top:5px;
+}
 .stats {
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:8px;
+  padding:12px;
 }
 .stat {
-  background:#1c1c22;
-  border:1px solid #38332a;
-  border-radius:9px;
-  padding:13px 4px;
+  background:var(--card);
+  border:1px solid #292a30;
+  border-radius:10px;
   text-align:center;
+  padding:12px 4px;
 }
-.stat strong {display:block;color:var(--gold);font-size:23px}
-.stat span {font-size:10px;color:#aaa}
-.toolbar {display:flex;gap:8px;margin:13px 0}
-button,select,input {font-size:13px;border-radius:8px;padding:11px}
-button {
-  background:#28241b;
-  border:1px solid #80652e;
-  color:var(--gold);
-  cursor:pointer;
+.stat b {
+  display:block;
+  color:var(--gold2);
+  font-size:20px;
 }
+.stat span {
+  font-size:10px;
+  color:var(--muted);
+}
+.tools {padding:0 12px}
 input,select {
-  background:#202027;
+  width:100%;
+  padding:12px;
+  margin-bottom:9px;
   color:white;
-  border:1px solid #393940;
+  background:#171920;
+  border:1px solid #34353b;
+  border-radius:8px;
+  outline:none;
 }
-#category {flex:1;min-width:0}
-#search {width:100%;margin-bottom:10px}
-.filters {display:flex;gap:7px;overflow-x:auto}
-.filters button {white-space:nowrap}
-.filters .active {background:var(--gold);color:#111}
-.section-title {color:var(--gold);margin:20px 0 12px;font-weight:bold}
+.filters {
+  display:flex;
+  gap:7px;
+  overflow-x:auto;
+  padding:2px 12px 12px;
+}
+.filters button {
+  flex-shrink:0;
+  background:#191b22;
+  color:#bbb;
+  border:1px solid #333;
+  border-radius:20px;
+  padding:8px 15px;
+  font-size:12px;
+}
+.filters button.active {
+  color:#17130a;
+  background:var(--gold);
+  border-color:var(--gold);
+  font-weight:bold;
+}
+.section-title {
+  padding:8px 13px;
+  color:var(--gold2);
+  font-size:13px;
+  font-weight:bold;
+}
+#matches {padding:0 11px 25px}
 .match {
   background:var(--card);
-  border:1px solid #393940;
-  border-radius:13px;
-  padding:15px;
+  border:1px solid #292a30;
+  border-radius:12px;
+  margin-bottom:11px;
+  padding:13px;
+}
+.match-top {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
   margin-bottom:12px;
 }
-.match-top {display:flex;justify-content:space-between;font-size:12px;color:#aaa}
-.status {color:#ff5b68;font-weight:bold}
-.status.upcoming {color:#66b9ff}
+.category {
+  color:var(--gold2);
+  font-size:11px;
+  font-weight:bold;
+}
+.status {
+  font-size:10px;
+  font-weight:bold;
+  border-radius:20px;
+  padding:5px 9px;
+  background:#292b31;
+  color:#ddd;
+}
+.status.live {
+  color:#fff;
+  background:#a51f29;
+}
 .teams {
-  display:grid;
-  grid-template-columns:1fr auto 1fr;
+  display:flex;
   align-items:center;
+  justify-content:space-around;
+  gap:8px;
   text-align:center;
-  gap:7px;
-  margin:18px 0;
 }
-.team img {width:48px;height:48px;object-fit:contain}
-.team-name {font-size:14px;font-weight:bold;margin-top:8px}
-.vs {color:var(--gold);font-size:21px}
-.league {text-align:center;color:var(--gold);font-size:13px;margin:12px 0}
-.time {text-align:center;color:#bbb;font-size:12px}
-.details-btn {
-  width:100%;
-  margin-top:15px;
-  padding:13px;
-  background:#25221a;
-  border:1px solid #79602d;
+.team {
+  width:38%;
+  font-size:13px;
+  font-weight:bold;
+  overflow-wrap:anywhere;
+}
+.flag {
+  display:block;
+  font-size:30px;
+  margin-bottom:6px;
+}
+.vs {
   color:var(--gold);
-  font-size:14px;
+  font-size:13px;
+  font-weight:900;
 }
-.empty {text-align:center;padding:30px;color:#aaa}
+.event-name {
+  text-align:center;
+  color:#b6b6bc;
+  font-size:11px;
+  margin-top:12px;
+}
+.match-bottom {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  border-top:1px solid #303139;
+  margin-top:12px;
+  padding-top:11px;
+}
+.match-time {
+  color:var(--muted);
+  font-size:11px;
+}
+.details-btn {
+  border:1px solid var(--gold);
+  color:var(--gold2);
+  background:#282113;
+  border-radius:7px;
+  padding:9px 12px;
+  font-size:11px;
+  font-weight:bold;
+}
+.empty {
+  color:#999;
+  text-align:center;
+  padding:35px 10px;
+  font-size:13px;
+}
+footer {
+  text-align:center;
+  padding:20px 10px;
+  color:#777;
+  font-size:10px;
+  border-top:1px solid #292a30;
+}
 
-/* SERVER POPUP */
+/* POPUP */
 .overlay {
-  display:none;
   position:fixed;
   inset:0;
-  z-index:9999;
-  background:rgba(0,0,0,.86);
+  z-index:100;
+  display:none;
   align-items:center;
   justify-content:center;
-  padding:15px;
+  padding:18px;
+  background:rgba(0,0,0,.86);
 }
 .overlay.show {display:flex}
 .popup {
   width:100%;
-  max-width:500px;
-  background:#1b190f;
-  border:2px solid #987536;
-  border-radius:17px;
-  padding:20px;
+  max-width:420px;
   max-height:85vh;
-  overflow-y:auto;
+  overflow:auto;
+  background:#111319;
+  border:2px solid var(--gold);
+  border-radius:15px;
+  padding:18px;
+  box-shadow:0 0 25px #d9ad4833;
 }
 .popup-title {
-  color:#e2bd69;
-  font-size:20px;
-  margin:4px 0 18px;
-  font-weight:bold;
+  text-align:center;
+  color:var(--gold2);
+  font-weight:900;
+  font-size:16px;
+  margin-bottom:7px;
+}
+.popup-sub {
+  text-align:center;
+  color:#999;
+  font-size:11px;
+  margin-bottom:17px;
 }
 .server-btn {
   width:100%;
-  min-height:76px;
   display:flex;
-  justify-content:space-between;
   align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:9px;
+  padding:13px;
+  border-radius:9px;
+  border:1px solid #79602c;
+  background:linear-gradient(100deg,#2b2415,#17181d);
+  color:var(--gold2);
+  font-weight:bold;
+  font-size:12px;
   text-align:left;
-  padding:14px;
-  margin-bottom:12px;
-  border:1px solid #94743b;
-  border-radius:13px;
-  background:#1d1b14;
-  color:#e6c575;
-  font-size:17px;
 }
-.server-name small {
+.server-btn:active {background:#44351b}
+.server-name {
   display:block;
   color:#aaa;
-  font-size:11px;
-  margin-top:6px;
+  font-size:10px;
+  font-weight:normal;
+  margin-top:5px;
+  overflow-wrap:anywhere;
 }
-.server-icon {font-size:25px}
+.server-type {
+  color:#aaa;
+  font-size:9px;
+  white-space:nowrap;
+}
+.runner {
+  text-align:center;
+  font-size:27px;
+  margin:13px 0;
+  animation:run 1.1s infinite alternate;
+}
+@keyframes run {
+  from {transform:translateX(-12px)}
+  to {transform:translateX(12px)}
+}
 .close-btn {
   width:100%;
-  margin-top:8px;
-  padding:17px;
-  font-size:15px;
+  padding:11px;
+  background:#25262d;
+  border:1px solid #555;
+  color:white;
+  border-radius:8px;
+  font-weight:bold;
 }
-.no-server {color:#bbb;text-align:center;padding:20px}
-footer {text-align:center;color:#777;font-size:11px;padding:20px}
-
-@media(min-width:650px) {
-  #matches {display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.notice {
+  text-align:center;
+  font-size:10px;
+  color:#888;
+  margin:10px 0;
 }
 </style>
 </head>
@@ -169,314 +297,455 @@ footer {text-align:center;color:#777;font-size:11px;padding:20px}
 <body>
 
 <header>
-  <div class="logo">⚽ GOLD PREMIUM</div>
-  <div class="sub">BACKUP MATCH CENTER</div>
+  <div class="logo">G⚽LD PREMIUM</div>
+  <div class="sublogo">SPORTS BACKUP SERVER</div>
 </header>
 
-<main class="container">
-
-  <div class="stats">
-    <div class="stat">
-      <strong id="total">0</strong>
-      <span>TOTAL MATCHES</span>
-    </div>
-    <div class="stat">
-      <strong id="live">0</strong>
-      <span>LIVE</span>
-    </div>
-    <div class="stat">
-      <strong id="upcoming">0</strong>
-      <span>UPCOMING</span>
-    </div>
+<div class="stats">
+  <div class="stat">
+    <b id="total">0</b>
+    <span>TOTAL MATCHES</span>
   </div>
-
-  <div class="toolbar">
-    <button onclick="loadMatches()">↻ REFRESH</button>
-    <select id="category" onchange="renderMatches()">
-      <option value="ALL">ALL SPORTS</option>
-    </select>
+  <div class="stat">
+    <b id="live">0</b>
+    <span>LIVE NOW</span>
   </div>
-
-  <input id="search"
-    placeholder="Search teams or leagues..."
-    oninput="renderMatches()">
-
-  <div class="filters">
-    <button class="active" onclick="setFilter('ALL',this)">ALL</button>
-    <button onclick="setFilter('LIVE',this)">LIVE</button>
-    <button onclick="setFilter('UPCOMING',this)">NEXT</button>
-    <button onclick="setFilter('END',this)">END</button>
+  <div class="stat">
+    <b id="upcoming">0</b>
+    <span>UPCOMING</span>
   </div>
+</div>
 
-  <div class="section-title">MATCH CENTER</div>
-  <div id="matches">
-    <div class="empty">Loading matches...</div>
-  </div>
+<div class="tools">
+  <input id="search" type="search" placeholder="Search teams or matches...">
+  <select id="category">
+    <option value="ALL">ALL SPORTS</option>
+  </select>
+</div>
 
-  <div id="updated"></div>
-</main>
+<div class="filters">
+  <button class="active" data-filter="ALL">ALL</button>
+  <button data-filter="LIVE">🔴 LIVE</button>
+  <button data-filter="UPCOMING">UPCOMING</button>
+  <button data-filter="END">END</button>
+</div>
 
-<footer>GOLD PREMIUM BACKUP</footer>
+<div class="section-title">⚽ MATCH CENTER</div>
+<div id="matches">
+  <div class="empty">Loading matches...</div>
+</div>
+
+<footer>
+  GOLD PREMIUM BACKUP<br>
+  <span id="updated">Connecting to server...</span>
+</footer>
 
 <!-- SERVER POPUP -->
-<div class="overlay" id="serverOverlay" onclick="closePopup(event)">
-  <div class="popup" onclick="event.stopPropagation()">
-    <div class="popup-title" id="popupTitle">MATCH</div>
+<div class="overlay" id="serverOverlay">
+  <div class="popup">
+    <div class="popup-title" id="popupTitle">SELECT SERVER</div>
+    <div class="popup-sub">CHOOSE AVAILABLE CHANNEL</div>
     <div id="serverList"></div>
-    <button class="close-btn" onclick="closePopup()">CLOSE</button>
+    <div class="runner">🏃 ⚽ 🏃</div>
+    <div class="notice">
+      Playback depends on the external player and stream compatibility.
+    </div>
+    <button class="close-btn" onclick="closeServers()">CLOSE</button>
   </div>
 </div>
 
 <script>
-const API =
-"https://rslive.bestiptv-pro.workers.dev/sports?t=1798463508650";
+"use strict";
+
+/* API SETTINGS */
+const API_URL =
+  "https://rslive.bestiptv-pro.workers.dev/sports?t=1798463508650";
+
+const PLAYER_PACKAGE = "com.genuine.leone";
 
 let allMatches = [];
+let visibleMatches = [];
 let currentFilter = "ALL";
 
-function safe(v) {
-  return String(v ?? "").replace(/[&<>"']/g, c => ({
+/* SAFE TEXT */
+function safeText(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
     "&":"&amp;",
     "<":"&lt;",
     ">":"&gt;",
     '"':"&quot;",
     "'":"&#39;"
-  })[c]);
+  })[char]);
 }
 
-function safeImage(url) {
-  try {
-    const u = new URL(url);
-    return ["https:","http:"].includes(u.protocol)
-      ? safe(u.href) : "";
-  } catch(e) { return ""; }
+/* NORMALIZE STATUS */
+function getStatus(match) {
+  const status = String(match.status || "").toUpperCase();
+
+  if (status.includes("LIVE")) return "LIVE";
+  if (status.includes("UPCOMING") || status.includes("NEXT")) {
+    return "UPCOMING";
+  }
+  if (status.includes("END") || status.includes("FINISHED")) {
+    return "END";
+  }
+
+  return status || "OTHER";
 }
 
-/* Do not include DRM-protected or empty streams */
+/* GET CHANNELS
+   Keep both MPD and M3U8.
+   Do not read or publish kid/key.
+*/
 function getAvailableStreams(match) {
-  if (!Array.isArray(match.streams)) return [];
+  const streams = Array.isArray(match.streams)
+    ? match.streams
+    : [];
 
-  return match.streams.filter(s => {
-    if (!s || !s.stream_url) return false;
-
-    // Exclude DRM credential-bearing entries
-    if (s.kid || s.key) return false;
+  return streams.filter(stream => {
+    const url = String(stream.stream_url || "").trim();
 
     try {
-      const u = new URL(s.stream_url);
-      if (!["https:","http:"].includes(u.protocol)) return false;
-
-      // Exclude DASH MPD streams in this simple external-player version
-      if (u.pathname.toLowerCase().endsWith(".mpd")) return false;
-
-      return true;
-    } catch(e) {
+      const parsed = new URL(url);
+      return parsed.protocol === "https:" ||
+             parsed.protocol === "http:";
+    } catch (error) {
       return false;
     }
   });
 }
 
-function setFilter(filter, btn) {
-  currentFilter = filter;
-  document.querySelectorAll(".filters button")
-    .forEach(b => b.classList.remove("active"));
-  btn.classList.add("active");
-  renderMatches();
-}
-
+/* LOAD API */
 async function loadMatches() {
-  const box = document.getElementById("matches");
-  box.innerHTML = '<div class="empty">Loading...</div>';
+  const container = document.getElementById("matches");
 
   try {
-    const response = await fetch(API, {cache:"no-store"});
-    if (!response.ok) throw new Error("API error");
+    const response = await fetch(API_URL, {
+      method:"GET",
+      cache:"no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("API HTTP " + response.status);
+    }
 
     const data = await response.json();
-    allMatches = Array.isArray(data.matches) ? data.matches : [];
+
+    if (!Array.isArray(data.matches)) {
+      throw new Error("Invalid API data");
+    }
+
+    allMatches = data.matches;
 
     document.getElementById("total").textContent =
       data.total_matches ?? allMatches.length;
 
     document.getElementById("live").textContent =
-      allMatches.filter(m =>
-        String(m.status).toUpperCase() === "LIVE"
-      ).length;
+      allMatches.filter(m => getStatus(m) === "LIVE").length;
 
     document.getElementById("upcoming").textContent =
-      allMatches.filter(m =>
-        String(m.status).toUpperCase() === "UPCOMING"
-      ).length;
+      allMatches.filter(m => getStatus(m) === "UPCOMING").length;
 
     document.getElementById("updated").textContent =
-      "Last update: " + (data.last_update_time || "Unknown");
+      "Updated: " + (data.last_update_time || "Connected");
 
-    const categories = [...new Set(
-      allMatches.map(m => m.Category).filter(Boolean)
-    )].sort();
-
-    const select = document.getElementById("category");
-    const oldValue = select.value;
-
-    select.innerHTML =
-      '<option value="ALL">ALL SPORTS</option>' +
-      categories.map(c =>
-        `<option value="${safe(c)}">${safe(c)}</option>`
-      ).join("");
-
-    if (categories.includes(oldValue)) select.value = oldValue;
-
+    updateCategories();
     renderMatches();
 
-  } catch(e) {
-    box.innerHTML =
-      '<div class="empty">Unable to load API data. Please refresh.</div>';
+  } catch (error) {
+    console.error(error);
+
+    if (allMatches.length === 0) {
+      container.innerHTML =
+        '<div class="empty">Unable to load matches.<br><br>' +
+        safeText(error.message) +
+        '<br><br>Please check API access / CORS settings.</div>';
+    }
+
+    document.getElementById("updated").textContent =
+      "Connection error";
   }
 }
 
+/* CATEGORY OPTIONS */
+function updateCategories() {
+  const select = document.getElementById("category");
+  const previous = select.value;
+
+  const categories = [
+    ...new Set(
+      allMatches.map(m => String(m.Category || "Other"))
+    )
+  ].sort();
+
+  select.innerHTML =
+    '<option value="ALL">ALL SPORTS</option>' +
+    categories.map(category =>
+      '<option value="' + safeText(category) + '">' +
+      safeText(category) +
+      '</option>'
+    ).join("");
+
+  if (categories.includes(previous)) {
+    select.value = previous;
+  }
+}
+
+/* FLAGS */
+function flagValue(value) {
+  const text = String(value || "").trim();
+
+  if (!text) return "🏳️";
+
+  if (/^https?:\/\//i.test(text)) {
+    return '<img src="' + safeText(text) +
+      '" alt="" style="width:30px;height:22px;object-fit:contain" ' +
+      'onerror="this.style.display=\'none\'">';
+  }
+
+  return safeText(text);
+}
+
+/* RENDER MATCHES */
 function renderMatches() {
-  const query = document.getElementById("search")
+  const container = document.getElementById("matches");
+  const search = document.getElementById("search")
     .value.toLowerCase().trim();
-
   const category = document.getElementById("category").value;
-  const box = document.getElementById("matches");
 
-  const filtered = allMatches.filter(m => {
-    const status = String(m.status || "").toUpperCase();
-    const i = m.eventInfo || {};
+  visibleMatches = allMatches.filter(match => {
+    const status = getStatus(match);
+    const event = match.eventInfo || {};
 
-    const filterOK =
-      currentFilter === "ALL" || status === currentFilter;
-
-    const categoryOK =
-      category === "ALL" || m.Category === category;
-
-    const searchText = [
-      m.event_name, m.Category,
-      i.teamA, i.teamB, i.eventName
+    const searchable = [
+      match.event_name,
+      match.Category,
+      event.teamA,
+      event.teamB,
+      event.eventName
     ].join(" ").toLowerCase();
 
-    return filterOK && categoryOK && searchText.includes(query);
+    const statusOK =
+      currentFilter === "ALL" ||
+      status === currentFilter;
+
+    const categoryOK =
+      category === "ALL" ||
+      String(match.Category || "Other") === category;
+
+    const searchOK =
+      !search || searchable.includes(search);
+
+    return statusOK && categoryOK && searchOK;
   });
 
-  if (!filtered.length) {
-    box.innerHTML = '<div class="empty">No matches found.</div>';
+  if (visibleMatches.length === 0) {
+    container.innerHTML =
+      '<div class="empty">No matches found.</div>';
     return;
   }
 
-  box.innerHTML = filtered.map((m,index) => {
-    const i = m.eventInfo || {};
-    const status = String(m.status || "UPCOMING").toUpperCase();
-    const a = safe(i.teamA || "Team A");
-    const b = safe(i.teamB || "Team B");
-    const fa = safeImage(i.teamAFlag);
-    const fb = safeImage(i.teamBFlag);
-    const available = getAvailableStreams(m);
+  container.innerHTML = visibleMatches.map((match, index) => {
+    const event = match.eventInfo || {};
+    const status = getStatus(match);
+    const streams = getAvailableStreams(match);
+
+    const teamA = event.teamA || "TEAM A";
+    const teamB = event.teamB || "TEAM B";
+    const flagA = flagValue(event.teamAFlag);
+    const flagB = flagValue(event.teamBFlag);
+    const title = match.event_name ||
+                  event.eventName ||
+                  "Sports Event";
+
+    const time = event.startTime || "";
 
     return `
-      <article class="match">
+      <div class="match">
         <div class="match-top">
-          <span>${safe(m.Category || "Sports")}</span>
-          <span class="status ${
-            status === "LIVE" ? "" : "upcoming"
-          }">${safe(status)}</span>
+          <span class="category">
+            ${safeText(match.Category || "SPORTS")}
+          </span>
+          <span class="status ${status === "LIVE" ? "live" : ""}">
+            ${safeText(status)}
+          </span>
         </div>
 
         <div class="teams">
           <div class="team">
-            ${fa ? `<img src="${fa}" alt="">` : ""}
-            <div class="team-name">${a}</div>
+            <span class="flag">${flagA}</span>
+            ${safeText(teamA)}
           </div>
+
           <div class="vs">VS</div>
+
           <div class="team">
-            ${fb ? `<img src="${fb}" alt="">` : ""}
-            <div class="team-name">${b}</div>
+            <span class="flag">${flagB}</span>
+            ${safeText(teamB)}
           </div>
         </div>
 
-        <div class="league">${safe(i.eventName || "Sports Event")}</div>
-        <div class="time">${safe(i.startTime || "Time unavailable")}</div>
+        <div class="event-name">
+          ${safeText(title)}
+        </div>
 
-        <button class="details-btn"
-          onclick="openServers(${index})">
-          ▶ DETAILS · ${available.length} SERVERS
-        </button>
-      </article>
+        <div class="match-bottom">
+          <span class="match-time">
+            ${safeText(time)}
+          </span>
+
+          <button class="details-btn"
+            onclick="openServers(${index})">
+            DETAILS · ${streams.length} CHANNELS
+          </button>
+        </div>
+      </div>
     `;
   }).join("");
-
-  // Store the currently visible matches for popup indexing
-  window.visibleMatches = filtered;
 }
 
+/* OPEN SERVER POPUP */
 function openServers(index) {
-  const m = window.visibleMatches[index];
-  if (!m) return;
+  const match = visibleMatches[index];
 
-  const i = m.eventInfo || {};
-  const streams = getAvailableStreams(m);
+  if (!match) return;
+
+  const event = match.eventInfo || {};
+  const title = match.event_name ||
+                event.eventName ||
+                "SELECT SERVER";
+
+  const streams = getAvailableStreams(match);
 
   document.getElementById("popupTitle").textContent =
-    (i.teamA || "Team A") + " VS " + (i.teamB || "Team B");
+    title;
 
   const list = document.getElementById("serverList");
 
-  if (!streams.length) {
+  if (streams.length === 0) {
     list.innerHTML =
-      '<div class="no-server">No supported playable streams available.</div>';
+      '<div class="empty">No available channels.</div>';
   } else {
-    list.innerHTML = streams.map((s,n) => `
-      <button class="server-btn"
-        onclick="openNetworkPlayer(${index},${n})">
-        <span class="server-name">
-          ⚽ SERVER ${n+1}
-          <small>${safe(s.channel_name || "Available stream")}</small>
-        </span>
-        <span class="server-icon">🏃⚽</span>
-      </button>
-    `).join("");
+    list.innerHTML = streams.map((stream, i) => {
+      const name = stream.channel_name ||
+                   "SERVER " + (i + 1);
+
+      const url = String(stream.stream_url || "");
+      const type = getStreamType(url);
+
+      return `
+        <button class="server-btn"
+          onclick="openNetworkPlayer(${index},${i})">
+          <span>
+            ⚽ SERVER ${i + 1}
+            <span class="server-name">
+              ${safeText(name)}
+            </span>
+          </span>
+          <span class="server-type">${type}</span>
+        </button>
+      `;
+    }).join("");
   }
 
-  document.getElementById("serverOverlay").classList.add("show");
+  document.getElementById("serverOverlay")
+    .classList.add("show");
 }
 
+/* STREAM TYPE LABEL */
+function getStreamType(url) {
+  const lower = url.toLowerCase();
+
+  if (lower.includes(".mpd")) return "DASH / MPD";
+  if (lower.includes(".m3u8")) return "HLS / M3U8";
+
+  return "STREAM";
+}
+
+/* OPEN EXTERNAL NETWORK PLAYER */
 function openNetworkPlayer(matchIndex, streamIndex) {
-  const m = window.visibleMatches[matchIndex];
-  if (!m) return;
+  const match = visibleMatches[matchIndex];
 
-  const streams = getAvailableStreams(m);
-  const s = streams[streamIndex];
-  if (!s) return;
+  if (!match) return;
 
-  let u;
+  const streams = getAvailableStreams(match);
+  const stream = streams[streamIndex];
+
+  if (!stream) return;
+
+  const url = String(stream.stream_url || "").trim();
+
   try {
-    u = new URL(s.stream_url);
-  } catch(e) {
-    alert("Invalid stream URL");
-    return;
+    const parsed = new URL(url);
+
+    if (parsed.protocol !== "https:" &&
+        parsed.protocol !== "http:") {
+      alert("Invalid stream URL");
+      return;
+    }
+
+    /*
+      URI-only handoff.
+      DRM credentials are intentionally not included.
+      The installed player must support this intent format.
+    */
+    const intent =
+      "intent://" +
+      parsed.host +
+      parsed.pathname +
+      parsed.search +
+      "#Intent;scheme=" +
+      parsed.protocol.replace(":", "") +
+      ";package=" +
+      PLAYER_PACKAGE +
+      ";end";
+
+    window.location.href = intent;
+
+  } catch (error) {
+    alert("Unable to open this stream.");
   }
-
-  // Android intent to Network Stream Player
-  const fallback = encodeURIComponent(s.stream_url);
-
-  const intent =
-    "intent://" + u.host + u.pathname + u.search +
-    "#Intent;scheme=" + u.protocol.replace(":","") +
-    ";package=com.genuine.leone" +
-    ";S.browser_fallback_url=" + fallback +
-    ";end";
-
-  window.location.href = intent;
 }
 
-function closePopup(event) {
-  if (event && event.target !== document.getElementById("serverOverlay")) {
-    return;
-  }
-  document.getElementById("serverOverlay").classList.remove("show");
+/* CLOSE POPUP */
+function closeServers() {
+  document.getElementById("serverOverlay")
+    .classList.remove("show");
 }
 
+/* FILTER BUTTONS */
+document.querySelectorAll(".filters button")
+  .forEach(button => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".filters button")
+        .forEach(item => item.classList.remove("active"));
+
+      button.classList.add("active");
+      currentFilter = button.dataset.filter;
+
+      renderMatches();
+    });
+  });
+
+/* SEARCH + CATEGORY */
+document.getElementById("search")
+  .addEventListener("input", renderMatches);
+
+document.getElementById("category")
+  .addEventListener("change", renderMatches);
+
+/* CLOSE WHEN BACKGROUND CLICKED */
+document.getElementById("serverOverlay")
+  .addEventListener("click", event => {
+    if (event.target.id === "serverOverlay") {
+      closeServers();
+    }
+  });
+
+/* INITIAL LOAD */
 loadMatches();
+
+/* AUTO REFRESH */
 setInterval(loadMatches, 60000);
 </script>
 
