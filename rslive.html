@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RS LIVE GO</title>
+
+<style>
+:root {
+  --bg:#0b0b10;
+  --card:#191921;
+  --gold:#ffc107;
+  --text:#fff;
+  --muted:#999;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+}
+header{
+  background:#14141c;
+  padding:17px;
+  border-bottom:1px solid #292932;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.brand{
+  color:var(--gold);
+  font-size:23px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.sub{color:#aaa;font-size:11px;margin-top:5px}
+.search{
+  width:100%;
+  padding:13px;
+  border-radius:9px;
+  border:1px solid #333;
+  background:#22222c;
+  color:white;
+  margin-top:15px;
+  outline:none;
+}
+nav{
+  display:flex;
+  gap:8px;
+  padding:12px;
+  overflow-x:auto;
+}
+button{
+  border:0;
+  cursor:pointer;
+  border-radius:7px;
+  padding:10px 15px;
+  background:#252530;
+  color:white;
+  white-space:nowrap;
+}
+button.active{
+  background:var(--gold);
+  color:#111;
+  font-weight:bold;
+}
+.container{padding:12px}
+.section-title{
+  font-size:16px;
+  font-weight:bold;
+  margin:12px 0;
+  color:var(--gold);
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(145px,1fr));
+  gap:10px;
+}
+.card{
+  background:var(--card);
+  border:1px solid #292932;
+  border-radius:10px;
+  padding:15px 10px;
+  text-align:center;
+  min-height:95px;
+  cursor:pointer;
+}
+.card:focus,.card:hover{
+  border-color:var(--gold);
+  outline:none;
+}
+.logo{
+  width:38px;
+  height:38px;
+  object-fit:contain;
+  margin-bottom:8px;
+}
+.name{
+  font-size:13px;
+  font-weight:bold;
+  overflow-wrap:anywhere;
+}
+.info{
+  font-size:11px;
+  color:var(--muted);
+  margin-top:6px;
+}
+.match{
+  background:var(--card);
+  padding:14px;
+  border-radius:10px;
+  border:1px solid #292932;
+  margin-bottom:10px;
+}
+.teams{
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  text-align:center;
+  gap:8px;
+}
+.team{flex:1;font-size:13px}
+.team img{
+  width:36px;
+  height:25px;
+  object-fit:contain;
+  display:block;
+  margin:0 auto 7px;
+}
+.vs{color:var(--gold);font-weight:bold}
+.play{
+  width:100%;
+  margin-top:12px;
+  background:var(--gold);
+  color:#111;
+  font-weight:bold;
+}
+.status{
+  text-align:center;
+  color:#aaa;
+  padding:25px 10px;
+  font-size:13px;
+}
+footer{
+  text-align:center;
+  padding:25px;
+  color:#777;
+  font-size:11px;
+}
+.hidden{display:none!important}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">⚽ RS LIVE GO</div>
+  <div class="sub">LIVE TV • SPORTS • ENTERTAINMENT</div>
+  <input id="search" class="search"
+    placeholder="Search channels or matches..."
+    oninput="render()">
+</header>
+
+<nav>
+  <button class="active" onclick="showTab('live',this)">LIVE TV</button>
+  <button onclick="showTab('sports',this)">SPORTS</button>
+  <button onclick="refreshData()">↻ REFRESH</button>
+</nav>
+
+<div class="container">
+
+  <section id="live">
+    <div class="section-title">📺 PLAYLISTS</div>
+    <div id="playlistButtons" class="grid"></div>
+
+    <div class="section-title">LIVE CHANNELS</div>
+    <div id="channels" class="grid"></div>
+    <div id="channelStatus" class="status">
+      Loading playlists...
+    </div>
+  </section>
+
+  <section id="sports" class="hidden">
+    <div class="section-title">⚽ SPORTS MATCHES</div>
+    <div id="matches"></div>
+  </section>
+
+</div>
+
+<footer>
+  RS LIVE GO • Powered by API
+</footer>
+
+<script>
+const API =
+"https://rslive.bestiptv-pro.workers.dev/?t=1798463507397";
+
+const PLAYER = "com.genuine.leone";
+
+let data = {};
+let channels = [];
+let activePlaylist = "";
+let currentTab = "live";
+
+async function refreshData(){
+  document.getElementById("channelStatus").textContent =
+    "Connecting to server...";
+
+  try{
+    const response = await fetch(API + "&_=" + Date.now());
+
+    if(!response.ok) throw new Error("API connection failed");
+
+    data = await response.json();
+
+    renderPlaylists();
+    renderMatches();
+
+    document.getElementById("channelStatus").textContent =
+      "Select a playlist to load channels.";
+
+    if(data.playlists && data.playlists.length){
+      loadPlaylist(data.playlists[0]);
+    }
+
+  }catch(e){
+    document.getElementById("channelStatus").textContent =
+      "Unable to connect. Please try again.";
+  }
+}
+
+function showTab(tab,btn){
+  currentTab = tab;
+
+  document.getElementById("live").classList.toggle(
+    "hidden",tab!=="live");
+
+  document.getElementById("sports").classList.toggle(
+    "hidden",tab!=="sports");
+
+  document.querySelectorAll("nav button").forEach(b=>{
+    b.classList.remove("active");
+  });
+
+  btn.classList.add("active");
+}
+
+function renderPlaylists(){
+  const box = document.getElementById("playlistButtons");
+  box.innerHTML = "";
+
+  (data.playlists || []).forEach((p,i)=>{
+    const btn = document.createElement("button");
+    btn.textContent = p.name;
+
+    btn.onclick = ()=>{
+      document.querySelectorAll("#playlistButtons button")
+        .forEach(b=>b.classList.remove("active"));
+
+      btn.classList.add("active");
+      loadPlaylist(p);
+    };
+
+    if(i===0) btn.classList.add("active");
+    box.appendChild(btn);
+  });
+}
+
+async function loadPlaylist(p){
+  activePlaylist = p.name;
+  channels = [];
+
+  const box = document.getElementById("channels");
+  const status = document.getElementById("channelStatus");
+
+  box.innerHTML = "";
+  status.textContent = "Loading " + p.name + "...";
+
+  try{
+    const response = await fetch(p.url);
+
+    if(!response.ok) throw new Error("Playlist unavailable");
+
+    const text = await response.text();
+    channels = parseM3U(text);
+
+    render();
+
+    status.textContent = channels.length
+      ? channels.length + " channels • " + p.name
+      : "No channels found.";
+
+  }catch(e){
+    status.textContent =
+      "Playlist could not load. Server may block browser access (CORS).";
+  }
+}
+
+function parseM3U(text){
+  const lines = text.split(/\r?\n/);
+  const result = [];
+  let info = "";
+
+  lines.forEach(line=>{
+    line = line.trim();
+
+    if(line.startsWith("#EXTINF")){
+      info = line;
+    }
+    else if(line && !line.startsWith("#") &&
+            /^https?:\/\//i.test(line)){
+
+      const nameMatch = info.match(/,(.*)$/);
+      const logoMatch = info.match(/tvg-logo="([^"]*)"/i);
+
+      result.push({
+        name:nameMatch ? nameMatch[1].trim() : "Unknown Channel",
+        logo:logoMatch ? logoMatch[1] : "",
+        url:line
+      });
+
+      info = "";
+    }
+  });
+
+  return result;
+}
+
+function render(){
+  const query = document.getElementById("search")
+    .value.toLowerCase();
+
+  const box = document.getElementById("channels");
+  box.innerHTML = "";
+
+  channels.filter(c=>c.name.toLowerCase().includes(query))
+    .forEach(c=>{
+      const card = document.createElement("div");
+      card.className = "card";
+      card.tabIndex = 0;
+
+      card.innerHTML = `
+        ${c.logo
+          ? `<img class="logo" src="${escapeHTML(c.logo)}"
+               onerror="this.style.display='none'">`
+          : `<div class="logo">📺</div>`}
+        <div class="name">${escapeHTML(c.name)}</div>
+        <div class="info">▶ PLAY CHANNEL</div>
+      `;
+
+      card.onclick = ()=>playStream(c.url);
+      card.onkeydown = e=>{
+        if(e.key==="Enter") playStream(c.url);
+      };
+
+      box.appendChild(card);
+    });
+}
+
+function renderMatches(){
+  const box = document.getElementById("matches");
+  box.innerHTML = "";
+
+  (data.matches || []).forEach(m=>{
+    const streams = m.streams || [];
+    const stream = streams[0]?.stream_url || m.url;
+
+    const card = document.createElement("div");
+    card.className = "match";
+
+    card.innerHTML = `
+      <div class="info">${escapeHTML(m.matchType || "SPORTS")}</div>
+      <div class="teams">
+        <div class="team">
+          <img src="${escapeHTML(m.teamALogo || "")}">
+          ${escapeHTML(m.teamA || "")}
+        </div>
+        <div class="vs">VS</div>
+        <div class="team">
+          <img src="${escapeHTML(m.teamBLogo || "")}">
+          ${escapeHTML(m.teamB || "")}
+        </div>
+      </div>
+      <button class="play">▶ WATCH MATCH</button>
+    `;
+
+    card.querySelector(".play").onclick = ()=>{
+      if(stream) playStream(stream);
+    };
+
+    box.appendChild(card);
+  });
+
+  if(!box.children.length){
+    box.innerHTML = '<div class="status">No matches available.</div>';
+  }
+}
+
+function escapeHTML(str){
+  return String(str || "").replace(/[&<>"']/g,c=>({
+    "&":"&amp;","<":"&lt;",">":"&gt;",
+    '"':"&quot;","'":"&#39;"
+  })[c]);
+}
+
+function playStream(url){
+  if(!url) return;
+
+  // Open external Network Stream Player
+  const clean = url.replace(/^https?:\/\//i,"");
+
+  const scheme = /^https:/i.test(url) ? "https" : "http";
+
+  const intent =
+    "intent://" + clean +
+    "#Intent;scheme=" + scheme +
+    ";package=" + PLAYER +
+    ";action=android.intent.action.VIEW;type=video/*;end";
+
+  window.location.href = intent;
+}
+
+refreshData();
+</script>
+
+</body>
+</html>
