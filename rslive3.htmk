@@ -562,7 +562,7 @@ footer{
 
 /* API */
 
-const API="https://api.gvapi.cc/api/matches?t=1798113121866";
+const API="https://rslive.bestiptv-pro.workers.dev/sports?t=1798463508650";
 
 const PLAYER_PACKAGE="com.genuine.leone";
 
