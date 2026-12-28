@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090908">
+
+<title>GOLD PREMIUM</title>
+
+<style>
+*{box-sizing:border-box}
+
+:root{
+ --bg:#090908;
+ --card:#171611;
+ --gold:#e9c979;
+ --border:#55462a;
+ --muted:#999;
+ --red:#ff5966;
+}
+
+body{
+ margin:0;
+ background:var(--bg);
+ color:#eee;
+ font-family:Arial,sans-serif;
+}
+
+header{
+ min-height:58px;
+ padding:9px 16px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:10px;
+ background:#0d0c09;
+ border-bottom:1px solid var(--border);
+}
+
+.logo{
+ font-size:25px;
+ font-weight:bold;
+ color:#f3d993;
+ letter-spacing:1px;
+ white-space:nowrap;
+}
+
+.header-buttons{
+ display:flex;
+ gap:7px;
+}
+
+button{
+ background:#17150f;
+ color:var(--gold);
+ border:1px solid #80652c;
+ border-radius:6px;
+ padding:9px 12px;
+ font-size:13px;
+ font-weight:bold;
+ cursor:pointer;
+}
+
+button:focus,.match:focus{
+ outline:2px solid #ffda82;
+ outline-offset:2px;
+}
+
+button.active{
+ background:linear-gradient(135deg,#ffe5a2,#bd8b31);
+ color:#211606;
+}
+
+.container{
+ width:100%;
+ max-width:1900px;
+ margin:auto;
+ padding:10px 13px;
+}
+
+.panel{
+ background:linear-gradient(120deg,#211d12,#151515);
+ border:1px solid var(--border);
+ border-radius:9px;
+ padding:10px 12px;
+ margin-bottom:10px;
+}
+
+.panel-heading{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ font-size:13px;
+ color:#c8b991;
+ margin-bottom:9px;
+}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:7px;
+}
+
+.stat{
+ text-align:center;
+ background:#211e18;
+ border:1px solid #403a2d;
+ border-radius:6px;
+ padding:8px 4px;
+}
+
+.stat strong{
+ display:block;
+ font-size:23px;
+ color:var(--gold);
+}
+
+.stat span{
+ display:block;
+ font-size:10px;
+ color:#aaa;
+ margin-top:4px;
+}
+
+.search-row{
+ display:flex;
+ align-items:center;
+ gap:7px;
+ margin-bottom:11px;
+}
+
+input{
+ flex:1;
+ min-width:0;
+ background:#15140f;
+ color:white;
+ border:1px solid #70592f;
+ border-radius:6px;
+ padding:11px 12px;
+ font-size:14px;
+ outline:none;
+}
+
+input:focus{
+ border-color:var(--gold);
+}
+
+.filters{
+ display:flex;
+ gap:5px;
+}
+
+.filters button{
+ padding:10px 12px;
+ font-size:12px;
+}
+
+.section-title{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:8px;
+ margin:10px 1px;
+ color:var(--gold);
+ font-size:16px;
+}
+
+.updated{
+ font-size:10px;
+ color:#888;
+ font-weight:normal;
+}
+
+.matches{
+ display:grid;
+ grid-template-columns:repeat(auto-fill,minmax(225px,1fr));
+ gap:9px;
+}
+
+.match{
+ min-width:0;
+ background:linear-gradient(130deg,#191711,#141414);
+ border:1px solid #4c412a;
+ border-radius:8px;
+ padding:9px 10px;
+ cursor:pointer;
+ transition:border-color .15s;
+}
+
+.match:hover,.match:focus{
+ border-color:#e8c36e;
+}
+
+.league{
+ display:flex;
+ align-items:center;
+ gap:6px;
+ min-width:0;
+ margin-bottom:9px;
+ font-size:11px;
+ color:#b8b3a8;
+}
+
+.league img{
+ width:18px;
+ height:18px;
+ object-fit:contain;
+ flex-shrink:0;
+}
+
+.league-name{
+ overflow:hidden;
+ text-overflow:ellipsis;
+ white-space:nowrap;
+ flex:1;
+}
+
+.status{
+ font-size:10px;
+ color:var(--red);
+ white-space:nowrap;
+ font-weight:bold;
+}
+
+.status.next{color:#d6bb78}
+.status.end{color:#888}
+
+.teams{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) 52px minmax(0,1fr);
+ align-items:center;
+ gap:4px;
+ text-align:center;
+}
+
+.team{
+ min-width:0;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+}
+
+.team img{
+ width:32px;
+ height:32px;
+ object-fit:contain;
+ margin-bottom:4px;
+}
+
+.team-name{
+ width:100%;
+ font-size:11px;
+ line-height:1.3;
+ color:#eee;
+ overflow:hidden;
+ text-overflow:ellipsis;
+ white-space:nowrap;
+}
+
+.score{
+ color:var(--gold);
+ font-size:18px;
+ font-weight:bold;
+ white-space:nowrap;
+}
+
+.match-bottom{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:5px;
+ border-top:1px solid #34312a;
+ margin-top:8px;
+ padding-top:7px;
+}
+
+.match-time{
+ font-size:10px;
+ color:#999;
+}
+
+.details{
+ font-size:10px;
+ color:var(--gold);
+ white-space:nowrap;
+}
+
+.empty{
+ grid-column:1/-1;
+ text-align:center;
+ color:#999;
+ padding:35px 10px;
+}
+
+footer{
+ text-align:center;
+ color:#666;
+ font-size:10px;
+ padding:15px;
+}
+
+/* SERVER MODAL */
+
+#modal{
+ display:none;
+ position:fixed;
+ inset:0;
+ z-index:99;
+ background:#000d;
+ align-items:center;
+ justify-content:center;
+ padding:12px;
+}
+
+.modal-box{
+ width:100%;
+ max-width:420px;
+ max-height:85vh;
+ overflow-y:auto;
+ background:#19170f;
+ border:1px solid #a27c38;
+ border-radius:10px;
+ padding:15px;
+}
+
+.modal-box h3{
+ font-size:18px;
+ color:var(--gold);
+ margin:0 0 12px;
+}
+
+/* FOOTBALL ANIMATION SERVERS */
+
+.server-btn{
+ width:100%;
+ min-height:65px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:12px;
+ padding:10px 15px;
+ margin:9px 0;
+ background:linear-gradient(110deg,#211b10,#151515);
+ border:1px solid #80652c;
+ border-radius:9px;
+ color:#f1d58f;
+ font-size:15px;
+ font-weight:bold;
+ cursor:pointer;
+ overflow:hidden;
+}
+
+.server-btn:hover,
+.server-btn:focus{
+ background:#342817;
+ border-color:#f1d58f;
+ outline:2px solid #d9b45e;
+}
+
+.server-label{
+ display:flex;
+ align-items:center;
+ gap:10px;
+}
+
+.server-animation{
+ display:flex;
+ align-items:center;
+ gap:5px;
+}
+
+.runner{
+ display:inline-block;
+ font-size:27px;
+ animation:footballRun .65s infinite alternate ease-in-out;
+}
+
+.football{
+ display:inline-block;
+ font-size:21px;
+ animation:ballMove .65s infinite linear;
+}
+
+@keyframes footballRun{
+ from{transform:translateX(-5px) rotate(-12deg)}
+ to{transform:translateX(5px) rotate(12deg)}
+}
+
+@keyframes ballMove{
+ from{transform:rotate(0deg)}
+ to{transform:rotate(360deg)}
+}
+
+.close{
+ width:100%;
+ margin-top:8px;
+ padding:12px;
+}
+
+/* TABLET */
+
+@media(min-width:650px) and (max-width:1050px){
+ .matches{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+ }
+}
+
+/* ANDROID TV */
+
+@media(min-width:1051px){
+ .container{padding:12px 18px}
+
+ .matches{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+ }
+
+ .match{padding:10px 12px}
+
+ .team img{
+  width:37px;
+  height:37px;
+ }
+
+ .team-name{font-size:12px}
+ .score{font-size:20px}
+ .logo{font-size:29px}
+}
+
+@media(min-width:1600px){
+ .matches{
+  grid-template-columns:repeat(5,minmax(0,1fr));
+ }
+}
+
+/* PHONE */
+
+@media(max-width:520px){
+
+ header{padding:9px 12px}
+
+ .logo{font-size:22px}
+
+ .container{padding:9px}
+
+ .header-buttons button{
+  font-size:11px;
+  padding:9px;
+ }
+
+ .search-row{flex-wrap:wrap}
+
+ .filters{width:100%}
+
+ .filters button{
+  flex:1;
+  padding:9px 5px;
+ }
+
+ .matches{grid-template-columns:1fr}
+
+ .match{padding:10px 12px}
+
+ .team img{
+  width:35px;
+  height:35px;
+ }
+
+ .team-name{font-size:12px}
+ .score{font-size:19px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+ <div class="logo">G⚽LD PREMIUM</div>
+
+ <div class="header-buttons">
+  <button id="langBtn" onclick="toggleLanguage()">🇲🇲 MM</button>
+  <button onclick="loadMatches()">↻ REFRESH</button>
+ </div>
+
+</header>
+
+<div class="container">
+
+ <div class="panel">
+
+  <div class="panel-heading">
+   <span id="liveTitle">LIVE MATCHES · FOOTBALL</span>
+   <span style="color:#ff5966">● LIVE</span>
+  </div>
+
+  <div class="stats">
+
+   <div class="stat">
+    <strong id="total">0</strong>
+    <span id="totalLabel">TOTAL</span>
+   </div>
+
+   <div class="stat">
+    <strong id="live">0</strong>
+    <span id="liveLabel">LIVE</span>
+   </div>
+
+   <div class="stat">
+    <strong id="upcoming">0</strong>
+    <span id="upcomingLabel">UPCOMING</span>
+   </div>
+
+  </div>
+
+ </div>
+
+ <div class="search-row">
+
+  <input
+   id="search"
+   placeholder="Search team or league..."
+   oninput="renderMatches()">
+
+  <div class="filters">
+   <button class="active" onclick="setFilter('all',this)">ALL</button>
+   <button onclick="setFilter('live',this)">LIVE</button>
+   <button onclick="setFilter('next',this)">NEXT</button>
+   <button onclick="setFilter('end',this)">END</button>
+  </div>
+
+ </div>
+
+ <div class="section-title">
+  <strong id="centerTitle">⚽ MATCH CENTER</strong>
+  <span class="updated" id="updated">WAITING...</span>
+ </div>
+
+ <div class="matches" id="matches">
+  <div class="empty">Loading matches...</div>
+ </div>
+
+</div>
+
+<footer>GOLD PREMIUM BACKUP · FOOTBALL CENTER</footer>
+
+<div id="modal">
+
+ <div class="modal-box">
+
+  <h3 id="modalTitle">SELECT SERVER</h3>
+
+  <div id="serverList"></div>
+
+  <button class="close" onclick="closeModal()">CLOSE</button>
+
+ </div>
+
+</div>
+
+<script>
+
+/* API */
+
+const API="https://api.gvapi.cc/api/matches?t=1798113121866";
+
+const PLAYER_PACKAGE="com.genuine.leone";
+
+let allMatches=[];
+let currentFilter="all";
+let burmese=false;
+let currentSources=[];
+
+const words={
+ en:{
+  total:"TOTAL",
+  live:"LIVE",
+  upcoming:"UPCOMING",
+  search:"Search team or league...",
+  center:"⚽ MATCH CENTER",
+  loading:"Loading matches...",
+  error:"Unable to load API. Please refresh.",
+  empty:"No matches found",
+  updated:"UPDATED",
+  select:"SELECT SERVER",
+  close:"CLOSE",
+  details:"▶ DETAILS",
+  next:"UPCOMING",
+  end:"ENDED"
+ },
+ mm:{
+  total:"ပွဲစဉ်အားလုံး",
+  live:"တိုက်ရိုက်",
+  upcoming:"လာမည့်ပွဲများ",
+  search:"အသင်း သို့မဟုတ် ပြိုင်ပွဲ ရှာရန်...",
+  center:"⚽ ပွဲစဉ်များ",
+  loading:"ပွဲစဉ်များ ရယူနေသည်...",
+  error:"API ချိတ်ဆက်မရပါ။ Refresh ပြန်လုပ်ပါ။",
+  empty:"ပွဲစဉ်မတွေ့ပါ",
+  updated:"ပြင်ဆင်ချိန်",
+  select:"SERVER ရွေးချယ်ပါ",
+  close:"ပိတ်ရန်",
+  details:"▶ အသေးစိတ်",
+  next:"လာမည်",
+  end:"ပြီးဆုံး"
+ }
+};
+
+function t(key){
+ return words[burmese?"mm":"en"][key];
+}
+
+/* LANGUAGE */
+
+function toggleLanguage(){
+
+ burmese=!burmese;
+
+ document.getElementById("langBtn").textContent=
+  burmese?"🇬🇧 EN":"🇲🇲 MM";
+
+ document.getElementById("totalLabel").textContent=t("total");
+ document.getElementById("liveLabel").textContent=t("live");
+ document.getElementById("upcomingLabel").textContent=t("upcoming");
+ document.getElementById("search").placeholder=t("search");
+ document.getElementById("centerTitle").textContent=t("center");
+ document.getElementById("modalTitle").textContent=t("select");
+
+ renderMatches();
+}
+
+/* MATCH STATUS */
+
+function getStatus(m){
+
+ const s=String(m.match_status||"").toLowerCase();
+ const n=Number(m.matchStatus);
+ const now=Date.now()/1000;
+ const time=Number(m.matchTime||m.match_time||0);
+
+ if(["live","playing","in_play"].includes(s))
+  return "live";
+
+ if(["finished","end","ended","complete"].includes(s))
+  return "end";
+
+ if(n===2)return "live";
+
+ if(n===3||n===4)return "end";
+
+ if(time>now)return "next";
+
+ return "end";
+}
+
+/* SCORE */
+
+function scoreValue(arr){
+
+ if(!Array.isArray(arr))return 0;
+
+ return arr.reduce((a,b)=>a+(Number(b)||0),0);
+}
+
+function getScores(m){
+
+ return {
+  home:scoreValue(m.homeScore||m.home_scores),
+  away:scoreValue(m.awayScore||m.away_scores)
+ };
+}
+
+/* SAFE URL */
+
+function safeUrl(url){
+
+ try{
+  const u=new URL(url);
+
+  return ["https:","http:"].includes(u.protocol);
+
+ }catch(e){
+  return false;
+ }
+}
+
+/* MYANMAR TIME */
+
+function formatTime(m){
+
+ const ts=Number(m.matchTime||m.match_time||0);
+
+ if(!ts)return "TIME TBA";
+
+ return new Intl.DateTimeFormat("en-GB",{
+  timeZone:"Asia/Yangon",
+  day:"2-digit",
+  month:"short",
+  hour:"2-digit",
+  minute:"2-digit",
+  hour12:true
+ }).format(new Date(ts*1000))+" MM";
+}
+
+/* HTML ESCAPE */
+
+function escapeHTML(s){
+
+ return String(s??"").replace(/[&<>"']/g,c=>({
+  "&":"&amp;",
+  "<":"&lt;",
+  ">":"&gt;",
+  '"':"&quot;",
+  "'":"&#39;"
+ }[c]));
+}
+
+/* LOAD API */
+
+async function loadMatches(){
+
+ const box=document.getElementById("matches");
+
+ box.innerHTML=
+  '<div class="empty">'+t("loading")+'</div>';
+
+ try{
+
+  const response=await fetch(API+Date.now(),{
+   cache:"no-store"
+  });
+
+  if(!response.ok)
+   throw new Error("HTTP "+response.status);
+
+  const json=await response.json();
+
+  if(!json.data||typeof json.data!=="object")
+   throw new Error("Invalid API data");
+
+  allMatches=Object.values(json.data).filter(m=>
+   Number(m.sportId||m.sport_id)===1
+  );
+
+  allMatches.sort((a,b)=>
+   Number(a.matchTime||a.match_time||0)-
+   Number(b.matchTime||b.match_time||0)
+  );
+
+  updateStats();
+  renderMatches();
+
+  document.getElementById("updated").textContent=
+   t("updated")+" "+new Date().toLocaleTimeString();
+
+ }catch(error){
+
+  console.error(error);
+
+  box.innerHTML=
+   '<div class="empty">'+t("error")+'</div>';
+
+ }
+}
+
+/* STATISTICS */
+
+function updateStats(){
+
+ document.getElementById("total").textContent=
+  allMatches.length;
+
+ document.getElementById("live").textContent=
+  allMatches.filter(m=>getStatus(m)==="live").length;
+
+ document.getElementById("upcoming").textContent=
+  allMatches.filter(m=>getStatus(m)==="next").length;
+}
+
+/* FILTER */
+
+function setFilter(filter,btn){
+
+ currentFilter=filter;
+
+ document.querySelectorAll(".filters button").forEach(b=>
+  b.classList.remove("active")
+ );
+
+ btn.classList.add("active");
+
+ renderMatches();
+}
+
+/* FILTERED DATA */
+
+function getFilteredMatches(){
+
+ const query=
+  document.getElementById("search").value.toLowerCase();
+
+ return allMatches.filter(m=>{
+
+  if(currentFilter!=="all"&&getStatus(m)!==currentFilter)
+   return false;
+
+  const text=[
+   m.homeTeamName,
+   m.awayTeamName,
+   m.competitionName,
+   m.home_team?.name,
+   m.away_team?.name
+  ].join(" ").toLowerCase();
+
+  return text.includes(query);
+
+ });
+}
+
+/* RENDER MATCHES */
+
+function renderMatches(){
+
+ const filtered=getFilteredMatches();
+
+ const box=document.getElementById("matches");
+
+ if(!filtered.length){
+
+  box.innerHTML=
+   '<div class="empty">'+t("empty")+'</div>';
+
+  return;
+ }
+
+ box.innerHTML=filtered.map((m,i)=>{
+
+  const home=
+   m.homeTeamName||m.home_team?.name||"Home";
+
+  const away=
+   m.awayTeamName||m.away_team?.name||"Away";
+
+  const homeLogo=
+   m.homeTeamLogo||m.home_team?.logo||"";
+
+  const awayLogo=
+   m.awayTeamLogo||m.away_team?.logo||"";
+
+  const league=
+   m.competitionName||m.competition?.name||"Football";
+
+  const leagueLogo=
+   m.competitionLogo||m.competition?.logo||"";
+
+  const status=getStatus(m);
+
+  const score=getScores(m);
+
+  let statusText="● LIVE";
+  let statusClass="";
+
+  if(status==="next"){
+   statusText=t("next");
+   statusClass="next";
+  }
+
+  if(status==="end"){
+   statusText=t("end");
+   statusClass="end";
+  }
+
+  const scoreText=status==="next"?
+   "VS":score.home+" - "+score.away;
+
+  return `
+
+   <div class="match"
+    tabindex="0"
+    role="button"
+    onclick="openMatch(${i})"
+    onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMatch(${i})}">
+
+    <div class="league">
+
+     ${safeUrl(leagueLogo)?
+      `<img src="${escapeHTML(leagueLogo)}"
+       onerror="this.style.display='none'">`
+      :""}
+
+     <span class="league-name">
+      ${escapeHTML(league)}
+     </span>
+
+     <span class="status ${statusClass}">
+      ${statusText}
+     </span>
+
+    </div>
+
+    <div class="teams">
+
+     <div class="team">
+
+      ${safeUrl(homeLogo)?
+       `<img src="${escapeHTML(homeLogo)}"
+        onerror="this.style.visibility='hidden'">`
+       :""}
+
+      <div class="team-name">
+       ${escapeHTML(home)}
+      </div>
+
+     </div>
+
+     <div class="score">${scoreText}</div>
+
+     <div class="team">
+
+      ${safeUrl(awayLogo)?
+       `<img src="${escapeHTML(awayLogo)}"
+        onerror="this.style.visibility='hidden'">`
+       :""}
+
+      <div class="team-name">
+       ${escapeHTML(away)}
+      </div>
+
+     </div>
+
+    </div>
+
+    <div class="match-bottom">
+
+     <span class="match-time">
+      ${formatTime(m)}
+     </span>
+
+     <span class="details">
+      ${t("details")}
+     </span>
+
+    </div>
+
+   </div>
+
+  `;
+
+ }).join("");
+}
+
+/* OPEN MATCH SERVER LIST */
+
+function openMatch(index){
+
+ const m=getFilteredMatches()[index];
+
+ if(!m)return;
+
+ const sources=[];
+
+ function add(url,name){
+
+  if(!safeUrl(url))return;
+
+  if(!sources.some(s=>s.url===url)){
+   sources.push({url,name});
+  }
+ }
+
+ add(m.videoUrl||m.video_url,"Main Stream");
+
+ const anchors=m.anchorAppointmentVoList||[];
+
+ anchors.forEach((a,i)=>{
+
+  add(a.playStreamAddress2,"Stream "+(i+1));
+
+  add(a.playStreamAddress,"Stream "+(i+1));
+
+  (a.servers||[]).forEach(url=>{
+   add(url,"Stream "+(i+1));
+  });
+
+ });
+
+ if(!sources.length){
+
+  alert("No available stream for this match.");
+
+  return;
+ }
+
+ currentSources=sources;
+
+ document.getElementById("modalTitle").textContent=
+  (m.homeTeamName||"Home")+" VS "+
+  (m.awayTeamName||"Away");
+
+ /* ANIMATED SERVER BUTTONS */
+
+ document.getElementById("serverList").innerHTML=
+
+  sources.map((s,i)=>`
+
+   <button class="server-btn"
+    onclick="launchPlayer(${i})">
+
+    <span class="server-label">
+     ⚽ SERVER ${i+1}
+    </span>
+
+    <span class="server-animation">
+     <span class="runner">🏃‍♂️</span>
+     <span class="football">⚽</span>
+    </span>
+
+   </button>
+
+  `).join("");
+
+ document.getElementById("modal").style.display="flex";
+}
+
+/* NETWORK STREAM PLAYER */
+
+function launchPlayer(index){
+
+ const source=currentSources[index];
+
+ if(!source)return;
+
+ const url=source.url;
+
+ const scheme=new URL(url).protocol.replace(":","");
+
+ const target=
+  "intent://"+
+  url.replace(/^https?:\/\//i,"")+
+  "#Intent;scheme="+scheme+
+  ";package="+PLAYER_PACKAGE+
+  ";type=video/*;end";
+
+ closeModal();
+
+ window.location.href=target;
+}
+
+/* CLOSE MODAL */
+
+function closeModal(){
+
+ document.getElementById("modal").style.display="none";
+}
+
+document.getElementById("modal").addEventListener("click",e=>{
+
+ if(e.target.id==="modal")
+  closeModal();
+
+});
+
+/* AUTO REFRESH */
+
+loadMatches();
+
+setInterval(loadMatches,60000);
+
+</script>
+
+</body>
+</html>
