@@ -1,0 +1,438 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101014">
+<title>GOLD PREMIUM BACKUP</title>
+
+<style>
+:root {
+  --gold:#d6ad55;
+  --bg:#101014;
+  --card:#1b1b21;
+  --muted:#999;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:var(--bg);
+  color:#fff;
+  font-family:Arial,sans-serif;
+}
+header {
+  padding:18px 14px;
+  text-align:center;
+  background:#17171c;
+  border-bottom:1px solid #4d3c19;
+}
+.logo {
+  color:var(--gold);
+  font-size:23px;
+  font-weight:900;
+  letter-spacing:2px;
+}
+.sub {
+  color:#aaa;
+  font-size:11px;
+  margin-top:6px;
+}
+.container {
+  max-width:950px;
+  margin:auto;
+  padding:12px;
+}
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+}
+.stat {
+  background:var(--card);
+  padding:13px 5px;
+  border-radius:9px;
+  text-align:center;
+  border:1px solid #333;
+}
+.stat strong {
+  display:block;
+  color:var(--gold);
+  font-size:22px;
+}
+.stat span {
+  color:#aaa;
+  font-size:11px;
+}
+.toolbar {
+  display:flex;
+  gap:7px;
+  margin:13px 0;
+}
+button,select,input {
+  font-size:13px;
+  border-radius:7px;
+  padding:11px;
+}
+button {
+  background:#28241b;
+  border:1px solid #695326;
+  color:var(--gold);
+  cursor:pointer;
+}
+button.active {
+  background:var(--gold);
+  color:#111;
+}
+input,select {
+  background:#202027;
+  border:1px solid #38383f;
+  color:white;
+}
+#search {width:100%;margin-bottom:10px}
+#category {flex:1;min-width:0}
+.filters {
+  display:flex;
+  gap:7px;
+  overflow-x:auto;
+  padding-bottom:5px;
+}
+.filters button {white-space:nowrap}
+.section-title {
+  color:var(--gold);
+  font-size:14px;
+  font-weight:bold;
+  margin:17px 0 10px;
+}
+.match {
+  background:var(--card);
+  border:1px solid #34343a;
+  border-radius:10px;
+  padding:13px;
+  margin-bottom:10px;
+}
+.match-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  font-size:11px;
+  color:#aaa;
+}
+.status {
+  color:#ff5555;
+  font-weight:bold;
+}
+.status.upcoming {color:#65b5ff}
+.teams {
+  display:grid;
+  grid-template-columns:1fr auto 1fr;
+  align-items:center;
+  gap:8px;
+  margin:16px 0;
+  text-align:center;
+}
+.team img {
+  width:42px;
+  height:42px;
+  object-fit:contain;
+}
+.team-name {
+  font-size:13px;
+  margin-top:7px;
+  font-weight:bold;
+}
+.vs {color:var(--gold);font-weight:bold}
+.league {
+  text-align:center;
+  color:var(--gold);
+  font-size:12px;
+  margin-bottom:9px;
+}
+.time {
+  text-align:center;
+  font-size:12px;
+  color:#bbb;
+}
+.channels {
+  border-top:1px solid #333;
+  margin-top:12px;
+  padding-top:10px;
+}
+.channel {
+  background:#24242b;
+  border-radius:6px;
+  padding:9px;
+  margin-top:6px;
+  font-size:12px;
+  color:#ddd;
+}
+.empty {
+  text-align:center;
+  color:#aaa;
+  padding:30px 5px;
+}
+footer {
+  text-align:center;
+  color:#777;
+  font-size:11px;
+  padding:20px;
+}
+#updated {color:#888;font-size:11px}
+@media(min-width:650px) {
+  #matches {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+  }
+  .match {margin:0}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="logo">⚽ GOLD PREMIUM</div>
+  <div class="sub">BACKUP MATCH CENTER</div>
+</header>
+
+<main class="container">
+
+  <div class="stats">
+    <div class="stat">
+      <strong id="total">0</strong>
+      <span>TOTAL MATCHES</span>
+    </div>
+    <div class="stat">
+      <strong id="live">0</strong>
+      <span>LIVE NOW</span>
+    </div>
+    <div class="stat">
+      <strong id="upcoming">0</strong>
+      <span>UPCOMING</span>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <button onclick="loadMatches()">↻ REFRESH</button>
+    <select id="category" onchange="renderMatches()">
+      <option value="ALL">ALL SPORTS</option>
+    </select>
+  </div>
+
+  <input id="search" placeholder="Search teams or leagues..."
+    oninput="renderMatches()">
+
+  <div class="filters">
+    <button class="active" data-filter="ALL"
+      onclick="setFilter('ALL',this)">ALL</button>
+    <button data-filter="LIVE"
+      onclick="setFilter('LIVE',this)">LIVE</button>
+    <button data-filter="UPCOMING"
+      onclick="setFilter('UPCOMING',this)">NEXT</button>
+    <button data-filter="END"
+      onclick="setFilter('END',this)">END</button>
+  </div>
+
+  <div class="section-title">MATCH CENTER</div>
+  <div id="matches">
+    <div class="empty">Loading matches...</div>
+  </div>
+
+  <p id="updated"></p>
+</main>
+
+<footer>GOLD PREMIUM BACKUP · Data source attribution retained</footer>
+
+<script>
+const API =
+"https://rslive.bestiptv-pro.workers.dev/sports?t=1798463508650";
+
+let allMatches = [];
+let currentFilter = "ALL";
+
+function safe(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
+}
+
+function safeImage(url) {
+  try {
+    const u = new URL(url);
+    return ["https:","http:"].includes(u.protocol)
+      ? safe(u.href) : "";
+  } catch {
+    return "";
+  }
+}
+
+function setFilter(filter, btn) {
+  currentFilter = filter;
+  document.querySelectorAll(".filters button")
+    .forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderMatches();
+}
+
+async function loadMatches() {
+  const box = document.getElementById("matches");
+  box.innerHTML = '<div class="empty">Loading...</div>';
+
+  try {
+    const response = await fetch(API, {
+      cache:"no-store"
+    });
+
+    if (!response.ok) throw new Error("API error");
+
+    const data = await response.json();
+
+    allMatches = Array.isArray(data.matches)
+      ? data.matches : [];
+
+    document.getElementById("total").textContent =
+      data.total_matches ?? allMatches.length;
+
+    document.getElementById("live").textContent =
+      allMatches.filter(m =>
+        String(m.status).toUpperCase() === "LIVE"
+      ).length;
+
+    document.getElementById("upcoming").textContent =
+      allMatches.filter(m =>
+        String(m.status).toUpperCase() === "UPCOMING"
+      ).length;
+
+    document.getElementById("updated").textContent =
+      "Last update: " + (data.last_update_time || "Unknown");
+
+    const categories = [...new Set(
+      allMatches.map(m => m.Category).filter(Boolean)
+    )].sort();
+
+    const select = document.getElementById("category");
+    const previous = select.value;
+
+    select.innerHTML =
+      '<option value="ALL">ALL SPORTS</option>' +
+      categories.map(c =>
+        `<option value="${safe(c)}">${safe(c)}</option>`
+      ).join("");
+
+    if (categories.includes(previous)) {
+      select.value = previous;
+    }
+
+    renderMatches();
+
+  } catch(error) {
+    box.innerHTML =
+      '<div class="empty">Unable to load data. Please refresh.</div>';
+  }
+}
+
+function renderMatches() {
+  const query = document.getElementById("search")
+    .value.toLowerCase().trim();
+
+  const category = document.getElementById("category").value;
+  const box = document.getElementById("matches");
+
+  const filtered = allMatches.filter(m => {
+    const status = String(m.status || "").toUpperCase();
+    const info = m.eventInfo || {};
+
+    const matchesFilter =
+      currentFilter === "ALL" ||
+      status === currentFilter;
+
+    const matchesCategory =
+      category === "ALL" || m.Category === category;
+
+    const text = [
+      m.event_name,
+      m.Category,
+      info.teamA,
+      info.teamB,
+      info.eventName
+    ].join(" ").toLowerCase();
+
+    return matchesFilter &&
+      matchesCategory &&
+      text.includes(query);
+  });
+
+  if (!filtered.length) {
+    box.innerHTML =
+      '<div class="empty">No matches found.</div>';
+    return;
+  }
+
+  box.innerHTML = filtered.map(m => {
+    const i = m.eventInfo || {};
+    const status = String(m.status || "UPCOMING")
+      .toUpperCase();
+
+    const teamA = safe(i.teamA || "Team A");
+    const teamB = safe(i.teamB || "Team B");
+
+    const flagA = safeImage(i.teamAFlag);
+    const flagB = safeImage(i.teamBFlag);
+
+    const channels = Array.isArray(m.streams)
+      ? m.streams : [];
+
+    return `
+      <article class="match">
+        <div class="match-top">
+          <span>${safe(m.Category || "Sports")}</span>
+          <span class="status ${
+            status === "LIVE" ? "" : "upcoming"
+          }">${safe(status)}</span>
+        </div>
+
+        <div class="teams">
+          <div class="team">
+            ${flagA ? `<img src="${flagA}" alt="">` : ""}
+            <div class="team-name">${teamA}</div>
+          </div>
+          <div class="vs">VS</div>
+          <div class="team">
+            ${flagB ? `<img src="${flagB}" alt="">` : ""}
+            <div class="team-name">${teamB}</div>
+          </div>
+        </div>
+
+        <div class="league">
+          ${safe(i.eventName || "Sports Event")}
+        </div>
+
+        <div class="time">
+          ${safe(i.startTime || "Time unavailable")}
+        </div>
+
+        <div class="channels">
+          <div style="color:#d6ad55;font-size:11px">
+            AVAILABLE CHANNELS (${channels.length})
+          </div>
+          ${channels.map(ch => `
+            <div class="channel">
+              ▸ ${safe(ch.channel_name || "Channel")}
+            </div>
+          `).join("")}
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+loadMatches();
+setInterval(loadMatches, 60000);
+</script>
+</body>
+</html>
