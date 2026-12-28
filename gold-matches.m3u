@@ -1,51 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/649a85f258f62ec83a62983488e4b347.png" group-title="Thai League 1",Buriram United vs PT Prachuap FC | 19:00 30/10 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/649a85f258f62ec83a62983488e4b347.png" group-title="Thai League 1",Buriram United vs PT Prachuap FC | 19:00 30/10 | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Madura United | 19:00 28/12 | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png" group-title="Indonesian Super League",Borneo FC Samarinda vs Madura United | 19:00 28/12 | Server 2
-https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png" group-title="Saudi Arabia Division 1",Al-Jandal vs Al Ula FC | 19:30 28/12 | Server 1
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png" group-title="Saudi Arabia Division 1",Al-Jandal vs Al Ula FC | 19:30 28/12 | Server 2
-https://live2.zktsva.app/live/304565.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png" group-title="Saudi Arabia Division 1",Al-Tai vs Al Jeel | 19:30 28/12 | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png" group-title="Saudi Arabia Division 1",Al-Tai vs Al Jeel | 19:30 28/12 | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png" group-title="Saudi Arabia Division 1",Al-Anwar Club vs Al-Raed SFC | 21:50 28/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png" group-title="Saudi Arabia Division 1",Al-Anwar Club vs Al-Raed SFC | 21:50 28/12 | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7d01d53cf2cf520b1b31c07067729119.png" group-title="Globe Soccer Award",Lễ Trao Giải vs Quả Bóng Vàng Dubai 2026 | 22:00 28/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="Portuguese Primeria Liga",FC Porto vs Nacional da Madeira | LIVE | Hiệp 1: 32' | Server 1
 https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7d01d53cf2cf520b1b31c07067729119.png" group-title="Globe Soccer Award",Lễ Trao Giải vs Quả Bóng Vàng Dubai 2026 | 22:00 28/12 | Server 2
-https://live2.zktsva.app/live/294335.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png" group-title="Egyptian Premier League",El Gounah vs Ghazl El Mahallah | 22:00 28/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png" group-title="Egyptian Premier League",El Gounah vs Ghazl El Mahallah | 22:00 28/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a5caa04e895b6b33ba8e816522795c30.png" group-title="Portuguese Primeria Liga",Maritimo vs Sporting Braga | 01:00 29/12 | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a5caa04e895b6b33ba8e816522795c30.png" group-title="Portuguese Primeria Liga",Maritimo vs Sporting Braga | 01:00 29/12 | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png" group-title="Egyptian Premier League",Olympic El Qanal vs Petrojet | 01:00 29/12 | Server 1
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png" group-title="Egyptian Premier League",Olympic El Qanal vs Petrojet | 01:00 29/12 | Server 2
-https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png" group-title="Egyptian Premier League",Al Ahly FC vs Ittihad Alexandria SC | 01:00 29/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png" group-title="Egyptian Premier League",Al Ahly FC vs Ittihad Alexandria SC | 01:00 29/12 | Server 2
-https://live2.zktsva.app/live/289650.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png" group-title="Portuguese Primeria Liga",Gil Vicente vs FC Arouca | 01:45 29/12 | Server 1
-https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png" group-title="Portuguese Primeria Liga",Gil Vicente vs FC Arouca | 01:45 29/12 | Server 2
-https://live2.zktsva.app/live/303098.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="Portuguese Primeria Liga",FC Porto vs Nacional da Madeira | 03:45 29/12 | Server 1
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="Portuguese Primeria Liga",FC Porto vs Nacional da Madeira | 03:45 29/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="Portuguese Primeria Liga",FC Porto vs Nacional da Madeira | LIVE | Hiệp 1: 32' | Server 2
 https://live2.zktsva.app/live/294335.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="Australia A-League",Melbourne Victory vs Wellington Phoenix | 15:45 29/12 | Server 1
 https://live2.zktsva.app/live/741294.m3u8
@@ -75,9 +31,9 @@ https://live2.zktsva.app/live/301238.flv
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/37fcff6ce887475329b046767bb348a0.png" group-title="Jordan Premier League",Al-Arabi(JOR) vs Al-Hussein SC (Irbid) | 20:00 29/12 | Server 2
 https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55e8601d10f37d8cb2cc785cccf1a933.png" group-title="Sudanese Premier League",Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher | 21:00 29/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55e8601d10f37d8cb2cc785cccf1a933.png" group-title="Sudanese Premier League",Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher | 20:00 29/12 | Server 1
 https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55e8601d10f37d8cb2cc785cccf1a933.png" group-title="Sudanese Premier League",Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher | 21:00 29/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55e8601d10f37d8cb2cc785cccf1a933.png" group-title="Sudanese Premier League",Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher | 20:00 29/12 | Server 2
 https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png" group-title="Egyptian Premier League",Wadi Degla SC vs Asyut Petroleum | 22:00 29/12 | Server 1
 https://live2.zktsva.app/live/307240.m3u8
