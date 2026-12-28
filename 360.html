@@ -1,235 +1,132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b0c10">
-<title>GOLD PREMIUM BACKUP</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101116">
+<title>GOLD PREMIUM • SPORTS</title>
 <style>
-:root{--bg:#090a0e;--panel:#15171e;--panel2:#1d2029;--gold:#d8ad4e;--gold2:#ffe09a;--muted:#9b9da6;--line:#343640;--green:#1ecb86;--red:#e84d59}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:#f5f5f6;font-family:Arial,Helvetica,sans-serif}
-header{padding:18px 12px 15px;text-align:center;background:#111218;border-bottom:1px solid #4a3a1d}
-.logo{font-weight:900;font-size:23px;letter-spacing:2px;color:var(--gold2)}
-.subtitle{font-size:10px;letter-spacing:3px;color:#a8a8ad;margin-top:5px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}
-.stat{background:var(--panel);border:1px solid #2d2f38;border-radius:10px;text-align:center;padding:11px 4px}
-.stat b{display:block;color:var(--gold2);font-size:20px}
-.stat span{font-size:10px;color:var(--muted)}
-.controls{padding:0 12px}
-input,select{width:100%;padding:12px;margin:0 0 9px;background:#171922;color:#fff;border:1px solid var(--line);border-radius:8px;font-size:14px;outline:none}
-.filters{display:flex;gap:7px;overflow-x:auto;padding:2px 12px 12px}
-.filters button{flex:none;padding:8px 15px;border:1px solid #3b3d45;border-radius:20px;background:#191b22;color:#c5c5ca;font-weight:bold;font-size:11px}
-.filters button.active{background:var(--gold);border-color:var(--gold);color:#17130a}
-.heading{padding:8px 13px;color:var(--gold2);font-size:13px;font-weight:bold;letter-spacing:.5px}
-#matches{padding:0 11px 24px}
-.match{background:var(--panel);border:1px solid #2d3039;border-radius:12px;margin-bottom:11px;padding:13px}
-.match-top,.match-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.league{font-size:11px;color:var(--gold2);font-weight:bold}
-.pill{font-size:10px;padding:5px 9px;border-radius:20px;background:#343640;color:#ddd}
-.pill.live{background:#8f202b;color:#fff}
-.pill.upcoming{background:#294d43;color:#baffdf}
-.teams{display:flex;align-items:center;justify-content:space-around;gap:8px;text-align:center;margin:14px 0 10px}
-.team{width:39%;font-size:13px;font-weight:bold;overflow-wrap:anywhere}
-.team img{display:block;width:38px;height:38px;object-fit:contain;margin:0 auto 6px}
-.team .fallback{display:block;font-size:29px;margin-bottom:6px}
-.vs{color:var(--gold);font-weight:900;font-size:13px}
-.meta{text-align:center;color:#a7a8af;font-size:11px;margin-bottom:11px}
-.match-bottom{border-top:1px solid #30323b;padding-top:10px}
-.time{font-size:11px;color:var(--muted)}
-.open-btn{background:#302617;border:1px solid #967334;color:var(--gold2);padding:9px 12px;border-radius:7px;font-weight:bold;font-size:11px}
-.empty{text-align:center;color:#aaa;padding:34px 12px;font-size:13px;line-height:1.6}
-footer{text-align:center;color:#777;font-size:10px;padding:18px 8px;border-top:1px solid #292b33}
-.overlay{display:none;position:fixed;inset:0;z-index:10;background:#000d;align-items:center;justify-content:center;padding:16px}
-.overlay.show{display:flex}
-.popup{width:100%;max-width:460px;max-height:86vh;overflow:auto;background:#12141b;border:2px solid var(--gold);border-radius:15px;padding:16px;box-shadow:0 0 25px #d8ad4e33}
-.popup-title{text-align:center;color:var(--gold2);font-size:16px;font-weight:900}
-.popup-sub{text-align:center;color:#999;font-size:11px;margin:7px 0 15px}
-.channel{padding:11px;margin-bottom:9px;background:linear-gradient(100deg,#2b2417,#191b22);border:1px solid #65502b;border-radius:9px}
-.channel-head{display:flex;justify-content:space-between;gap:8px;align-items:center}
-.channel-name{font-size:12px;color:#f1d38d;font-weight:bold;overflow-wrap:anywhere}
-.channel-no{font-size:10px;color:#aaa;white-space:nowrap}
-.play-btn{width:100%;margin-top:9px;padding:10px;border:1px solid var(--gold);border-radius:7px;background:#3a2c15;color:#ffe4a4;font-weight:bold}
-.runner{text-align:center;font-size:26px;margin:10px 0;animation:move 1s infinite alternate}
-@keyframes move{from{transform:translateX(-9px)}to{transform:translateX(9px)}}
-.close-btn{width:100%;padding:11px;border:1px solid #555;border-radius:8px;background:#282a32;color:white;font-weight:bold}
-.note{text-align:center;color:#898b94;font-size:10px;line-height:1.5;margin:10px 0}
-.error{color:#ffb2b7}
-@media(min-width:700px){#matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.match{margin:0}.controls{max-width:900px;margin:auto}}
+:root{--bg:#0d0e12;--panel:#171920;--panel2:#20232c;--gold:#d9ad53;--gold2:#f2d28b;--muted:#9ba0ad;--line:#2b2e38;--green:#39c98a;--red:#ff626d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#22202a 0,#0d0e12 55%);color:#f5f5f6;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#101116ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 14px 12px}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-weight:900;letter-spacing:1.3px;color:var(--gold2);font-size:19px}.sub{font-size:10px;color:var(--muted);letter-spacing:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}.stat b{display:block;font-size:18px;color:var(--gold2)}.stat span{font-size:10px;color:var(--muted);letter-spacing:1px}
+main{max-width:1000px;margin:auto;padding:12px}.tools{display:grid;grid-template-columns:1fr auto;gap:8px;margin-bottom:10px}input,select{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:#fff;padding:11px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--gold)}
+.filters{display:flex;gap:7px;overflow:auto;padding:2px 0 12px}.chip{border:1px solid var(--line);background:var(--panel);color:#c9cbd2;padding:7px 12px;border-radius:99px;white-space:nowrap;font-size:12px}.chip.active{background:#4a3a1d;border-color:var(--gold);color:var(--gold2)}
+.notice{border:1px solid #514225;background:#251f14;color:#e7d4aa;padding:10px 12px;border-radius:10px;font-size:12px;margin:8px 0 12px}
+#status{color:var(--muted);font-size:12px;padding:5px 2px 10px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.card{background:linear-gradient(145deg,#1b1e26,#14161c);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 8px 22px #0003}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-size:11px}.tag{border-radius:6px;padding:3px 7px;font-size:10px;font-weight:800;letter-spacing:.6px;background:#34313a;color:#c7c7ce}.tag.live{background:#3a171d;color:#ff9299}.tag.upcoming{background:#243244;color:#9ccaff}.tag.recent{background:#292b32;color:#b9bdc8}
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;margin:13px 0}.team{display:flex;align-items:center;gap:8px;min-width:0;font-weight:700}.team:last-child{justify-content:flex-end;text-align:right}.team img{width:34px;height:34px;object-fit:contain;border-radius:50%;background:#fff1;padding:3px}.team span{overflow-wrap:anywhere}.versus{color:var(--gold);font-size:10px;text-align:center;margin-top:-8px}
+.title{font-size:13px;font-weight:750;margin:7px 0 2px}.league{color:var(--muted);font-size:11px}.foot{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.small{font-size:11px;color:var(--muted)}
+button{font:inherit;cursor:pointer}.goldbtn{border:0;border-radius:9px;background:linear-gradient(135deg,#f1d28c,#bb8730);color:#1a1409;font-weight:850;padding:9px 13px}.plainbtn{border:1px solid var(--line);background:var(--panel2);color:#eee;border-radius:9px;padding:8px 11px}
+.empty{grid-column:1/-1;text-align:center;padding:30px 10px;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:12px}
+dialog{width:min(560px,calc(100% - 24px));max-height:82vh;background:#171920;color:#fff;border:1px solid #51452e;border-radius:16px;padding:0;box-shadow:0 20px 70px #000b}dialog::backdrop{background:#000b}.modalhead{position:sticky;top:0;background:#171920;padding:14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}.modalbody{padding:12px;overflow:auto}.server{border:1px solid var(--line);background:#20232c;border-radius:11px;padding:11px;margin-bottom:8px}.serverline{display:flex;align-items:center;justify-content:space-between;gap:8px}.server b{font-size:13px}.server small{display:block;color:var(--muted);margin-top:4px}.server button{margin-top:9px}.blocked{opacity:.7;color:#ffb1b6;font-size:11px}
+footer{text-align:center;color:#777d89;font-size:10px;padding:22px 10px}
+@media(max-width:420px){.logo{font-size:17px}.grid{grid-template-columns:1fr}.tools{grid-template-columns:1fr}.stats{gap:6px}.stat b{font-size:16px}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo">G⚽LD PREMIUM</div>
-  <div class="subtitle">SPORTS BACKUP SERVER</div>
+ <div class="brand"><div><div class="logo">GOLD PREMIUM</div><div class="sub">SPORTS • LIVE & UPCOMING</div></div><button class="plainbtn" id="refresh">↻ Refresh</button></div>
+ <div class="stats"><div class="stat"><b id="total">—</b><span>MATCHES</span></div><div class="stat"><b id="live">—</b><span>LIVE</span></div><div class="stat"><b id="upcoming">—</b><span>UPCOMING</span></div></div>
 </header>
-<section class="stats">
-  <div class="stat"><b id="total">0</b><span>MATCHES</span></div>
-  <div class="stat"><b id="live">0</b><span>LIVE (STATE 3*)</span></div>
-  <div class="stat"><b id="upcoming">0</b><span>UPCOMING (STATE 1*)</span></div>
-</section>
-<div class="controls">
-  <input id="search" type="search" placeholder="Search team or league...">
-  <select id="league"><option value="ALL">ALL LEAGUES</option></select>
-</div>
-<div class="filters">
-  <button class="active" data-filter="ALL">ALL</button>
-  <button data-filter="LIVE">● LIVE*</button>
-  <button data-filter="UPCOMING">UPCOMING*</button>
-  <button data-filter="OTHER">OTHER</button>
-</div>
-<div class="heading">⚽ MATCH CENTER</div>
-<div id="matches"><div class="empty">Connecting to API...</div></div>
-<footer>
-  GOLD PREMIUM BACKUP<br>
-  <span id="updated">Waiting for API...</span><br>
-  *Status labels are provisional, inferred from the supplied sample.
-</footer>
-<div class="overlay" id="overlay">
-  <div class="popup">
-    <div class="popup-title" id="popupTitle">AVAILABLE CHANNELS</div>
-    <div class="popup-sub" id="popupSub">Choose a permitted stream</div>
-    <div id="channels"></div>
-    <div class="runner">🏃 ⚽ 🏃</div>
-    <div class="note">The external player must support the stream format. Signed stream links may expire and refresh with the API.</div>
-    <button class="close-btn" id="closePopup">CLOSE</button>
-  </div>
-</div>
+<main>
+ <div class="notice">Streams are shown only when the API provides a non-DRM server. DRM-protected entries are not opened or processed by this page.</div>
+ <div class="tools"><input id="search" type="search" placeholder="Search match, team, league…"><select id="category"><option value="">All sports</option></select></div>
+ <div class="filters" id="filters"><button class="chip active" data-state="all">ALL</button><button class="chip" data-state="live">LIVE</button><button class="chip" data-state="upcoming">UPCOMING</button><button class="chip" data-state="recent">RECENT</button></div>
+ <div id="status">Connecting to sports API…</div>
+ <section class="grid" id="matches"><div class="empty">Loading match list…</div></section>
+</main>
+<dialog id="serversDialog"><div class="modalhead"><div><b id="dialogTitle">Select server</b><div class="small" id="dialogSub"></div></div><button class="plainbtn" id="closeDialog">✕</button></div><div class="modalbody" id="serverList"></div></dialog>
+<footer>GOLD PREMIUM • Data refreshes automatically • Stream availability depends on the provider</footer>
 <script>
-"use strict";
-const API_URL = "/api/360";
-const PLAYER_PACKAGE = "com.genuine.leone";
-let allEvents = [];
-let filteredEvents = [];
-let currentFilter = "ALL";
-const $ = id => document.getElementById(id);
-function esc(v){return String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function safeHttp(v){
-  try{const u=new URL(String(v||""));return (u.protocol==="https:"||u.protocol==="http:")?u.href:"";}
-  catch(e){return "";}
+const API_URL = "https://fmatch.sportsplayapi.workers.dev/?t=1798463508653";
+const REFRESH_MS = 60000;
+const matchesEl=document.getElementById("matches"), statusEl=document.getElementById("status");
+let allMatches=[], stateFilter="all";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>{try{const x=new URL(u);return ["http:","https:"].includes(x.protocol)?x.href:""}catch{return ""}};
+function serverAllowed(s){
+  if(!s || !safeUrl(s.url)) return false;
+  const drm=String(s.drmType||s.drm_type||"").toLowerCase();
+  // Never use or expose DRM keys / KIDs. Exclude any server carrying DRM metadata.
+  if(s.drm || s.kid || s.key || (drm && drm!=="none" && drm!=="false")) return false;
+  const type=String(s.type||"").toLowerCase();
+  if(type==="mpd" || /\.mpd(?:$|\?)/i.test(s.url)) return false;
+  return true;
 }
-function statusOf(n){
-  if(Number(n)===3)return "LIVE";
-  if(Number(n)===1)return "UPCOMING";
-  return "OTHER";
-}
-function eventKey(x){return String(x.tournament_id)+"|"+String(x.home_team_zh)+"|"+String(x.away_team_zh);}
-function eventTime(x){
-  const raw=Number(x.start_time_int || x.match_time_int || 0);
-  if(raw>0){
-    try{return new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Asia/Yangon"}).format(new Date(raw*1000))+" MMT";}
-    catch(e){}
-  }
-  return x.start_time || "--:--";
-}
-function groupRows(rows){
-  const map=new Map();
-  rows.forEach(x=>{
-    const k=eventKey(x);
-    if(!map.has(k))map.set(k,{...x,channels:[]});
-    map.get(k).channels.push(x);
-  });
-  return [...map.values()];
-}
-function setStats(rows){
-  const groups=groupRows(rows);
-  $("total").textContent=groups.length;
-  $("live").textContent=groups.filter(x=>statusOf(x.state)==="LIVE").length;
-  $("upcoming").textContent=groups.filter(x=>statusOf(x.state)==="UPCOMING").length;
-}
-function fillLeagues(){
-  const select=$("league"),old=select.value;
-  const names=[...new Set(allEvents.map(x=>x.league_name_zh||"Other"))].sort();
-  select.innerHTML='<option value="ALL">ALL LEAGUES</option>'+names.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join("");
-  if(names.includes(old))select.value=old;
-}
+function statusOf(m){const s=String(m.status||m.state||"").toLowerCase();if(m.isLive||s==="live")return "live";if(m.isFinished||s==="recent"||s==="finished")return "recent";if(s==="upcoming"||s==="scheduled")return "upcoming";return s||"upcoming"}
+function timeText(m){return m.startTime||((m.startTs)?new Date(m.startTs).toLocaleString():"Time TBA")}
 function render(){
-  const q=$("search").value.trim().toLowerCase();
-  const league=$("league").value;
-  const groups=groupRows(allEvents);
-  filteredEvents=groups.filter(x=>{
-    const s=statusOf(x.state);
-    const text=[x.home_team_zh,x.away_team_zh,x.league_name_zh].join(" ").toLowerCase();
-    return (currentFilter==="ALL"||s===currentFilter) &&
-      (league==="ALL"||x.league_name_zh===league) &&
-      (!q||text.includes(q));
-  });
-  if(!filteredEvents.length){$("matches").innerHTML='<div class="empty">No matches found.</div>';return;}
-  $("matches").innerHTML=filteredEvents.map((x,i)=>{
-    const st=statusOf(x.state);
-    const homeLogo=safeHttp(x.home_logo),awayLogo=safeHttp(x.away_logo);
-    const home=homeLogo?`<img src="${esc(homeLogo)}" alt="">`:'<span class="fallback">🏳️</span>';
-    const away=awayLogo?`<img src="${esc(awayLogo)}" alt="">`:'<span class="fallback">🏳️</span>';
-    return `<article class="match">
-      <div class="match-top"><span class="league">${esc(x.league_name_zh||"SPORTS")}</span><span class="pill ${st.toLowerCase()}">${st}${st==="OTHER"?" · STATE "+esc(x.state):""}</span></div>
-      <div class="teams">
-        <div class="team">${home}${esc(x.home_team_zh||"HOME")}</div>
-        <div class="vs">${Number(x.home_score??0)} : ${Number(x.away_score??0)}<br><small>VS</small></div>
-        <div class="team">${away}${esc(x.away_team_zh||"AWAY")}</div>
-      </div>
-      <div class="meta">${esc(x.league_name_zh||"")} · ${esc(eventTime(x))} · ${x.channels.length} CHANNEL(S)</div>
-      <div class="match-bottom"><span class="time">Viewers: ${esc(x.viewer??"—")}</span><button class="open-btn" onclick="openChannels(${i})">AVAILABLE CHANNELS (${x.channels.length})</button></div>
-    </article>`;
-  }).join("");
+ const q=document.getElementById("search").value.trim().toLowerCase(), cat=document.getElementById("category").value;
+ const list=allMatches.filter(m=>{
+  const st=statusOf(m), text=[m.title,m.team1,m.team2,m.tournament,m.category,m.description].join(" ").toLowerCase();
+  return (stateFilter==="all"||st===stateFilter)&&(!cat||m.category===cat)&&(!q||text.includes(q));
+ });
+ matchesEl.innerHTML="";
+ if(!list.length){matchesEl.innerHTML='<div class="empty">No matches found for this filter.</div>';return}
+ for(const m of list){
+  const st=statusOf(m), servers=Array.isArray(m.servers)?m.servers:[], allowed=servers.filter(serverAllowed);
+  const card=document.createElement("article");card.className="card";
+  const l1=safeUrl(m.t1Logo||m.team1_logo), l2=safeUrl(m.t2Logo||m.team2_logo);
+  card.innerHTML=`<div class="meta"><span>${esc(m.category||"SPORT")} • ${esc(m.tournament||"")}</span><span class="tag ${esc(st)}">${esc(st.toUpperCase())}</span></div>
+  <div class="teams"><div class="team">${l1?`<img loading="lazy" src="${esc(l1)}" alt="">`:""}<span>${esc(m.team1||m.team_1||"Team 1")}</span></div><div class="team">${l2?`<img loading="lazy" src="${esc(l2)}" alt="">`:""}<span>${esc(m.team2||m.team_2||"Team 2")}</span></div></div>
+  <div class="title">${esc(m.title||"Match")}</div><div class="league">${esc(timeText(m))}</div>
+  <div class="foot"><span class="small">${allowed.length} playable server${allowed.length===1?"":"s"}${servers.length>allowed.length?" • protected/unavailable entries hidden":""}</span><button class="goldbtn" ${allowed.length?"":"disabled"}>${allowed.length?"SELECT SERVER":"NO SERVER"}</button></div>`;
+  const btn=card.querySelector("button");if(allowed.length)btn.addEventListener("click",()=>openServers(m,allowed));matchesEl.appendChild(card);
+ }
 }
-function openChannels(index){
-  const event=filteredEvents[index];if(!event)return;
-  $("popupTitle").textContent=(event.home_team_zh||"HOME")+" vs "+(event.away_team_zh||"AWAY");
-  $("popupSub").textContent=(event.league_name_zh||"")+" · "+event.channels.length+" available channel(s)";
-  $("channels").innerHTML=event.channels.map((ch,i)=>{
-    const name=ch.nickname||ch.username||("Channel "+(i+1));
-    const hasTV=!!safeHttp(ch.screen_url_m3u8);
-    const hasMain=!!safeHttp(ch.stream);
-    return `<div class="channel">
-      <div class="channel-head"><span class="channel-name">⚽ SERVER ${i+1} · ${esc(name)}</span><span class="channel-no">${esc(ch.viewer??"")} viewers</span></div>
-      <button class="play-btn" onclick="launchStream(${index},${i},'tv')">${hasTV?"▶ PLAY TV STREAM":"TV STREAM UNAVAILABLE"}</button>
-      ${hasMain?`<button class="play-btn" onclick="launchStream(${index},${i},'main')">▶ PLAY MAIN STREAM</button>`:""}
-    </div>`;
-  }).join("");
-  $("overlay").classList.add("show");
+function openServers(m,servers){
+ document.getElementById("dialogTitle").textContent=m.title||"Select server";
+ document.getElementById("dialogSub").textContent=(m.tournament||m.category||"")+" • "+servers.length+" available";
+ const box=document.getElementById("serverList");box.innerHTML="";
+ servers.forEach((s,i)=>{
+  const row=document.createElement("div");row.className="server";
+  const label=s.name||s.quality||`SERVER ${i+1}`;
+  row.innerHTML=`<div class="serverline"><b>${esc(label)}</b><span class="tag">${esc((s.type||"STREAM").toUpperCase())}</span></div><small>External player support for stream headers may vary.</small><button class="goldbtn">OPEN STREAM</button>`;
+  row.querySelector("button").addEventListener("click",()=>launchStream(s.url));
+  box.appendChild(row);
+ });
+ document.getElementById("serversDialog").showModal();
 }
-function launchStream(eventIndex,channelIndex,kind){
-  const event=filteredEvents[eventIndex];if(!event)return;
-  const ch=event.channels[channelIndex];if(!ch)return;
-  const raw=kind==="tv"?(ch.screen_url_m3u8||ch.stream):(ch.stream||ch.screen_url_m3u8);
-  const url=safeHttp(raw);
-  if(!url){alert("No valid stream URL was supplied for this channel.");return;}
-  const parsed=new URL(url);
-  const intent="intent://"+parsed.host+parsed.pathname+parsed.search+
-    "#Intent;scheme="+parsed.protocol.slice(0,-1)+
-    ";package="+PLAYER_PACKAGE+";end";
-  window.location.href=intent;
+function launchStream(raw){
+ const url=safeUrl(raw);if(!url)return;
+ // Open only the API's non-DRM stream URL; no key/KID or DRM data is used.
+ const scheme=new URL(url).protocol.replace(":","");
+ const intent=`intent://${url.replace(/^https?:\/\//,"")}#Intent;scheme=${scheme};package=com.genuine.leone;S.browser_fallback_url=${encodeURIComponent(url)};end`;
+ location.href=intent;
 }
-function closePopup(){$("overlay").classList.remove("show");}
-async function loadAPI(){
-  try{
-    const response=await fetch(API_URL,{method:"GET",cache:"no-store"});
-    if(!response.ok)throw new Error("HTTP "+response.status);
-    const json=await response.json();
-    if(Number(json.code)!==200||!json.data)throw new Error("API response code is not 200");
-    const rows=Array.isArray(json.data.recommend)&&json.data.recommend.length?
-      json.data.recommend:
-      (Array.isArray(json.data.banner)?json.data.banner:[]);
-    if(!rows.length)throw new Error("No banner/recommend entries in API response");
-    allEvents=rows.filter(x=>x&&x.tournament_id!=null);
-    fillLeagues();setStats(allEvents);render();
-    $("updated").textContent="API connected · "+allEvents.length+" channel entries · refreshed "+new Date().toLocaleTimeString();
-  }catch(err){
-    console.error(err);
-    $("updated").innerHTML='<span class="error">API connection failed</span>';
-    if(!allEvents.length)$("matches").innerHTML='<div class="empty error">Unable to load API data.<br>'+esc(err.message)+'<br><br>Check the Vercel API function and the upstream API availability.</div>';
-  }
+async function load(){
+ statusEl.textContent="Connecting to API…";
+ try{
+  const r=await fetch(API_URL,{method:"GET",headers:{Accept:"application/json"},cache:"no-store"});
+  if(!r.ok)throw new Error("API returned HTTP "+r.status);
+  const data=await r.json();
+  if(!data||data.success!==true||!Array.isArray(data.matches))throw new Error("Unexpected API response format");
+  allMatches=data.matches;
+  const live=allMatches.filter(m=>statusOf(m)==="live").length, upcoming=allMatches.filter(m=>statusOf(m)==="upcoming").length;
+  document.getElementById("total").textContent=allMatches.length;
+  document.getElementById("live").textContent=live;
+  document.getElementById("upcoming").textContent=upcoming;
+  const cats=[...new Set(allMatches.map(m=>m.category).filter(Boolean))].sort();
+  const select=document.getElementById("category"), old=select.value;
+  select.innerHTML='<option value="">All sports</option>'+cats.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");
+  if(cats.includes(old))select.value=old;
+  const playable=allMatches.reduce((n,m)=>n+(m.servers||[]).filter(serverAllowed).length,0);
+  statusEl.textContent=`Updated ${new Date().toLocaleTimeString()} • ${playable} non-DRM server options available`;
+  render();
+ }catch(e){
+  statusEl.textContent="Could not load API: "+e.message;
+  matchesEl.innerHTML='<div class="empty">API connection failed. Check your internet connection or API availability. If the endpoint opens in Chrome but this page fails, the API may need to allow this website through CORS.</div>';
+ }
 }
-document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{
-  document.querySelectorAll(".filters button").forEach(x=>x.classList.remove("active"));
-  b.classList.add("active");currentFilter=b.dataset.filter;render();
-}));
-$("search").addEventListener("input",render);
-$("league").addEventListener("change",render);
-$("closePopup").addEventListener("click",closePopup);
-$("overlay").addEventListener("click",e=>{if(e.target===$("overlay"))closePopup();});
-loadAPI();
-setInterval(loadAPI,60000);
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("category").addEventListener("change",render);
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-state]");if(!b)return;stateFilter=b.dataset.state;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render()});
+document.getElementById("refresh").addEventListener("click",load);
+document.getElementById("closeDialog").addEventListener("click",()=>document.getElementById("serversDialog").close());
+load();setInterval(load,REFRESH_MS);
 </script>
 </body>
 </html>
