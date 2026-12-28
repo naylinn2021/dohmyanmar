@@ -1,132 +1,1076 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101116">
-<title>GOLD PREMIUM • SPORTS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101014">
+<title>GOLD PREMIUM SPORTS</title>
+
+<script src="https://cdn.jsdelivr.net/npm/dashjs@latest/dist/dash.all.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+<script src="https://cdn.jsdelivr.net/npm/flv.js@latest"></script>
+
 <style>
-:root{--bg:#0d0e12;--panel:#171920;--panel2:#20232c;--gold:#d9ad53;--gold2:#f2d28b;--muted:#9ba0ad;--line:#2b2e38;--green:#39c98a;--red:#ff626d}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#22202a 0,#0d0e12 55%);color:#f5f5f6;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{position:sticky;top:0;z-index:5;background:#101116ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 14px 12px}
-.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-weight:900;letter-spacing:1.3px;color:var(--gold2);font-size:19px}.sub{font-size:10px;color:var(--muted);letter-spacing:2px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}.stat b{display:block;font-size:18px;color:var(--gold2)}.stat span{font-size:10px;color:var(--muted);letter-spacing:1px}
-main{max-width:1000px;margin:auto;padding:12px}.tools{display:grid;grid-template-columns:1fr auto;gap:8px;margin-bottom:10px}input,select{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:#fff;padding:11px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--gold)}
-.filters{display:flex;gap:7px;overflow:auto;padding:2px 0 12px}.chip{border:1px solid var(--line);background:var(--panel);color:#c9cbd2;padding:7px 12px;border-radius:99px;white-space:nowrap;font-size:12px}.chip.active{background:#4a3a1d;border-color:var(--gold);color:var(--gold2)}
-.notice{border:1px solid #514225;background:#251f14;color:#e7d4aa;padding:10px 12px;border-radius:10px;font-size:12px;margin:8px 0 12px}
-#status{color:var(--muted);font-size:12px;padding:5px 2px 10px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
-.card{background:linear-gradient(145deg,#1b1e26,#14161c);border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 8px 22px #0003}
-.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--muted);font-size:11px}.tag{border-radius:6px;padding:3px 7px;font-size:10px;font-weight:800;letter-spacing:.6px;background:#34313a;color:#c7c7ce}.tag.live{background:#3a171d;color:#ff9299}.tag.upcoming{background:#243244;color:#9ccaff}.tag.recent{background:#292b32;color:#b9bdc8}
-.teams{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;margin:13px 0}.team{display:flex;align-items:center;gap:8px;min-width:0;font-weight:700}.team:last-child{justify-content:flex-end;text-align:right}.team img{width:34px;height:34px;object-fit:contain;border-radius:50%;background:#fff1;padding:3px}.team span{overflow-wrap:anywhere}.versus{color:var(--gold);font-size:10px;text-align:center;margin-top:-8px}
-.title{font-size:13px;font-weight:750;margin:7px 0 2px}.league{color:var(--muted);font-size:11px}.foot{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:10px;margin-top:10px}.small{font-size:11px;color:var(--muted)}
-button{font:inherit;cursor:pointer}.goldbtn{border:0;border-radius:9px;background:linear-gradient(135deg,#f1d28c,#bb8730);color:#1a1409;font-weight:850;padding:9px 13px}.plainbtn{border:1px solid var(--line);background:var(--panel2);color:#eee;border-radius:9px;padding:8px 11px}
-.empty{grid-column:1/-1;text-align:center;padding:30px 10px;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:12px}
-dialog{width:min(560px,calc(100% - 24px));max-height:82vh;background:#171920;color:#fff;border:1px solid #51452e;border-radius:16px;padding:0;box-shadow:0 20px 70px #000b}dialog::backdrop{background:#000b}.modalhead{position:sticky;top:0;background:#171920;padding:14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}.modalbody{padding:12px;overflow:auto}.server{border:1px solid var(--line);background:#20232c;border-radius:11px;padding:11px;margin-bottom:8px}.serverline{display:flex;align-items:center;justify-content:space-between;gap:8px}.server b{font-size:13px}.server small{display:block;color:var(--muted);margin-top:4px}.server button{margin-top:9px}.blocked{opacity:.7;color:#ffb1b6;font-size:11px}
-footer{text-align:center;color:#777d89;font-size:10px;padding:22px 10px}
-@media(max-width:420px){.logo{font-size:17px}.grid{grid-template-columns:1fr}.tools{grid-template-columns:1fr}.stats{gap:6px}.stat b{font-size:16px}}
+:root {
+  --bg:#101014;
+  --panel:#1a1a20;
+  --panel2:#222229;
+  --gold:#d8ad55;
+  --gold2:#f5d88b;
+  --text:#f4f4f4;
+  --muted:#9999a5;
+  --line:#303039;
+  --red:#ff4545;
+  --green:#24c77a;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
+}
+button,input,select {font:inherit}
+button {cursor:pointer}
+header {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:#141419;
+  border-bottom:1px solid #39302a;
+  padding:13px 15px;
+}
+.head {
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+.logo {
+  color:var(--gold2);
+  font-size:20px;
+  font-weight:900;
+  letter-spacing:1px;
+}
+.logo small {
+  display:block;
+  color:#aaa;
+  font-size:9px;
+  letter-spacing:3px;
+  margin-top:3px;
+}
+.live-indicator {
+  color:#ff5555;
+  font-size:11px;
+  font-weight:bold;
+}
+.live-indicator:before {
+  content:"";
+  display:inline-block;
+  width:7px;height:7px;
+  background:red;border-radius:50%;
+  margin-right:6px;
+}
+.container {
+  max-width:1100px;
+  margin:auto;
+  padding:14px;
+}
+.statusbar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:11px;
+  border-radius:9px;
+  margin-bottom:13px;
+  font-size:12px;
+}
+#apiStatus {color:var(--muted)}
+.refresh {
+  background:#332a1d;
+  color:var(--gold2);
+  border:1px solid #66502e;
+  padding:7px 12px;
+  border-radius:6px;
+  font-weight:bold;
+}
+.filters {
+  display:flex;
+  gap:7px;
+  overflow-x:auto;
+  padding:3px 0 12px;
+}
+.filter {
+  white-space:nowrap;
+  border:1px solid var(--line);
+  color:#bbb;
+  background:var(--panel);
+  padding:9px 14px;
+  border-radius:6px;
+  font-size:12px;
+}
+.filter.active {
+  color:#17130c;
+  background:var(--gold);
+  border-color:var(--gold);
+  font-weight:bold;
+}
+.searchbox {
+  display:flex;
+  gap:7px;
+  margin-bottom:13px;
+}
+.searchbox input {
+  width:100%;
+  min-width:0;
+  background:var(--panel);
+  color:white;
+  border:1px solid var(--line);
+  border-radius:7px;
+  padding:12px;
+  outline:none;
+}
+.searchbox input:focus {border-color:var(--gold)}
+.section-title {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:15px 0 10px;
+  font-size:14px;
+  font-weight:bold;
+}
+.section-title span {color:var(--gold)}
+.matches {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+.match {
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:11px;
+  min-width:0;
+  cursor:pointer;
+  transition:.15s;
+}
+.match:hover,.match:focus {
+  border-color:var(--gold);
+  outline:none;
+}
+.match-top {
+  display:flex;
+  justify-content:space-between;
+  gap:5px;
+  align-items:center;
+  font-size:10px;
+  color:var(--muted);
+  margin-bottom:12px;
+}
+.state {
+  font-weight:bold;
+  color:var(--gold2);
+}
+.state.live {color:#ff5353}
+.teams {
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  gap:5px;
+  min-height:65px;
+}
+.team {
+  flex:1;
+  min-width:0;
+  text-align:center;
+  font-size:12px;
+  font-weight:bold;
+  overflow-wrap:anywhere;
+}
+.team img {
+  width:35px;
+  height:35px;
+  object-fit:contain;
+  display:block;
+  margin:0 auto 6px;
+}
+.vs {
+  color:var(--gold);
+  font-size:11px;
+  font-weight:bold;
+}
+.match-bottom {
+  border-top:1px solid var(--line);
+  margin-top:10px;
+  padding-top:9px;
+  display:flex;
+  justify-content:space-between;
+  gap:5px;
+  font-size:10px;
+  color:var(--muted);
+}
+.server-count {color:var(--gold2)}
+.empty {
+  text-align:center;
+  color:var(--muted);
+  padding:35px 10px;
+  grid-column:1/-1;
+}
+.overlay {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:50;
+  background:rgba(0,0,0,.82);
+  overflow-y:auto;
+  padding:15px;
+}
+.overlay.show {display:block}
+.modal {
+  width:100%;
+  max-width:720px;
+  margin:15px auto;
+  background:#17171d;
+  border:1px solid #51432c;
+  border-radius:12px;
+  overflow:hidden;
+}
+.modal-head {
+  padding:14px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  border-bottom:1px solid var(--line);
+}
+.modal-title {
+  color:var(--gold2);
+  font-weight:bold;
+  font-size:14px;
+}
+.close {
+  border:0;
+  background:#333;
+  color:white;
+  border-radius:6px;
+  padding:8px 12px;
+}
+.match-info {
+  text-align:center;
+  padding:13px;
+  color:var(--muted);
+  font-size:12px;
+}
+.video-wrap {
+  background:#000;
+  width:100%;
+  aspect-ratio:16/9;
+  position:relative;
+}
+video {
+  width:100%;
+  height:100%;
+  background:#000;
+  object-fit:contain;
+}
+.player-message {
+  padding:10px;
+  font-size:12px;
+  color:var(--muted);
+  text-align:center;
+  min-height:34px;
+}
+.server-heading {
+  padding:12px 14px 5px;
+  color:var(--gold2);
+  font-size:13px;
+  font-weight:bold;
+}
+.server-list {
+  padding:10px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+}
+.server {
+  background:var(--panel2);
+  border:1px solid var(--line);
+  padding:11px;
+  border-radius:8px;
+  min-width:0;
+}
+.server-name {
+  font-size:12px;
+  font-weight:bold;
+  overflow-wrap:anywhere;
+  margin-bottom:8px;
+}
+.server-meta {
+  color:var(--muted);
+  font-size:10px;
+  margin-bottom:9px;
+}
+.server-buttons {
+  display:flex;
+  gap:6px;
+}
+.server-buttons button {
+  flex:1;
+  min-width:0;
+  border:0;
+  border-radius:5px;
+  padding:9px 4px;
+  font-size:10px;
+  font-weight:bold;
+}
+.play-btn {
+  background:var(--gold);
+  color:#17130c;
+}
+.external-btn {
+  background:#34343d;
+  color:white;
+}
+.footer {
+  text-align:center;
+  color:#777;
+  font-size:10px;
+  padding:25px 10px;
+}
+@media(max-width:480px) {
+  .matches {grid-template-columns:1fr}
+  .server-list {grid-template-columns:1fr}
+  .logo {font-size:17px}
+}
+@media(min-width:850px) {
+  .matches {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="brand"><div><div class="logo">GOLD PREMIUM</div><div class="sub">SPORTS • LIVE & UPCOMING</div></div><button class="plainbtn" id="refresh">↻ Refresh</button></div>
- <div class="stats"><div class="stat"><b id="total">—</b><span>MATCHES</span></div><div class="stat"><b id="live">—</b><span>LIVE</span></div><div class="stat"><b id="upcoming">—</b><span>UPCOMING</span></div></div>
+  <div class="head">
+    <div class="logo">
+      GOLD PREMIUM
+      <small>SPORTS LIVE</small>
+    </div>
+    <div class="live-indicator">LIVE SPORTS</div>
+  </div>
 </header>
-<main>
- <div class="notice">Streams are shown only when the API provides a non-DRM server. DRM-protected entries are not opened or processed by this page.</div>
- <div class="tools"><input id="search" type="search" placeholder="Search match, team, league…"><select id="category"><option value="">All sports</option></select></div>
- <div class="filters" id="filters"><button class="chip active" data-state="all">ALL</button><button class="chip" data-state="live">LIVE</button><button class="chip" data-state="upcoming">UPCOMING</button><button class="chip" data-state="recent">RECENT</button></div>
- <div id="status">Connecting to sports API…</div>
- <section class="grid" id="matches"><div class="empty">Loading match list…</div></section>
+
+<main class="container">
+
+  <div class="statusbar">
+    <div>
+      <div><b>SPORTS DATA</b></div>
+      <div id="apiStatus">Connecting to API...</div>
+    </div>
+    <button class="refresh" onclick="loadMatches()">↻ Refresh</button>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">ALL</button>
+    <button class="filter" data-filter="live">LIVE</button>
+    <button class="filter" data-filter="upcoming">UPCOMING</button>
+    <button class="filter" data-filter="recent">RECENT</button>
+  </div>
+
+  <div class="searchbox">
+    <input id="searchInput" type="search"
+      placeholder="Search teams, matches, leagues..."
+      autocomplete="off">
+  </div>
+
+  <div class="section-title">
+    <div>SPORTS MATCHES</div>
+    <span id="matchTotal">0 MATCHES</span>
+  </div>
+
+  <div class="matches" id="matches">
+    <div class="empty">Loading matches...</div>
+  </div>
+
 </main>
-<dialog id="serversDialog"><div class="modalhead"><div><b id="dialogTitle">Select server</b><div class="small" id="dialogSub"></div></div><button class="plainbtn" id="closeDialog">✕</button></div><div class="modalbody" id="serverList"></div></dialog>
-<footer>GOLD PREMIUM • Data refreshes automatically • Stream availability depends on the provider</footer>
+
+<div class="overlay" id="matchOverlay">
+  <div class="modal">
+
+    <div class="modal-head">
+      <div class="modal-title" id="modalTitle">MATCH SERVERS</div>
+      <button class="close" onclick="closeMatch()">✕</button>
+    </div>
+
+    <div class="match-info" id="matchInfo"></div>
+
+    <div class="video-wrap">
+      <video id="video" controls playsinline
+        webkit-playsinline></video>
+    </div>
+
+    <div class="player-message" id="playerMessage">
+      Select a server to play.
+    </div>
+
+    <div class="server-heading">AVAILABLE SERVERS</div>
+    <div class="server-list" id="serverList"></div>
+
+  </div>
+</div>
+
+<div class="footer">
+  GOLD PREMIUM SPORTS · Powered by Sports API
+</div>
+
 <script>
-const API_URL = "https://fmatch.sportsplayapi.workers.dev/?t=1798463508653";
-const REFRESH_MS = 60000;
-const matchesEl=document.getElementById("matches"), statusEl=document.getElementById("status");
-let allMatches=[], stateFilter="all";
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safeUrl=u=>{try{const x=new URL(u);return ["http:","https:"].includes(x.protocol)?x.href:""}catch{return ""}};
-function serverAllowed(s){
-  if(!s || !safeUrl(s.url)) return false;
-  const drm=String(s.drmType||s.drm_type||"").toLowerCase();
-  // Never use or expose DRM keys / KIDs. Exclude any server carrying DRM metadata.
-  if(s.drm || s.kid || s.key || (drm && drm!=="none" && drm!=="false")) return false;
-  const type=String(s.type||"").toLowerCase();
-  if(type==="mpd" || /\.mpd(?:$|\?)/i.test(s.url)) return false;
-  return true;
+"use strict";
+
+/* API CONFIGURATION */
+const API_URL =
+  "https://fmatch.sportsplayapi.workers.dev/?t=";
+
+const NETWORK_PLAYER_PACKAGE = "com.genuine.leone";
+
+let allMatches = [];
+let activeFilter = "all";
+let selectedMatch = null;
+let dashPlayer = null;
+let hlsPlayer = null;
+let flvPlayer = null;
+
+/* HTML ESCAPE */
+function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  }[c]));
 }
-function statusOf(m){const s=String(m.status||m.state||"").toLowerCase();if(m.isLive||s==="live")return "live";if(m.isFinished||s==="recent"||s==="finished")return "recent";if(s==="upcoming"||s==="scheduled")return "upcoming";return s||"upcoming"}
-function timeText(m){return m.startTime||((m.startTs)?new Date(m.startTs).toLocaleString():"Time TBA")}
-function render(){
- const q=document.getElementById("search").value.trim().toLowerCase(), cat=document.getElementById("category").value;
- const list=allMatches.filter(m=>{
-  const st=statusOf(m), text=[m.title,m.team1,m.team2,m.tournament,m.category,m.description].join(" ").toLowerCase();
-  return (stateFilter==="all"||st===stateFilter)&&(!cat||m.category===cat)&&(!q||text.includes(q));
- });
- matchesEl.innerHTML="";
- if(!list.length){matchesEl.innerHTML='<div class="empty">No matches found for this filter.</div>';return}
- for(const m of list){
-  const st=statusOf(m), servers=Array.isArray(m.servers)?m.servers:[], allowed=servers.filter(serverAllowed);
-  const card=document.createElement("article");card.className="card";
-  const l1=safeUrl(m.t1Logo||m.team1_logo), l2=safeUrl(m.t2Logo||m.team2_logo);
-  card.innerHTML=`<div class="meta"><span>${esc(m.category||"SPORT")} • ${esc(m.tournament||"")}</span><span class="tag ${esc(st)}">${esc(st.toUpperCase())}</span></div>
-  <div class="teams"><div class="team">${l1?`<img loading="lazy" src="${esc(l1)}" alt="">`:""}<span>${esc(m.team1||m.team_1||"Team 1")}</span></div><div class="team">${l2?`<img loading="lazy" src="${esc(l2)}" alt="">`:""}<span>${esc(m.team2||m.team_2||"Team 2")}</span></div></div>
-  <div class="title">${esc(m.title||"Match")}</div><div class="league">${esc(timeText(m))}</div>
-  <div class="foot"><span class="small">${allowed.length} playable server${allowed.length===1?"":"s"}${servers.length>allowed.length?" • protected/unavailable entries hidden":""}</span><button class="goldbtn" ${allowed.length?"":"disabled"}>${allowed.length?"SELECT SERVER":"NO SERVER"}</button></div>`;
-  const btn=card.querySelector("button");if(allowed.length)btn.addEventListener("click",()=>openServers(m,allowed));matchesEl.appendChild(card);
- }
+
+/* API RESPONSE NORMALIZER */
+function getMatches(data) {
+  if (Array.isArray(data)) return data;
+  if (Array.isArray(data?.matches)) return data.matches;
+  if (Array.isArray(data?.data?.matches)) return data.data.matches;
+  if (Array.isArray(data?.data)) return data.data;
+  return [];
 }
-function openServers(m,servers){
- document.getElementById("dialogTitle").textContent=m.title||"Select server";
- document.getElementById("dialogSub").textContent=(m.tournament||m.category||"")+" • "+servers.length+" available";
- const box=document.getElementById("serverList");box.innerHTML="";
- servers.forEach((s,i)=>{
-  const row=document.createElement("div");row.className="server";
-  const label=s.name||s.quality||`SERVER ${i+1}`;
-  row.innerHTML=`<div class="serverline"><b>${esc(label)}</b><span class="tag">${esc((s.type||"STREAM").toUpperCase())}</span></div><small>External player support for stream headers may vary.</small><button class="goldbtn">OPEN STREAM</button>`;
-  row.querySelector("button").addEventListener("click",()=>launchStream(s.url));
-  box.appendChild(row);
- });
- document.getElementById("serversDialog").showModal();
+
+/* DATE FORMAT */
+function formatDate(value) {
+  if (!value) return "";
+  return String(value);
 }
-function launchStream(raw){
- const url=safeUrl(raw);if(!url)return;
- // Open only the API's non-DRM stream URL; no key/KID or DRM data is used.
- const scheme=new URL(url).protocol.replace(":","");
- const intent=`intent://${url.replace(/^https?:\/\//,"")}#Intent;scheme=${scheme};package=com.genuine.leone;S.browser_fallback_url=${encodeURIComponent(url)};end`;
- location.href=intent;
+
+/* STATUS NORMALIZER */
+function getStatus(match) {
+  const status = String(
+    match.status || match.state || ""
+  ).toLowerCase();
+
+  if (
+    match.isLive === true ||
+    status.includes("live")
+  ) return "live";
+
+  if (
+    match.isFinished === true ||
+    status.includes("recent") ||
+    status.includes("finish")
+  ) return "recent";
+
+  if (status.includes("upcoming")) return "upcoming";
+
+  return status || "upcoming";
 }
-async function load(){
- statusEl.textContent="Connecting to API…";
- try{
-  const r=await fetch(API_URL,{method:"GET",headers:{Accept:"application/json"},cache:"no-store"});
-  if(!r.ok)throw new Error("API returned HTTP "+r.status);
-  const data=await r.json();
-  if(!data||data.success!==true||!Array.isArray(data.matches))throw new Error("Unexpected API response format");
-  allMatches=data.matches;
-  const live=allMatches.filter(m=>statusOf(m)==="live").length, upcoming=allMatches.filter(m=>statusOf(m)==="upcoming").length;
-  document.getElementById("total").textContent=allMatches.length;
-  document.getElementById("live").textContent=live;
-  document.getElementById("upcoming").textContent=upcoming;
-  const cats=[...new Set(allMatches.map(m=>m.category).filter(Boolean))].sort();
-  const select=document.getElementById("category"), old=select.value;
-  select.innerHTML='<option value="">All sports</option>'+cats.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");
-  if(cats.includes(old))select.value=old;
-  const playable=allMatches.reduce((n,m)=>n+(m.servers||[]).filter(serverAllowed).length,0);
-  statusEl.textContent=`Updated ${new Date().toLocaleTimeString()} • ${playable} non-DRM server options available`;
-  render();
- }catch(e){
-  statusEl.textContent="Could not load API: "+e.message;
-  matchesEl.innerHTML='<div class="empty">API connection failed. Check your internet connection or API availability. If the endpoint opens in Chrome but this page fails, the API may need to allow this website through CORS.</div>';
- }
+
+/* LOAD API */
+async function loadMatches() {
+  const status = document.getElementById("apiStatus");
+  const box = document.getElementById("matches");
+
+  status.textContent = "Loading sports data...";
+
+  try {
+    const response = await fetch(
+      API_URL + Date.now(),
+      {cache:"no-store"}
+    );
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const data = await response.json();
+
+    if (data.success === false) {
+      throw new Error("API returned unsuccessful response");
+    }
+
+    allMatches = getMatches(data);
+
+    if (!allMatches.length) {
+      throw new Error("No matches found in API response");
+    }
+
+    status.textContent =
+      "Connected · " + allMatches.length + " matches";
+
+    renderMatches();
+
+  } catch (error) {
+    console.error("API ERROR:", error);
+    status.textContent = "Connection failed: " + error.message;
+    box.innerHTML =
+      '<div class="empty">Unable to load matches.<br>Check API connection and try Refresh.</div>';
+  }
 }
-document.getElementById("search").addEventListener("input",render);
-document.getElementById("category").addEventListener("change",render);
-document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("button[data-state]");if(!b)return;stateFilter=b.dataset.state;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render()});
-document.getElementById("refresh").addEventListener("click",load);
-document.getElementById("closeDialog").addEventListener("click",()=>document.getElementById("serversDialog").close());
-load();setInterval(load,REFRESH_MS);
+
+/* FILTER BUTTONS */
+document.querySelectorAll(".filter").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".filter")
+      .forEach(item => item.classList.remove("active"));
+
+    button.classList.add("active");
+    activeFilter = button.dataset.filter;
+    renderMatches();
+  });
+});
+
+/* SEARCH */
+document.getElementById("searchInput")
+  .addEventListener("input", renderMatches);
+
+/* MATCH FILTER */
+function getFilteredMatches() {
+  const query = document.getElementById("searchInput")
+    .value.trim().toLowerCase();
+
+  return allMatches.filter(match => {
+    const status = getStatus(match);
+
+    const filterMatch =
+      activeFilter === "all" ||
+      status === activeFilter;
+
+    const searchText = [
+      match.title,
+      match.category,
+      match.tournament,
+      match.league,
+      match.team1,
+      match.team2,
+      match.team_1,
+      match.team_2
+    ].join(" ").toLowerCase();
+
+    return filterMatch && searchText.includes(query);
+  });
+}
+
+/* RENDER MATCHES */
+function renderMatches() {
+  const container = document.getElementById("matches");
+  const filtered = getFilteredMatches();
+
+  document.getElementById("matchTotal").textContent =
+    filtered.length + " MATCHES";
+
+  if (!filtered.length) {
+    container.innerHTML =
+      '<div class="empty">No matches found.</div>';
+    return;
+  }
+
+  container.innerHTML = filtered.map((match, index) => {
+    const originalIndex = allMatches.indexOf(match);
+
+    const team1 = match.team1 || match.team_1 || "TEAM 1";
+    const team2 = match.team2 || match.team_2 || "TEAM 2";
+
+    const logo1 = match.t1Logo || match.team1_logo || "";
+    const logo2 = match.t2Logo || match.team2_logo || "";
+
+    const status = getStatus(match);
+    const servers = Array.isArray(match.servers)
+      ? match.servers
+      : [];
+
+    const stateLabel = status.toUpperCase();
+
+    return `
+      <div class="match"
+        tabindex="0"
+        role="button"
+        onclick="openMatch(${originalIndex})"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openMatch(${originalIndex})}">
+
+        <div class="match-top">
+          <span>${esc(match.category || match.tournament || match.league || "SPORTS")}</span>
+          <span class="state ${status === "live" ? "live" : ""}">
+            ${status === "live" ? "● " : ""}
+            ${esc(stateLabel)}
+          </span>
+        </div>
+
+        <div class="teams">
+          <div class="team">
+            ${logo1 ? `<img src="${esc(logo1)}" loading="lazy" onerror="this.style.display='none'">` : ""}
+            ${esc(team1)}
+          </div>
+
+          <div class="vs">VS</div>
+
+          <div class="team">
+            ${logo2 ? `<img src="${esc(logo2)}" loading="lazy" onerror="this.style.display='none'">` : ""}
+            ${esc(team2)}
+          </div>
+        </div>
+
+        <div class="match-bottom">
+          <span>${esc(formatDate(match.startTime || ""))}</span>
+          <span class="server-count">${servers.length} SERVERS</span>
+        </div>
+
+      </div>
+    `;
+  }).join("");
+}
+
+/* OPEN MATCH */
+function openMatch(index) {
+  const match = allMatches[index];
+  if (!match) return;
+
+  selectedMatch = match;
+
+  const team1 = match.team1 || match.team_1 || "TEAM 1";
+  const team2 = match.team2 || match.team_2 || "TEAM 2";
+
+  document.getElementById("modalTitle").textContent =
+    team1 + " VS " + team2;
+
+  document.getElementById("matchInfo").textContent =
+    (match.category || match.tournament || "") +
+    " · " + (match.startTime || "");
+
+  const servers = Array.isArray(match.servers)
+    ? match.servers
+    : [];
+
+  const list = document.getElementById("serverList");
+
+  if (!servers.length) {
+    list.innerHTML =
+      '<div class="empty">No servers available.</div>';
+  } else {
+    list.innerHTML = servers.map((server, i) => {
+      const name = server.name || "SERVER " + (i + 1);
+      const url = server.url || "";
+      const format = getFormat(url);
+      const drm = getDrm(server);
+
+      return `
+        <div class="server">
+          <div class="server-name">${esc(name)}</div>
+          <div class="server-meta">
+            ${esc(format)}
+            ${drm ? " · CLEARKEY" : " · NO DRM"}
+          </div>
+
+          <div class="server-buttons">
+            <button class="play-btn"
+              onclick="playServer(${i})">
+              ▶ WEB PLAYER
+            </button>
+
+            <button class="external-btn"
+              onclick="openExternal(${i})">
+              EXTERNAL
+            </button>
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  document.getElementById("matchOverlay")
+    .classList.add("show");
+
+  document.body.style.overflow = "hidden";
+}
+
+/* CLOSE MATCH */
+function closeMatch() {
+  document.getElementById("matchOverlay")
+    .classList.remove("show");
+
+  document.body.style.overflow = "";
+  stopPlayer();
+  selectedMatch = null;
+}
+
+document.getElementById("matchOverlay")
+  .addEventListener("click", event => {
+    if (event.target.id === "matchOverlay") {
+      closeMatch();
+    }
+  });
+
+/* GET DRM DATA */
+function getDrm(server) {
+  if (
+    server.drm &&
+    server.drm.type &&
+    server.drm.type.toLowerCase() === "clearkey" &&
+    server.drm.kid &&
+    server.drm.key
+  ) {
+    return {
+      type:"clearkey",
+      kid:server.drm.kid,
+      key:server.drm.key
+    };
+  }
+
+  if (server.kid && server.key) {
+    return {
+      type:"clearkey",
+      kid:server.kid,
+      key:server.key
+    };
+  }
+
+  return null;
+}
+
+/* DETECT STREAM FORMAT */
+function getFormat(url) {
+  const value = String(url || "").toLowerCase();
+
+  if (value.includes(".mpd")) return "DASH";
+  if (value.includes(".m3u8")) return "HLS";
+  if (value.includes(".flv")) return "FLV";
+  if (value.includes(".mp4")) return "MP4";
+
+  return "STREAM";
+}
+
+/* HEX TO BASE64URL FOR CLEARKEY */
+function hexToBase64Url(hex) {
+  const clean = String(hex || "")
+    .replace(/^0x/i, "")
+    .replace(/[^0-9a-f]/gi, "");
+
+  if (!clean || clean.length % 2 !== 0) {
+    throw new Error("Invalid ClearKey hex value");
+  }
+
+  const bytes = new Uint8Array(clean.length / 2);
+
+  for (let i = 0; i < bytes.length; i++) {
+    bytes[i] = parseInt(clean.substr(i * 2, 2), 16);
+  }
+
+  let binary = "";
+  bytes.forEach(byte => {
+    binary += String.fromCharCode(byte);
+  });
+
+  return btoa(binary)
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_")
+    .replace(/=+$/g, "");
+}
+
+/* STOP CURRENT PLAYER */
+function stopPlayer() {
+  const video = document.getElementById("video");
+
+  try {
+    if (dashPlayer) {
+      dashPlayer.reset();
+      dashPlayer = null;
+    }
+  } catch(e) {}
+
+  try {
+    if (hlsPlayer) {
+      hlsPlayer.destroy();
+      hlsPlayer = null;
+    }
+  } catch(e) {}
+
+  try {
+    if (flvPlayer) {
+      flvPlayer.destroy();
+      flvPlayer = null;
+    }
+  } catch(e) {}
+
+  try {
+    video.pause();
+    video.removeAttribute("src");
+    video.load();
+  } catch(e) {}
+}
+
+/* PLAYER MESSAGE */
+function playerMessage(message) {
+  document.getElementById("playerMessage").textContent =
+    message;
+}
+
+/* PLAY SELECTED SERVER */
+function playServer(index) {
+  if (!selectedMatch) return;
+
+  const server = selectedMatch.servers[index];
+  if (!server || !server.url) {
+    playerMessage("Invalid stream URL.");
+    return;
+  }
+
+  const url = server.url;
+  const format = getFormat(url);
+  const drm = getDrm(server);
+  const video = document.getElementById("video");
+
+  stopPlayer();
+
+  playerMessage("Loading " + format + " stream...");
+
+  if (format === "DASH") {
+    playDash(url, drm);
+    return;
+  }
+
+  if (format === "HLS") {
+    playHls(url);
+    return;
+  }
+
+  if (format === "FLV") {
+    playFlv(url);
+    return;
+  }
+
+  if (format === "MP4") {
+    video.src = url;
+    video.play().catch(() => {
+      playerMessage("Press Play to start the video.");
+    });
+    return;
+  }
+
+  video.src = url;
+  video.play().catch(() => {
+    playerMessage(
+      "This stream format may not be supported by the browser."
+    );
+  });
+}
+
+/* DASH PLAYER + CLEARKEY */
+function playDash(url, drm) {
+  const video = document.getElementById("video");
+
+  if (!window.dashjs) {
+    playerMessage("DASH player library unavailable.");
+    return;
+  }
+
+  try {
+    dashPlayer = dashjs.MediaPlayer().create();
+
+    if (drm) {
+      const kid = hexToBase64Url(drm.kid);
+      const key = hexToBase64Url(drm.key);
+
+      const protectionData = {
+        "org.w3.clearkey": {
+          "clearkeys": {
+            [kid]: key
+          }
+        }
+      };
+
+      dashPlayer.initialize(video, null, false);
+      dashPlayer.setProtectionData(protectionData);
+      dashPlayer.attachSource(url);
+
+      playerMessage(
+        "DASH ClearKey stream loading..."
+      );
+
+    } else {
+      dashPlayer.initialize(video, url, false);
+
+      playerMessage(
+        "DASH stream loading..."
+      );
+    }
+
+    dashPlayer.on(
+      dashjs.MediaPlayer.events.STREAM_INITIALIZED,
+      () => {
+        playerMessage("Stream ready.");
+        video.play().catch(() => {});
+      }
+    );
+
+    dashPlayer.on(
+      dashjs.MediaPlayer.events.ERROR,
+      event => {
+        console.error("DASH ERROR:", event);
+        playerMessage(
+          "DASH playback error. Try another server or check browser support."
+        );
+      }
+    );
+
+  } catch(error) {
+    console.error(error);
+    playerMessage("DASH setup error: " + error.message);
+  }
+}
+
+/* HLS PLAYER */
+function playHls(url) {
+  const video = document.getElementById("video");
+
+  if (window.Hls && Hls.isSupported()) {
+    hlsPlayer = new Hls({
+      enableWorker:true,
+      lowLatencyMode:true
+    });
+
+    hlsPlayer.loadSource(url);
+    hlsPlayer.attachMedia(video);
+
+    hlsPlayer.on(Hls.Events.MANIFEST_PARSED, () => {
+      playerMessage("HLS stream ready.");
+      video.play().catch(() => {});
+    });
+
+    hlsPlayer.on(Hls.Events.ERROR, (event, data) => {
+      if (data.fatal) {
+        playerMessage("HLS playback error. Try another server.");
+      }
+    });
+
+  } else if (video.canPlayType(
+    "application/vnd.apple.mpegurl"
+  )) {
+    video.src = url;
+    video.play().catch(() => {});
+    playerMessage("Native HLS playback.");
+  } else {
+    playerMessage("This browser does not support HLS.");
+  }
+}
+
+/* FLV PLAYER */
+function playFlv(url) {
+  const video = document.getElementById("video");
+
+  if (!window.flvjs || !flvjs.isSupported()) {
+    playerMessage("FLV is not supported on this device.");
+    return;
+  }
+
+  try {
+    flvPlayer = flvjs.createPlayer({
+      type:"flv",
+      url:url,
+      isLive:true
+    });
+
+    flvPlayer.attachMediaElement(video);
+    flvPlayer.load();
+
+    flvPlayer.on(
+      flvjs.Events.ERROR,
+      () => {
+        playerMessage("FLV playback error.");
+      }
+    );
+
+    video.play().catch(() => {});
+    playerMessage("FLV stream loading.");
+
+  } catch(error) {
+    playerMessage("FLV error: " + error.message);
+  }
+}
+
+/* EXTERNAL NETWORK STREAM PLAYER */
+function openExternal(index) {
+  if (!selectedMatch) return;
+
+  const server = selectedMatch.servers[index];
+
+  if (!server || !server.url) {
+    playerMessage("Invalid stream URL.");
+    return;
+  }
+
+  const url = server.url;
+  const drm = getDrm(server);
+
+  if (drm) {
+    playerMessage(
+      "This server has ClearKey DRM. External player may not receive its DRM information. Use WEB PLAYER first."
+    );
+    return;
+  }
+
+  try {
+    const parsed = new URL(url);
+
+    const intent =
+      "intent://" +
+      parsed.host +
+      parsed.pathname +
+      parsed.search +
+      "#Intent;" +
+      "scheme=" + parsed.protocol.replace(":", "") + ";" +
+      "package=" + NETWORK_PLAYER_PACKAGE + ";" +
+      "end";
+
+    window.location.href = intent;
+
+  } catch(error) {
+    playerMessage("Unable to open external player.");
+  }
+}
+
+/* KEYBOARD SUPPORT */
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    closeMatch();
+  }
+});
+
+/* START */
+loadMatches();
+
+/* AUTO REFRESH EVERY 5 MINUTES */
+setInterval(() => {
+  loadMatches();
+}, 5 * 60 * 1000);
+
 </script>
+
 </body>
 </html>
