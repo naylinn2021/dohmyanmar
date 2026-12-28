@@ -63,13 +63,11 @@ footer{text-align:center;color:#777;font-size:10px;padding:18px 8px;border-top:1
   <div class="logo">G⚽LD PREMIUM</div>
   <div class="subtitle">SPORTS BACKUP SERVER</div>
 </header>
-
 <section class="stats">
   <div class="stat"><b id="total">0</b><span>MATCHES</span></div>
   <div class="stat"><b id="live">0</b><span>LIVE (STATE 3*)</span></div>
   <div class="stat"><b id="upcoming">0</b><span>UPCOMING (STATE 1*)</span></div>
 </section>
-
 <div class="controls">
   <input id="search" type="search" placeholder="Search team or league...">
   <select id="league"><option value="ALL">ALL LEAGUES</option></select>
@@ -80,7 +78,6 @@ footer{text-align:center;color:#777;font-size:10px;padding:18px 8px;border-top:1
   <button data-filter="UPCOMING">UPCOMING*</button>
   <button data-filter="OTHER">OTHER</button>
 </div>
-
 <div class="heading">⚽ MATCH CENTER</div>
 <div id="matches"><div class="empty">Connecting to API...</div></div>
 <footer>
@@ -88,7 +85,6 @@ footer{text-align:center;color:#777;font-size:10px;padding:18px 8px;border-top:1
   <span id="updated">Waiting for API...</span><br>
   *Status labels are provisional, inferred from the supplied sample.
 </footer>
-
 <div class="overlay" id="overlay">
   <div class="popup">
     <div class="popup-title" id="popupTitle">AVAILABLE CHANNELS</div>
@@ -99,16 +95,13 @@ footer{text-align:center;color:#777;font-size:10px;padding:18px 8px;border-top:1
     <button class="close-btn" id="closePopup">CLOSE</button>
   </div>
 </div>
-
 <script>
 "use strict";
-const API_URL = "https://m.360ba.co/api/v3/new_index";
+const API_URL = "/api/360";
 const PLAYER_PACKAGE = "com.genuine.leone";
 let allEvents = [];
 let filteredEvents = [];
 let currentFilter = "ALL";
-let channelGroups = new Map();
-
 const $ = id => document.getElementById(id);
 function esc(v){return String(v ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function safeHttp(v){
@@ -116,8 +109,6 @@ function safeHttp(v){
   catch(e){return "";}
 }
 function statusOf(n){
-  // Observed in the supplied API snapshot: state 3 accompanies in-progress scores/times;
-  // state 1 appears on future fixtures. State 0 remains unclassified.
   if(Number(n)===3)return "LIVE";
   if(Number(n)===1)return "UPCOMING";
   return "OTHER";
@@ -203,7 +194,6 @@ function launchStream(eventIndex,channelIndex,kind){
   const raw=kind==="tv"?(ch.screen_url_m3u8||ch.stream):(ch.stream||ch.screen_url_m3u8);
   const url=safeHttp(raw);
   if(!url){alert("No valid stream URL was supplied for this channel.");return;}
-  // Pass the current API-provided URL to the installed player; no keys or DRM data are added.
   const parsed=new URL(url);
   const intent="intent://"+parsed.host+parsed.pathname+parsed.search+
     "#Intent;scheme="+parsed.protocol.slice(0,-1)+
@@ -217,8 +207,6 @@ async function loadAPI(){
     if(!response.ok)throw new Error("HTTP "+response.status);
     const json=await response.json();
     if(Number(json.code)!==200||!json.data)throw new Error("API response code is not 200");
-    // The uploaded snapshot shows data.recommend is the full channel list (51 entries);
-    // data.banner is a smaller featured subset. Use recommend when present.
     const rows=Array.isArray(json.data.recommend)&&json.data.recommend.length?
       json.data.recommend:
       (Array.isArray(json.data.banner)?json.data.banner:[]);
@@ -229,7 +217,7 @@ async function loadAPI(){
   }catch(err){
     console.error(err);
     $("updated").innerHTML='<span class="error">API connection failed</span>';
-    if(!allEvents.length)$("matches").innerHTML='<div class="empty error">Unable to load API data.<br>'+esc(err.message)+'<br><br>If the browser reports a CORS error, the API owner must allow this website origin.</div>';
+    if(!allEvents.length)$("matches").innerHTML='<div class="empty error">Unable to load API data.<br>'+esc(err.message)+'<br><br>Check the Vercel API function and the upstream API availability.</div>';
   }
 }
 document.querySelectorAll(".filters button").forEach(b=>b.addEventListener("click",()=>{
