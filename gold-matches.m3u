@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="Portuguese Primeria Liga",FC Porto vs Nacional da Madeira | LIVE | Hiệp 1: 32' | Server 1
-https://live2.zktsva.app/live/294335.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png" group-title="Portuguese Primeria Liga",FC Porto vs Nacional da Madeira | LIVE | Hiệp 1: 32' | Server 2
-https://live2.zktsva.app/live/294335.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="Australia A-League",Melbourne Victory vs Wellington Phoenix | 15:45 29/12 | Server 1
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="Australia A-League",Melbourne Victory vs Wellington Phoenix | 15:45 29/12 | Server 2
