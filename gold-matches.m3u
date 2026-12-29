@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="Australia A-League",Melbourne Victory vs Wellington Phoenix | 15:45 29/12 | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="Australia A-League",Melbourne Victory vs Wellington Phoenix | 15:45 29/12 | Server 2
-https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7dc5332e791f718f0c0e38430853d6bc.png" group-title="International Friendly",China U20 Women vs Vietnam U23 Women | 16:00 29/12 | Server 1
-https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7dc5332e791f718f0c0e38430853d6bc.png" group-title="International Friendly",China U20 Women vs Vietnam U23 Women | 16:00 29/12 | Server 2
-https://live2.zktsva.app/live/304565.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png" group-title="Saudi Arabia Division 1",Al Bukayriyah vs Al Najma(KSA) | 19:25 29/12 | Server 1
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png" group-title="Saudi Arabia Division 1",Al Bukayriyah vs Al Najma(KSA) | 19:25 29/12 | Server 2
@@ -40,9 +32,9 @@ https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png" group-title="Egyptian Premier League",Tala'ea El Gaish vs Ceramica Cleopatra FC | 22:00 29/12 | Server 2
 https://live2.zktsva.app/live/432017.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png" group-title="Iraq Stars League",Al Talaba vs Mosul FC | 22:00 29/12 | Server 1
-https://live2.zktsva.app/live/294335.m3u8
+https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png" group-title="Iraq Stars League",Al Talaba vs Mosul FC | 22:00 29/12 | Server 2
-https://live2.zktsva.app/live/294335.flv
+https://live2.zktsva.app/live/931452.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png" group-title="Saudi Arabia Division 1",Al Wehda Mecca vs Jeddah Sports Club | 22:25 29/12 | Server 1
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png" group-title="Saudi Arabia Division 1",Al Wehda Mecca vs Jeddah Sports Club | 22:25 29/12 | Server 2
@@ -60,9 +52,9 @@ https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ff3405dcbfeb41f60dc62085607be3a2.png" group-title="Algerian Ligue Professionnelle 1",CR Temouchent vs USM Alger | 23:45 29/12 | Server 2
 https://live2.zktsva.app/live/301263.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ee72ef6dd0d994c0fd5fb7d82d5acc9.png" group-title="English Football League Championship",Wrexham vs Blackburn Rovers | 01:00 30/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ee72ef6dd0d994c0fd5fb7d82d5acc9.png" group-title="English Football League Championship",Wrexham vs Blackburn Rovers | 01:00 30/12 | Server 2
-https://live2.zktsva.app/live/289650.flv
+https://live2.zktsva.app/live/741294.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c009d759e6bbfbbf59f1fd87d06cfd4f.png" group-title="Liga Portugal 2",Penafiel vs Amarante | 01:00 30/12 | Server 1
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c009d759e6bbfbbf59f1fd87d06cfd4f.png" group-title="Liga Portugal 2",Penafiel vs Amarante | 01:00 30/12 | Server 2
@@ -80,9 +72,9 @@ https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0ee6b6e8c21275bb7a79e64c4baf90c1.png" group-title="Portuguese Primeria Liga",Casa Pia AC vs FC Famalicao | 01:45 30/12 | Server 2
 https://live2.zktsva.app/live/303098.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png" group-title="English Premier League",Hull City vs Leeds United | 02:30 30/12 | Server 1
-https://live2.zktsva.app/live/294335.m3u8
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png" group-title="English Premier League",Hull City vs Leeds United | 02:30 30/12 | Server 2
-https://live2.zktsva.app/live/294335.flv
+https://live2.zktsva.app/live/306290.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="English Premier League",Tottenham Hotspur vs Brighton Hove Albion | 02:30 30/12 | Server 1
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png" group-title="English Premier League",Tottenham Hotspur vs Brighton Hove Albion | 02:30 30/12 | Server 2
@@ -91,10 +83,22 @@ https://live2.zktsva.app/live/304565.flv
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png" group-title="English Football League Championship",Burnley vs Lincoln City | 02:45 30/12 | Server 2
 https://live2.zktsva.app/live/795819.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31cb07e323671e2442b8cb2a2e26693d.png" group-title="English Football League Championship",Derby County vs Sheffield United | 02:45 30/12 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31cb07e323671e2442b8cb2a2e26693d.png" group-title="English Football League Championship",Derby County vs Sheffield United | 02:45 30/12 | Server 2
+https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31f7d5503f385d972d51ec447809a8a4.png" group-title="English Football League Championship",Watford vs Wolverhampton Wanderers | 02:45 30/12 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31f7d5503f385d972d51ec447809a8a4.png" group-title="English Football League Championship",Watford vs Wolverhampton Wanderers | 02:45 30/12 | Server 2
+https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdcff36e72474aa59d3c9f20afce7649.png" group-title="English Premier League",Everton vs Manchester City | 03:15 30/12 | Server 1
 https://live2.zktsva.app/live/097815.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdcff36e72474aa59d3c9f20afce7649.png" group-title="English Premier League",Everton vs Manchester City | 03:15 30/12 | Server 2
 https://live2.zktsva.app/live/097815.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png" group-title="English Football League Championship",Southampton vs West Ham United | 03:15 30/12 | Server 1
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png" group-title="English Football League Championship",Southampton vs West Ham United | 03:15 30/12 | Server 2
+https://live2.zktsva.app/live/741294.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c7b9623315a04acbbb4666f4b6518845.png" group-title="Portuguese Primeria Liga",Benfica vs Sporting CP | 03:45 30/12 | Server 1
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c7b9623315a04acbbb4666f4b6518845.png" group-title="Portuguese Primeria Liga",Benfica vs Sporting CP | 03:45 30/12 | Server 2
@@ -107,10 +111,30 @@ https://live2.zktsva.app/live/432017.flv
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1621e12d6cea8b501e00dd2219ae7e8a.png" group-title="Thai League Cup",Ayutthaya FC vs Ratchaburi FC | 15:00 30/12 | Server 2
 https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1963b39a28bc14ed984423858194208e.png" group-title="Australia A-League",Brisbane Roar vs Perth Glory | 15:40 30/12 | Server 1
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1963b39a28bc14ed984423858194208e.png" group-title="Australia A-League",Brisbane Roar vs Perth Glory | 15:40 30/12 | Server 2
+https://live2.zktsva.app/live/741294.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png" group-title="Thai League 1",Singha Chiangrai United vs Port FC | 18:00 30/12 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png" group-title="Thai League 1",Singha Chiangrai United vs Port FC | 18:00 30/12 | Server 2
+https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png" group-title="Malaysian Super League",Kuching City FC vs Penang FC | 19:15 30/12 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png" group-title="Malaysian Super League",Kuching City FC vs Penang FC | 19:15 30/12 | Server 2
+https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cfe8cbdf8348f0ce663a2eabe2f59dcd.png" group-title="Saudi Arabia Division 1",Al Saqer vs Hajer | 19:20 30/12 | Server 1
-https://live2.zktsva.app/live/294335.m3u8
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cfe8cbdf8348f0ce663a2eabe2f59dcd.png" group-title="Saudi Arabia Division 1",Al Saqer vs Hajer | 19:20 30/12 | Server 2
-https://live2.zktsva.app/live/294335.flv
+https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5f0fa2c7f5502f43700281d32ee636d2.png" group-title="Saudi Arabia Division 1",Damac vs Al-Jabalain | 19:40 30/12 | Server 1
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5f0fa2c7f5502f43700281d32ee636d2.png" group-title="Saudi Arabia Division 1",Damac vs Al-Jabalain | 19:40 30/12 | Server 2
+https://live2.zktsva.app/live/304565.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png" group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Ittihad Kalba FC | 19:55 30/12 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png" group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Ittihad Kalba FC | 19:55 30/12 | Server 2
+https://live2.zktsva.app/live/306290.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png" group-title="Jordan Premier League",Al-Baqaa vs Shabab Al Ordon | 20:00 30/12 | Server 1
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png" group-title="Jordan Premier League",Al-Baqaa vs Shabab Al Ordon | 20:00 30/12 | Server 2
@@ -119,10 +143,18 @@ https://live2.zktsva.app/live/795819.flv
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8f6a96375a4c1fb7540460af4bd51c27.png" group-title="Iraq Stars League",Al-Mina'a SC vs Al Shorta | 20:30 30/12 | Server 2
 https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e705b2f0f397a980fc71a0529cb972f8.png" group-title="Iraq Stars League",Al-Naft SC vs Al Zawraa SC | 20:30 30/12 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e705b2f0f397a980fc71a0529cb972f8.png" group-title="Iraq Stars League",Al-Naft SC vs Al Zawraa SC | 20:30 30/12 | Server 2
+https://live2.zktsva.app/live/301263.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png" group-title="Saudi Arabia Division 1",Al-Adalah vs Al Zulfi | 21:40 30/12 | Server 1
-https://live2.zktsva.app/live/294335.m3u8
+https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png" group-title="Saudi Arabia Division 1",Al-Adalah vs Al Zulfi | 21:40 30/12 | Server 2
-https://live2.zktsva.app/live/294335.flv
+https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Jazira(UAE) vs Baniyas Club | 22:45 30/12 | Server 1
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Jazira(UAE) vs Baniyas Club | 22:45 30/12 | Server 2
+https://live2.zktsva.app/live/301238.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d73fc6a782904bb6819be4e0e86e8a55.png" group-title="Jordan Premier League",Al-Faisaly Amman vs Al-Salt | 23:00 30/12 | Server 1
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d73fc6a782904bb6819be4e0e86e8a55.png" group-title="Jordan Premier League",Al-Faisaly Amman vs Al-Salt | 23:00 30/12 | Server 2
@@ -131,14 +163,26 @@ https://live2.zktsva.app/live/931452.flv
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/27e1bfe40810453c59c7cd66fffd2418.png" group-title="Iraq Stars League",Al Quwa Al Jawiya vs Al Jolan SC | 23:00 30/12 | Server 2
 https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6f91701f884b7dca335d35a1700988ba.png" group-title="Iraq Stars League",Newroz SC(IRQ) vs Erbil SC | 23:00 30/12 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6f91701f884b7dca335d35a1700988ba.png" group-title="Iraq Stars League",Newroz SC(IRQ) vs Erbil SC | 23:00 30/12 | Server 2
+https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d632de160f51426f9734594901c1d021.png" group-title="Liga Portugal 2",SL Benfica B vs Sporting CP B | 01:00 31/12 | Server 1
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d632de160f51426f9734594901c1d021.png" group-title="Liga Portugal 2",SL Benfica B vs Sporting CP B | 01:00 31/12 | Server 2
 https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png" group-title="Liga Portugal 2",Feirense vs CD Tondela | 01:00 31/12 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png" group-title="Liga Portugal 2",Feirense vs CD Tondela | 01:00 31/12 | Server 2
+https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png" group-title="English Premier League",Crystal Palace vs Bournemouth AFC | 02:30 31/12 | Server 1
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png" group-title="English Premier League",Crystal Palace vs Bournemouth AFC | 02:30 31/12 | Server 2
 https://live2.zktsva.app/live/931452.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="English Premier League",Fulham vs Arsenal | 02:30 31/12 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="English Premier League",Fulham vs Arsenal | 02:30 31/12 | Server 2
+https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="English Premier League",Manchester United vs Sunderland | 02:30 31/12 | Server 1
 https://live2.zktsva.app/live/097815.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="English Premier League",Manchester United vs Sunderland | 02:30 31/12 | Server 2
@@ -147,10 +191,18 @@ https://live2.zktsva.app/live/097815.flv
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7d4b8f9a64624fa5bc64080b6f137780.png" group-title="English Premier League",Newcastle United vs Nottingham Forest | 02:30 31/12 | Server 2
 https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Brentford | 02:30 31/12 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png" group-title="English Premier League",Coventry City vs Brentford | 02:30 31/12 | Server 2
+https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/39a72341d47b12221f9f959e52725d63.png" group-title="Scottish Premiership",Dundee United vs Celtic FC | 02:45 31/12 | Server 1
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/39a72341d47b12221f9f959e52725d63.png" group-title="Scottish Premiership",Dundee United vs Celtic FC | 02:45 31/12 | Server 2
+https://live2.zktsva.app/live/741294.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="Scottish Premiership",Rangers F.C. vs Dundee F.C. | 02:45 31/12 | Server 1
-https://live2.zktsva.app/live/795819.m3u8
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="Scottish Premiership",Rangers F.C. vs Dundee F.C. | 02:45 31/12 | Server 2
-https://live2.zktsva.app/live/795819.flv
+https://live2.zktsva.app/live/307240.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png" group-title="English Premier League",Aston Villa vs Liverpool | 03:15 31/12 | Server 1
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png" group-title="English Premier League",Aston Villa vs Liverpool | 03:15 31/12 | Server 2
@@ -159,6 +211,10 @@ https://live2.zktsva.app/live/304565.flv
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/08a5f0316b334cf59f2f76e2266e90c3.png" group-title="English Premier League",Ipswich Town vs Chelsea | 03:15 31/12 | Server 2
 https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png" group-title="Portuguese Primeria Liga",Estoril vs Alverca | 03:15 31/12 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png" group-title="Portuguese Primeria Liga",Estoril vs Alverca | 03:15 31/12 | Server 2
+https://live2.zktsva.app/live/301263.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55233b8d9e0c1a7348ec42d02a2bd219.png" group-title="Australia W-League",Central Coast Mariners Women vs Melbourne City Women | 12:15 31/12 | Server 1
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55233b8d9e0c1a7348ec42d02a2bd219.png" group-title="Australia W-League",Central Coast Mariners Women vs Melbourne City Women | 12:15 31/12 | Server 2
@@ -172,9 +228,21 @@ https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/503629cb50e65ea10e315fbf852fc9c5.png" group-title="Portuguese Cup",FC Felgueiras vs CF Estrela Amadora SAD | 18:00 31/12 | Server 2
 https://live2.zktsva.app/live/303098.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/21f6e246791eccf1b9b3822f8d08c8d4.png" group-title="Iraq Stars League",Al Karkh vs Zakho SC | 18:15 31/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
+https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/21f6e246791eccf1b9b3822f8d08c8d4.png" group-title="Iraq Stars League",Al Karkh vs Zakho SC | 18:15 31/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
+https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9caad51b2ffaa96e1e3e8fb1f88a6fc9.png" group-title="Jordan Premier League",Dogra FC vs Al-Ramtha SC | 19:00 31/12 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9caad51b2ffaa96e1e3e8fb1f88a6fc9.png" group-title="Jordan Premier League",Dogra FC vs Al-Ramtha SC | 19:00 31/12 | Server 2
+https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png" group-title="Egyptian Scores Cup",Zamalek SC vs Enppi | 20:00 31/12 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png" group-title="Egyptian Scores Cup",Zamalek SC vs Enppi | 20:00 31/12 | Server 2
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png" group-title="Egyptian Scores Cup",Pyramids FC vs Bank El Ahly | 20:00 31/12 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png" group-title="Egyptian Scores Cup",Pyramids FC vs Bank El Ahly | 20:00 31/12 | Server 2
+https://live2.zktsva.app/live/301263.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/381dd852484f06350b771097612cf08e.png" group-title="Saudi Professional League",Al Ettifaq vs Al Fayha | 20:10 31/12 | Server 1
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/381dd852484f06350b771097612cf08e.png" group-title="Saudi Professional League",Al Ettifaq vs Al Fayha | 20:10 31/12 | Server 2
@@ -183,11 +251,95 @@ https://live2.zktsva.app/live/931452.flv
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/771fa17ef16aa90cf6b7c4fab7a5d2ce.png" group-title="Iraq Stars League",Al Gharraf vs Al Karma | 20:30 31/12 | Server 2
 https://live2.zktsva.app/live/795819.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7befd62affd9e077714c9942164be43c.png" group-title="Iraq Stars League",Duhok SC vs Al-Kahraba Club | 21:00 31/12 | Server 1
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7befd62affd9e077714c9942164be43c.png" group-title="Iraq Stars League",Duhok SC vs Al-Kahraba Club | 21:00 31/12 | Server 2
+https://live2.zktsva.app/live/301238.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f68cdd9a1511a39c64d451766c30c3bf.png" group-title="Saudi Professional League",Al Kholood vs Al Hazem | 22:10 31/12 | Server 1
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f68cdd9a1511a39c64d451766c30c3bf.png" group-title="Saudi Professional League",Al Kholood vs Al Hazem | 22:10 31/12 | Server 2
 https://live2.zktsva.app/live/304565.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/abd6b953cb787f0861256a3336c1bc2b.png" group-title="Iraq Stars League",Naft Missan vs Karbala'a | 23:00 31/12 | Server 1
-https://live2.zktsva.app/live/289650.m3u8
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/abd6b953cb787f0861256a3336c1bc2b.png" group-title="Iraq Stars League",Naft Missan vs Karbala'a | 23:00 31/12 | Server 2
+https://live2.zktsva.app/live/741294.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="Saudi Professional League",Al Ittihad vs Al Taawoun | 00:00 01/01 | Server 1
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="Saudi Professional League",Al Ittihad vs Al Taawoun | 00:00 01/01 | Server 2
+https://live2.zktsva.app/live/931452.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6eae40b446299cfb06316430ae387475.png" group-title="Australia A-League",Auckland FC vs Adelaide United | 11:00 01/01 | Server 1
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6eae40b446299cfb06316430ae387475.png" group-title="Australia A-League",Auckland FC vs Adelaide United | 11:00 01/01 | Server 2
+https://live2.zktsva.app/live/741294.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Gamba Osaka | 11:45 01/01 | Server 1
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Gamba Osaka | 11:45 01/01 | Server 2
+https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png" group-title="Australia W-League",Newcastle Jets Women vs Wellington Phoenix Women | 13:00 01/01 | Server 1
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png" group-title="Australia W-League",Newcastle Jets Women vs Wellington Phoenix Women | 13:00 01/01 | Server 2
+https://live2.zktsva.app/live/304565.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png" group-title="Chinese Hong Kong Premier League",North District vs Eastern SC | 14:00 01/01 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png" group-title="Chinese Hong Kong Premier League",North District vs Eastern SC | 14:00 01/01 | Server 2
+https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="Australia A-League",Western Sydney Wanderers FC vs Macarthur FC | 15:00 01/01 | Server 1
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="Australia A-League",Western Sydney Wanderers FC vs Macarthur FC | 15:00 01/01 | Server 2
+https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0ae228b68fbaf8bb4accc5fafe482a43.png" group-title="English Football League Championship",Millwall vs Wolverhampton Wanderers | 19:30 01/01 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0ae228b68fbaf8bb4accc5fafe482a43.png" group-title="English Football League Championship",Millwall vs Wolverhampton Wanderers | 19:30 01/01 | Server 2
+https://live2.zktsva.app/live/795819.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a98a96581615b55fc4ea927d73036ae4.png" group-title="Saudi Professional League",Abha vs Al Fateh | 19:50 01/01 | Server 1
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a98a96581615b55fc4ea927d73036ae4.png" group-title="Saudi Professional League",Abha vs Al Fateh | 19:50 01/01 | Server 2
 https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1ae9f165a8fa40723f6524dd0e5de714.png" group-title="Iraq Stars League",Ghaz Al Shamal vs Diyala | 20:30 01/01 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1ae9f165a8fa40723f6524dd0e5de714.png" group-title="Iraq Stars League",Ghaz Al Shamal vs Diyala | 20:30 01/01 | Server 2
+https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png" group-title="Saudi Professional League",Neom SC vs Al Ahli SC | 21:00 01/01 | Server 1
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png" group-title="Saudi Professional League",Neom SC vs Al Ahli SC | 21:00 01/01 | Server 2
+https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/028b628544b64ba8a37e771161c90b9a.png" group-title="English Football League Championship",Birmingham City vs Portsmouth | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/028b628544b64ba8a37e771161c90b9a.png" group-title="English Football League Championship",Birmingham City vs Portsmouth | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e76b7c07aa13158e4041c101a87578dc.png" group-title="English Football League Championship",Bristol City vs West Ham United | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e76b7c07aa13158e4041c101a87578dc.png" group-title="English Football League Championship",Bristol City vs West Ham United | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31cb07e323671e2442b8cb2a2e26693d.png" group-title="English Football League Championship",Derby County vs Blackburn Rovers | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31cb07e323671e2442b8cb2a2e26693d.png" group-title="English Football League Championship",Derby County vs Blackburn Rovers | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/86362a528ef9467c95b080d25444fc82.png" group-title="English Football League Championship",Middlesbrough vs Preston North End | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/86362a528ef9467c95b080d25444fc82.png" group-title="English Football League Championship",Middlesbrough vs Preston North End | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/86e6dba4cdc98b1dda1d25ea7d9eebfe.png" group-title="English Football League Championship",Norwich City vs Lincoln City | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/86e6dba4cdc98b1dda1d25ea7d9eebfe.png" group-title="English Football League Championship",Norwich City vs Lincoln City | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31f7d5503f385d972d51ec447809a8a4.png" group-title="English Football League Championship",Watford vs Queens Park Rangers | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/31f7d5503f385d972d51ec447809a8a4.png" group-title="English Football League Championship",Watford vs Queens Park Rangers | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/795819.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8663a7bedcf20394242d069637e67219.png" group-title="English Football League Championship",West Bromwich Albion vs Stoke City | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8663a7bedcf20394242d069637e67219.png" group-title="English Football League Championship",West Bromwich Albion vs Stoke City | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png" group-title="English Football League Championship",Southampton vs Cardiff City | 22:00 01/01 | Server 1
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png" group-title="English Football League Championship",Southampton vs Cardiff City | 22:00 01/01 | Server 2
+https://live2.zktsva.app/live/741294.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png" group-title="Saudi Professional League",Al Nassr vs Al Hilal | 23:30 01/01 | Server 1
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png" group-title="Saudi Professional League",Al Nassr vs Al Hilal | 23:30 01/01 | Server 2
+https://live2.zktsva.app/live/126492.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png" group-title="Saudi Professional League",Al Nassr vs Al Hilal | 23:30 01/01 | Server 3
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png" group-title="Saudi Professional League",Al Nassr vs Al Hilal | 23:30 01/01 | Server 4
+https://live2.zktsva.app/live/931452.flv
