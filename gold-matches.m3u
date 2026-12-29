@@ -1,51 +1,27 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png" group-title="Saudi Arabia Division 1",Al Bukayriyah vs Al Najma(KSA) | 19:25 29/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png" group-title="Saudi Arabia Division 1",Al Bukayriyah vs Al Najma(KSA) | 19:25 29/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png" group-title="Saudi Arabia Division 1",Al Okhdood vs Al-Orobah FC | 19:45 29/12 | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png" group-title="Saudi Arabia Division 1",Al Okhdood vs Al-Orobah FC | 19:45 29/12 | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f1eb0a2465dd34309c64d113ce0c9b96.png" group-title="United Arab Emirates Adnoc Pro-League",Dubai United vs Khor Fakkan SSC | 19:55 29/12 | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f1eb0a2465dd34309c64d113ce0c9b96.png" group-title="United Arab Emirates Adnoc Pro-League",Dubai United vs Khor Fakkan SSC | 19:55 29/12 | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c471de7682d1c900df7981bb2cf6536c.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Sharjah vs Al-Nasr Dubai | 19:55 29/12 | Server 1
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c471de7682d1c900df7981bb2cf6536c.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Sharjah vs Al-Nasr Dubai | 19:55 29/12 | Server 2
-https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/37fcff6ce887475329b046767bb348a0.png" group-title="Jordan Premier League",Al-Arabi(JOR) vs Al-Hussein SC (Irbid) | 20:00 29/12 | Server 1
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/37fcff6ce887475329b046767bb348a0.png" group-title="Jordan Premier League",Al-Arabi(JOR) vs Al-Hussein SC (Irbid) | 20:00 29/12 | Server 2
-https://live2.zktsva.app/live/795819.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55e8601d10f37d8cb2cc785cccf1a933.png" group-title="Sudanese Premier League",Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher | 20:00 29/12 | Server 1
-https://live2.zktsva.app/live/796315.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55e8601d10f37d8cb2cc785cccf1a933.png" group-title="Sudanese Premier League",Al Shorta Club Al Qadarif vs Al Hilal ESC El Fasher | 20:00 29/12 | Server 2
-https://live2.zktsva.app/live/796315.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png" group-title="Egyptian Premier League",Wadi Degla SC vs Asyut Petroleum | 22:00 29/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png" group-title="Egyptian Premier League",Wadi Degla SC vs Asyut Petroleum | 22:00 29/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png" group-title="Egyptian Premier League",Tala'ea El Gaish vs Ceramica Cleopatra FC | 22:00 29/12 | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png" group-title="Egyptian Premier League",Tala'ea El Gaish vs Ceramica Cleopatra FC | 22:00 29/12 | Server 2
-https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png" group-title="Iraq Stars League",Al Talaba vs Mosul FC | 22:00 29/12 | Server 1
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png" group-title="Iraq Stars League",Al Talaba vs Mosul FC | 22:00 29/12 | Server 2
-https://live2.zktsva.app/live/931452.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png" group-title="Saudi Arabia Division 1",Al Wehda Mecca vs Jeddah Sports Club | 22:25 29/12 | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png" group-title="Saudi Arabia Division 1",Al Wehda Mecca vs Jeddah Sports Club | 22:25 29/12 | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8fc6d1f4c53e4205860341ed9214c6fc.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Ain FC vs Ajman | 22:45 29/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8fc6d1f4c53e4205860341ed9214c6fc.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Ain FC vs Ajman | LIVE | Hiệp 1: 29' | Server 1
 https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8fc6d1f4c53e4205860341ed9214c6fc.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Ain FC vs Ajman | 22:45 29/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8fc6d1f4c53e4205860341ed9214c6fc.png" group-title="United Arab Emirates Adnoc Pro-League",Al-Ain FC vs Ajman | LIVE | Hiệp 1: 29' | Server 2
 https://live2.zktsva.app/live/304565.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png" group-title="Jordan Premier League",Al Wehdat vs Al-Jazeera | 23:00 29/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png" group-title="Egyptian Premier League",Wadi Degla SC vs Asyut Petroleum | LIVE | Hiệp 2: 59' | Server 1
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png" group-title="Egyptian Premier League",Wadi Degla SC vs Asyut Petroleum | LIVE | Hiệp 2: 59' | Server 2
+https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png" group-title="Egyptian Premier League",Tala'ea El Gaish vs Ceramica Cleopatra FC | LIVE | Hiệp 2: 59' | Server 1
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png" group-title="Egyptian Premier League",Tala'ea El Gaish vs Ceramica Cleopatra FC | LIVE | Hiệp 2: 59' | Server 2
+https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png" group-title="Iraq Stars League",Al Talaba vs Mosul FC | LIVE | Hiệp 2: 59' | Server 1
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png" group-title="Iraq Stars League",Al Talaba vs Mosul FC | LIVE | Hiệp 2: 59' | Server 2
+https://live2.zktsva.app/live/931452.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png" group-title="Saudi Arabia Division 1",Al Wehda Mecca vs Jeddah Sports Club | LIVE | Hiệp 1: 49' | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png" group-title="Saudi Arabia Division 1",Al Wehda Mecca vs Jeddah Sports Club | LIVE | Hiệp 1: 49' | Server 2
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png" group-title="Jordan Premier League",Al Wehdat vs Al-Jazeera | LIVE | Hiệp 1: 14' | Server 1
 https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png" group-title="Jordan Premier League",Al Wehdat vs Al-Jazeera | 23:00 29/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png" group-title="Jordan Premier League",Al Wehdat vs Al-Jazeera | LIVE | Hiệp 1: 14' | Server 2
 https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ff3405dcbfeb41f60dc62085607be3a2.png" group-title="Algerian Ligue Professionnelle 1",CR Temouchent vs USM Alger | 23:45 29/12 | Server 1
 https://live2.zktsva.app/live/301263.m3u8
@@ -135,6 +111,10 @@ https://live2.zktsva.app/live/304565.flv
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png" group-title="United Arab Emirates Adnoc Pro-League",Shabab Al Ahli vs Ittihad Kalba FC | 19:55 30/12 | Server 2
 https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/11e267b7226446ba8fb5b244f4966c9e.png" group-title="United Arab Emirates Adnoc Pro-League",Al Wahda(UAE) vs Hatta | Hoãn | Server 1
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/11e267b7226446ba8fb5b244f4966c9e.png" group-title="United Arab Emirates Adnoc Pro-League",Al Wahda(UAE) vs Hatta | Hoãn | Server 2
+https://live2.zktsva.app/live/931452.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png" group-title="Jordan Premier League",Al-Baqaa vs Shabab Al Ordon | 20:00 30/12 | Server 1
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png" group-title="Jordan Premier League",Al-Baqaa vs Shabab Al Ordon | 20:00 30/12 | Server 2
@@ -168,9 +148,9 @@ https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6f91701f884b7dca335d35a1700988ba.png" group-title="Iraq Stars League",Newroz SC(IRQ) vs Erbil SC | 23:00 30/12 | Server 2
 https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d632de160f51426f9734594901c1d021.png" group-title="Liga Portugal 2",SL Benfica B vs Sporting CP B | 01:00 31/12 | Server 1
-https://live2.zktsva.app/live/303098.m3u8
+https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d632de160f51426f9734594901c1d021.png" group-title="Liga Portugal 2",SL Benfica B vs Sporting CP B | 01:00 31/12 | Server 2
-https://live2.zktsva.app/live/303098.flv
+https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png" group-title="Liga Portugal 2",Feirense vs CD Tondela | 01:00 31/12 | Server 1
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/be84edd17fd580398436358e297c60e7.png" group-title="Liga Portugal 2",Feirense vs CD Tondela | 01:00 31/12 | Server 2
@@ -180,9 +160,9 @@ https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png" group-title="English Premier League",Crystal Palace vs Bournemouth AFC | 02:30 31/12 | Server 2
 https://live2.zktsva.app/live/931452.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="English Premier League",Fulham vs Arsenal | 02:30 31/12 | Server 1
-https://live2.zktsva.app/live/795819.m3u8
+https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png" group-title="English Premier League",Fulham vs Arsenal | 02:30 31/12 | Server 2
-https://live2.zktsva.app/live/795819.flv
+https://live2.zktsva.app/live/303098.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="English Premier League",Manchester United vs Sunderland | 02:30 31/12 | Server 1
 https://live2.zktsva.app/live/097815.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png" group-title="English Premier League",Manchester United vs Sunderland | 02:30 31/12 | Server 2
@@ -255,14 +235,14 @@ https://live2.zktsva.app/live/795819.flv
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/7befd62affd9e077714c9942164be43c.png" group-title="Iraq Stars League",Duhok SC vs Al-Kahraba Club | 21:00 31/12 | Server 2
 https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/abd6b953cb787f0861256a3336c1bc2b.png" group-title="Iraq Stars League",Naft Missan vs Karbala'a | 22:00 31/12 | Server 1
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/abd6b953cb787f0861256a3336c1bc2b.png" group-title="Iraq Stars League",Naft Missan vs Karbala'a | 22:00 31/12 | Server 2
+https://live2.zktsva.app/live/741294.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f68cdd9a1511a39c64d451766c30c3bf.png" group-title="Saudi Professional League",Al Kholood vs Al Hazem | 22:10 31/12 | Server 1
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f68cdd9a1511a39c64d451766c30c3bf.png" group-title="Saudi Professional League",Al Kholood vs Al Hazem | 22:10 31/12 | Server 2
 https://live2.zktsva.app/live/304565.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/abd6b953cb787f0861256a3336c1bc2b.png" group-title="Iraq Stars League",Naft Missan vs Karbala'a | 23:00 31/12 | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/abd6b953cb787f0861256a3336c1bc2b.png" group-title="Iraq Stars League",Naft Missan vs Karbala'a | 23:00 31/12 | Server 2
-https://live2.zktsva.app/live/741294.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="Saudi Professional League",Al Ittihad vs Al Taawoun | 00:00 01/01 | Server 1
 https://live2.zktsva.app/live/931452.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="Saudi Professional League",Al Ittihad vs Al Taawoun | 00:00 01/01 | Server 2
