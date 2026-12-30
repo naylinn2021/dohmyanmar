@@ -6,10 +6,11 @@
 <meta name="theme-color" content="#090a0d">
 <title>GOLD PREMIUM PLAYER</title>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flv.js@1.6.2/dist/flv.min.js"></script>
 <style>
 :root{--gold:#d9ad45;--gold2:#ffdf82;--bg:#08090c;--panel:#111318;--muted:#9b9da5}
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:var(--bg);color:#fff;font-family:Arial,"Noto Sans Myanmar",sans-serif}body{display:flex;align-items:center;justify-content:center}button{font:inherit;color:inherit;border:1px solid #5b4820;background:#17191f;border-radius:9px;padding:9px 13px;cursor:pointer}button:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}#app{width:100%;max-width:1100px;padding:14px;display:flex;flex-direction:column;gap:12px}.head{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:clamp(17px,3vw,25px);font-weight:900;letter-spacing:1.5px;color:var(--gold2);text-shadow:0 1px 12px #7a571d}.status{font-size:12px;color:var(--muted)}#stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border:1px solid #4a3b1e;border-radius:12px;overflow:hidden}video{width:100%;height:100%;display:block;object-fit:contain;background:#000}#message{position:absolute;left:12px;right:12px;top:12px;text-align:center;color:#fff;background:#0009;border-radius:8px;padding:8px;font-size:14px;pointer-events:none}#play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;font-size:26px;background:#0009;border:1px solid var(--gold);color:var(--gold2)}#controls{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:8px;padding:35px 10px 10px;background:linear-gradient(transparent,#000d);flex-wrap:wrap}#controls button{padding:8px 11px;font-size:13px}#time{font-variant-numeric:tabular-nums;font-size:12px;color:#ddd}.grow{flex:1}.hint{font-size:12px;color:var(--muted);text-align:center}.gold{color:var(--gold2)}#stage.fit video{object-fit:contain}#stage.crop video{object-fit:cover}#stage.stretch video{object-fit:fill}#stage:fullscreen{width:100vw;height:100vh;aspect-ratio:auto;border:0;border-radius:0}#stage:fullscreen video{object-fit:contain}#stage.fakefs{position:fixed;inset:0;z-index:9999;width:100vw;height:100dvh;aspect-ratio:auto;border:0;border-radius:0}#stage.fakefs video{object-fit:contain}#stage.hide-controls #controls{opacity:0;pointer-events:none}#stage.hide-controls #play{opacity:0;pointer-events:none}
-@media(max-width:600px){#app{padding:8px;gap:9px}#stage{border-radius:8px}#controls{gap:5px;padding:27px 6px 7px}#controls button{font-size:11px;padding:7px 8px}#message{font-size:12px}}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;min-height:100%;background:var(--bg);color:#fff;font-family:Arial,"Noto Sans Myanmar",sans-serif}body{display:flex;align-items:center;justify-content:center}button{font:inherit;color:inherit;border:1px solid #80652b;background:#17191f;border-radius:9px;padding:10px 14px;cursor:pointer;touch-action:manipulation}button:focus,button:focus-visible{outline:3px solid var(--gold2);outline-offset:3px;background:#302817}#app{width:100%;max-width:1200px;padding:14px;display:flex;flex-direction:column;gap:12px}.head{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-size:clamp(17px,3vw,25px);font-weight:900;letter-spacing:1.5px;color:var(--gold2);text-shadow:0 1px 12px #7a571d}.status{font-size:12px;color:var(--muted)}#stage{position:relative;width:100%;aspect-ratio:16/9;background:#000;border:1px solid #4a3b1e;border-radius:12px;overflow:hidden}video{width:100%;height:100%;display:block;object-fit:contain;background:#000}#message{position:absolute;left:12px;right:12px;top:12px;text-align:center;color:#fff;background:#000b;border-radius:8px;padding:9px;font-size:14px;pointer-events:none;z-index:2}#play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;font-size:27px;background:#000b;border:1px solid var(--gold);color:var(--gold2);z-index:3}#controls{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:9px;padding:38px 12px 12px;background:linear-gradient(transparent,#000e);flex-wrap:wrap;z-index:4}#controls button{padding:10px 14px;font-size:14px;min-height:42px}#time{font-variant-numeric:tabular-nums;font-size:12px;color:#ddd}.grow{flex:1}.hint{font-size:12px;color:var(--muted);text-align:center}#stage.fit video{object-fit:contain}#stage.crop video{object-fit:cover}#stage.stretch video{object-fit:fill}#stage:fullscreen{width:100vw;height:100vh;aspect-ratio:auto;border:0;border-radius:0}#stage:fullscreen video{object-fit:contain}#stage.fakefs{position:fixed;inset:0;z-index:9999;width:100vw;height:100dvh;aspect-ratio:auto;border:0;border-radius:0}#stage.fakefs video{object-fit:contain}#stage.hide-controls #controls{opacity:0;pointer-events:none}#stage.hide-controls #play{opacity:0;pointer-events:none}#stage.tv-mode #controls button{min-width:78px;font-size:15px}#stage.tv-mode #controls button:focus{transform:scale(1.06)}
+@media(max-width:600px){#app{padding:8px;gap:9px}#stage{border-radius:8px}#controls{gap:5px;padding:27px 6px 7px}#controls button{font-size:11px;padding:7px 8px;min-height:36px}#message{font-size:12px}}
 </style>
 </head>
 <body>
@@ -20,56 +21,83 @@
   <div id="message">Stream ကို စတင်ဖွင့်နေပါသည်…</div>
   <button id="play" aria-label="Play or pause">▶</button>
   <div id="controls">
-   <button id="back" title="Previous page">← Back</button>
-   <button id="toggle">Ⅱ Pause</button>
+   <button id="back" title="Back">← Back</button>
+   <button id="toggle">▶ Play</button>
    <span id="time">LIVE</span><span class="grow"></span>
    <button id="size">Fit</button>
    <button id="full">Fullscreen</button>
   </div>
  </section>
- <div class="hint">Remote: OK / Enter = Play · F = Fullscreen · Z = Fit / Crop / Stretch · Back = Exit</div>
+ <div class="hint">TV Remote: Arrow = Select · OK / Enter = Activate · Back = Exit · F = Fullscreen · Z = Fit / Crop / Stretch</div>
 </main>
 <script>
 (()=>{
  const video=document.getElementById('video'),stage=document.getElementById('stage');
  const message=document.getElementById('message'),status=document.getElementById('status');
  const playBtn=document.getElementById('play'),toggleBtn=document.getElementById('toggle'),sizeBtn=document.getElementById('size');
- let hls=null,hideTimer=null,modeIndex=0;
+ const controls=[...document.querySelectorAll('#controls button')];
+ let hls=null,flv=null,hideTimer=null,modeIndex=0,tryingFlv=false,streamKind='';
  const modes=[['fit','Fit'],['crop','Crop'],['stretch','Stretch']];
  const params=new URLSearchParams(location.search);
  const stream=params.get('src')||params.get('url')||'';
  function say(t){message.textContent=t;message.style.display=t?'block':'none'}
- function clean(){if(hls){hls.destroy();hls=null}video.pause();video.removeAttribute('src');video.load()}
- function failed(){status.textContent='ERROR';say('Stream ဖွင့်မရပါ။ URL သို့မဟုတ် stream ခွင့်ပြုချက်ကို စစ်ဆေးပါ။');playBtn.style.display='block'}
+ function destroyPlayers(){if(hls){try{hls.destroy()}catch(_){}hls=null}if(flv){try{flv.pause();flv.unload();flv.detachMediaElement();flv.destroy()}catch(_){}flv=null}}
+ function clean(){destroyPlayers();video.pause();video.removeAttribute('src');video.load();tryingFlv=false;streamKind=''}
+ function failed(detail){status.textContent='ERROR';say(detail||'Stream ဖွင့်မရပါ။ URL၊ CORS သို့မဟုတ် stream ခွင့်ပြုချက်ကို စစ်ဆေးပါ။');playBtn.style.display='block'}
+ function playNow(){video.play().catch(()=>{say('Play ခလုတ် သို့မဟုတ် Remote OK ကို နှိပ်ပါ။');playBtn.style.display='block'})}
+ function startFlv(url){
+  if(!window.flvjs||!flvjs.isSupported()){failed('ဒီ Browser မှာ FLV playback မထောက်ပံ့ပါ။');return}
+  destroyPlayers();streamKind='FLV';status.textContent='FLV LOADING';say('FLV stream ကို ချိတ်ဆက်နေပါသည်…');
+  try{flv=flvjs.createPlayer({type:'flv',url,isLive:true,hasAudio:true,hasVideo:true},{enableWorker:true,enableStashBuffer:false,stashInitialSize:128});flv.attachMediaElement(video);flv.on(flvjs.Events.ERROR,()=>failed('FLV stream ဖွင့်မရပါ။ CORS၊ codec သို့မဟုတ် server ခွင့်ပြုချက်ကို စစ်ဆေးပါ။'));flv.load();playNow()}catch(e){failed('FLV Player စတင်မရပါ။')}
+ }
+ function startHls(url){
+  if(window.Hls&&Hls.isSupported()){
+   hls=new Hls({enableWorker:true,maxBufferLength:20,maxMaxBufferLength:40,backBufferLength:30,capLevelToPlayerSize:true});
+   hls.loadSource(url);hls.attachMedia(video);
+   hls.on(Hls.Events.MANIFEST_PARSED,playNow);
+   hls.on(Hls.Events.ERROR,(_,data)=>{if(!data.fatal)return;if(!tryingFlv){tryingFlv=true;startFlv(url)}else failed()});
+  }else if(video.canPlayType('application/vnd.apple.mpegurl')){video.src=url;playNow()}
+  else{failed('ဒီ Browser မှာ HLS playback မထောက်ပံ့ပါ။')}
+ }
  function start(url){
   if(!url){status.textContent='NO URL';say('Stream URL မတွေ့ပါ။ Gold Matches စာမျက်နှာမှ ပွဲတစ်ပွဲကို ရွေးပါ။');return}
   clean();status.textContent='LOADING';say('ချိတ်ဆက်နေပါသည်…');
-  let u=url; if(location.protocol==='https:'&&u.startsWith('http:'))u='https:'+u.slice(5);
-  if(window.Hls&&Hls.isSupported()&&!/\.(mp4|webm|mkv|mp3|aac)(\?|#|$)/i.test(u)){
-   hls=new Hls({enableWorker:true,maxBufferLength:20,maxMaxBufferLength:40,backBufferLength:30,capLevelToPlayerSize:true});
-   hls.loadSource(u);hls.attachMedia(video);
-   hls.on(Hls.Events.MANIFEST_PARSED,()=>video.play().catch(()=>{say('Play ခလုတ်ကို နှိပ်ပါ။');playBtn.style.display='block'}));
-   hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)failed()});
-  }else if(video.canPlayType('application/vnd.apple.mpegurl')||/\.(mp4|webm|mkv|mp3|aac)(\?|#|$)/i.test(u)){
-   video.src=u;video.play().catch(()=>{say('Play ခလုတ်ကို နှိပ်ပါ။');playBtn.style.display='block'});
-  }else{failed();return}
-  setTimeout(()=>{if(video.readyState<2&&status.textContent==='LOADING')failed()},20000);
+  let u=url;if(location.protocol==='https:'&&u.startsWith('http:'))u='https:'+u.slice(5);
+  let pathname='';try{const parsed=new URL(u);pathname=(parsed.pathname+'?'+parsed.search).toLowerCase()}catch(_){pathname=u.toLowerCase()}
+  const isFlv=/\.flv(?:$|[?#&])/.test(pathname)||/[?&](?:format|type)=flv(?:&|$)/.test(pathname);
+  const isDirect=/\.(?:mp4|webm|mp3|aac)(?:$|[?#&])/.test(pathname);
+  if(isFlv){startFlv(u)}else if(isDirect){streamKind='DIRECT';video.src=u;playNow()}else{streamKind='HLS';startHls(u)}
+  setTimeout(()=>{if(video.readyState<2&&status.textContent.includes('LOADING'))failed('Stream တုံ့ပြန်မှု မရသေးပါ။ URL သို့မဟုတ် server ကို စစ်ဆေးပါ။')},25000);
  }
- function playPause(){if(!video.src&&!hls){start(stream);return}if(video.paused)video.play().catch(()=>say('Play ခလုတ်ကို နှိပ်ပါ။'));else video.pause()}
+ function playPause(){if(!video.currentSrc&&!hls&&!flv){start(stream);return}if(video.paused)playNow();else video.pause()}
  function cycleSize(){modeIndex=(modeIndex+1)%modes.length;stage.classList.remove('fit','crop','stretch');stage.classList.add(modes[modeIndex][0]);sizeBtn.textContent=modes[modeIndex][1]}
- async function fullscreen(){try{if(document.fullscreenElement){await document.exitFullscreen()}else if(stage.requestFullscreen){await stage.requestFullscreen();try{await screen.orientation.lock('landscape')}catch(_){}}else{stage.classList.toggle('fakefs')}}catch(_){stage.classList.toggle('fakefs')}}
- function showControls(){stage.classList.remove('hide-controls');clearTimeout(hideTimer);if(!video.paused)hideTimer=setTimeout(()=>stage.classList.add('hide-controls'),3500)}
- video.addEventListener('playing',()=>{status.textContent='LIVE';say('');playBtn.style.display='none';toggleBtn.textContent='Ⅱ Pause';showControls()});
+ async function fullscreen(){try{if(document.fullscreenElement){await document.exitFullscreen()}else if(stage.requestFullscreen){await stage.requestFullscreen();try{await screen.orientation.lock('landscape')}catch(_){}}else stage.classList.toggle('fakefs')}catch(_){stage.classList.toggle('fakefs')}showControls()}
+ function goBack(){if(stage.classList.contains('fakefs')){stage.classList.remove('fakefs');showControls();return}if(document.fullscreenElement){document.exitFullscreen().catch(()=>{});return}if(history.length>1)history.back();else location.href='./'}
+ function showControls(){stage.classList.remove('hide-controls');clearTimeout(hideTimer);if(!video.paused)hideTimer=setTimeout(()=>stage.classList.add('hide-controls'),5000)}
+ video.addEventListener('playing',()=>{status.textContent=streamKind==='FLV'?'LIVE · FLV':'LIVE';say('');playBtn.style.display='none';toggleBtn.textContent='Ⅱ Pause';showControls()});
  video.addEventListener('pause',()=>{toggleBtn.textContent='▶ Play';playBtn.style.display='block';showControls()});
  video.addEventListener('waiting',()=>{status.textContent='BUFFERING';say('Buffering…')});
- video.addEventListener('error',()=>{if(video.currentSrc)failed()});
- video.addEventListener('click',playPause);
- playBtn.addEventListener('click',playPause);toggleBtn.addEventListener('click',playPause);sizeBtn.addEventListener('click',cycleSize);
- document.getElementById('full').addEventListener('click',fullscreen);
- document.getElementById('back').addEventListener('click',()=>{if(history.length>1)history.back();else location.href='./'});
+ video.addEventListener('error',()=>{if(video.currentSrc&&!flv&&!hls)failed()});
+ video.addEventListener('click',playPause);playBtn.addEventListener('click',playPause);toggleBtn.addEventListener('click',playPause);sizeBtn.addEventListener('click',cycleSize);
+ document.getElementById('full').addEventListener('click',fullscreen);document.getElementById('back').addEventListener('click',goBack);
  stage.addEventListener('pointermove',showControls);stage.addEventListener('pointerdown',showControls);
- document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement){try{screen.orientation.unlock()}catch(_){}}});
- document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(e.target.tagName))return; if(e.key==='f'||e.key==='F'){e.preventDefault();fullscreen()}else if(e.key==='z'||e.key==='Z'){cycleSize()}else if(e.key===' '||e.key==='Enter'||e.key==='MediaPlayPause'){e.preventDefault();playPause()}else if(e.key==='Escape'&&stage.classList.contains('fakefs'))stage.classList.remove('fakefs');else if(e.key==='Backspace'||e.key==='BrowserBack'){e.preventDefault();if(history.length>1)history.back();else location.href='./'}});
+ document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement){try{screen.orientation.unlock()}catch(_){}}showControls()});
+ document.addEventListener('keydown',e=>{
+  const key=e.key;
+  if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(key)){
+   stage.classList.add('tv-mode');showControls();
+   const active=document.activeElement;let index=controls.indexOf(active);
+   if(index<0)index=key==='ArrowRight'? -1:0;
+   if(key==='ArrowRight'||key==='ArrowDown')index=(index+1)%controls.length;
+   else index=(index-1+controls.length)%controls.length;
+   controls[index].focus();e.preventDefault();return;
+  }
+  if(/INPUT|TEXTAREA/.test(e.target.tagName))return;
+  if(key==='f'||key==='F'){e.preventDefault();fullscreen()}
+  else if(key==='z'||key==='Z'){cycleSize()}
+  else if(key===' '||key==='Enter'||key==='MediaPlayPause'){if(e.target===document.body||e.target===video){e.preventDefault();playPause()}}
+  else if(key==='Escape'||key==='Backspace'||key==='BrowserBack'||key==='GoBack'){e.preventDefault();goBack()}
+ });
  start(stream);
 })();
 </script>
