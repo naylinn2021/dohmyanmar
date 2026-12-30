@@ -1,12 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/acf9aab5d7335ccbbcff0e253ad35da0.png" group-title="Australia W-League",Brisbane Roar Women vs Perth Glory Women | 12:50 30/12 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/acf9aab5d7335ccbbcff0e253ad35da0.png" group-title="Australia W-League",Brisbane Roar Women vs Perth Glory Women | LIVE | Hiệp 2: 81' | Server 1
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/acf9aab5d7335ccbbcff0e253ad35da0.png" group-title="Australia W-League",Brisbane Roar Women vs Perth Glory Women | 12:50 30/12 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/acf9aab5d7335ccbbcff0e253ad35da0.png" group-title="Australia W-League",Brisbane Roar Women vs Perth Glory Women | LIVE | Hiệp 2: 81' | Server 2
 https://live2.zktsva.app/live/432017.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1621e12d6cea8b501e00dd2219ae7e8a.png" group-title="Thai League Cup",Ayutthaya FC vs Ratchaburi FC | 15:00 30/12 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1621e12d6cea8b501e00dd2219ae7e8a.png" group-title="Thai League Cup",Ayutthaya FC vs Ratchaburi FC | 15:00 30/12 | Server 2
-https://live2.zktsva.app/live/307240.flv
+https://live2.zktsva.app/live/306290.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1963b39a28bc14ed984423858194208e.png" group-title="Australia A-League",Brisbane Roar vs Perth Glory | 15:40 30/12 | Server 1
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1963b39a28bc14ed984423858194208e.png" group-title="Australia A-League",Brisbane Roar vs Perth Glory | 15:40 30/12 | Server 2
