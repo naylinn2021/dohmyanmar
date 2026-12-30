@@ -224,49 +224,43 @@ document.addEventListener("keydown",event=>{
   }
   if(key==="Enter"&&active&&active.tagName==="BUTTON"){event.preventDefault();active.click()}
 });
-/* Robust auto-hide controls: do not let retained mobile focus block hiding */
+/* TV AUTO-HIDE: playback hides the control panel after inactivity */
 const controlPanel=document.getElementById("controlPanel");
 let hideControlsTimer=null;
 
-function cancelHideTimer(){
-  if(hideControlsTimer){clearTimeout(hideControlsTimer);hideControlsTimer=null;}
-}
-function hideControlsNow(){
-  if(video.paused || document.fullscreenElement && controlPanel.contains(document.activeElement)){
-    /* Blur retained button focus so the TV panel can actually disappear. */
-    if(controlPanel.contains(document.activeElement) && document.activeElement.blur){
-      document.activeElement.blur();
-    }
+function hideControls(){
+  if(video.paused)return;
+  if(controlPanel.contains(document.activeElement) && document.activeElement.blur){
+    document.activeElement.blur();
   }
   controlPanel.classList.add("is-hidden");
 }
 function scheduleControlsHide(){
-  cancelHideTimer();
+  if(hideControlsTimer)clearTimeout(hideControlsTimer);
   if(video.paused)return;
-  hideControlsTimer=setTimeout(hideControlsNow,3000);
+  hideControlsTimer=setTimeout(hideControls,3500);
 }
 function showControls(){
   controlPanel.classList.remove("is-hidden");
   scheduleControlsHide();
 }
-function keepControlsVisible(){
-  cancelHideTimer();
+function pinControls(){
+  if(hideControlsTimer)clearTimeout(hideControlsTimer);
   controlPanel.classList.remove("is-hidden");
 }
 video.addEventListener("playing",showControls);
-video.addEventListener("pause",keepControlsVisible);
-video.addEventListener("ended",keepControlsVisible);
-video.addEventListener("pointermove",showControls);
+video.addEventListener("pause",pinControls);
+video.addEventListener("ended",pinControls);
+video.addEventListener("pointerdown",showControls);
 video.addEventListener("touchstart",showControls,{passive:true});
 video.addEventListener("click",showControls);
-controlPanel.addEventListener("pointermove",keepControlsVisible);
-controlPanel.addEventListener("click",()=>{
-  if(!video.paused)scheduleControlsHide();
-});
-controlPanel.addEventListener("focusin",keepControlsVisible);
-controlPanel.addEventListener("focusout",()=>{
-  if(!video.paused)scheduleControlsHide();
-});
+
+/* Any interaction reveals controls briefly, then hides them again. */
+controlPanel.addEventListener("pointerdown",showControls);
+controlPanel.addEventListener("touchstart",showControls,{passive:true});
+controlPanel.addEventListener("focusin",scheduleControlsHide);
+controlPanel.addEventListener("focusout",scheduleControlsHide);
+
 document.addEventListener("keydown",event=>{
   const key=event.key;
   if(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight","Enter"," ","MediaPlayPause","MediaPlay","MediaPause"].includes(key)){
@@ -274,12 +268,9 @@ document.addEventListener("keydown",event=>{
   }
 });
 document.addEventListener("fullscreenchange",()=>{
-  if(document.fullscreenElement){
-    showControls();
-  }else{
-    keepControlsVisible();
-    if(!video.paused)scheduleControlsHide();
-  }
+  if(document.fullscreenElement)showControls();
+  else if(video.paused)pinControls();
+  else scheduleControlsHide();
 });
 document.getElementById("volume").value=80;
 video.volume=.8;
