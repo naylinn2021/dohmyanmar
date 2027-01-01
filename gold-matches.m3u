@@ -1,24 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6eae40b446299cfb06316430ae387475.png" group-title="Australia A-League",Auckland FC vs Adelaide United | 11:00 01/01 | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6eae40b446299cfb06316430ae387475.png" group-title="Australia A-League",Auckland FC vs Adelaide United | 11:00 01/01 | Server 2
-https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Gamba Osaka | 11:45 01/01 | Server 1
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png" group-title="Japanese Emperor's Cup",Kashima Antlers vs Gamba Osaka | 11:45 01/01 | Server 2
-https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png" group-title="Australia W-League",Newcastle Jets Women vs Wellington Phoenix Women | 13:00 01/01 | Server 1
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png" group-title="Australia W-League",Newcastle Jets Women vs Wellington Phoenix Women | 13:00 01/01 | Server 2
-https://live2.zktsva.app/live/301263.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png" group-title="Chinese Hong Kong Premier League",North District vs Eastern SC | 14:00 01/01 | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png" group-title="Chinese Hong Kong Premier League",North District vs Eastern SC | 14:00 01/01 | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="Australia A-League",Western Sydney Wanderers FC vs Macarthur FC | 15:00 01/01 | Server 1
-https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9054259e823c101ccfe523cd527c2e5b.png" group-title="Australia A-League",Western Sydney Wanderers FC vs Macarthur FC | 15:00 01/01 | Server 2
-https://live2.zktsva.app/live/432017.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0ae228b68fbaf8bb4accc5fafe482a43.png" group-title="English Football League Championship",Millwall vs Wolverhampton Wanderers | 19:30 01/01 | Server 1
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0ae228b68fbaf8bb4accc5fafe482a43.png" group-title="English Football League Championship",Millwall vs Wolverhampton Wanderers | 19:30 01/01 | Server 2
