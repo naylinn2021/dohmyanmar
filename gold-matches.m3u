@@ -239,22 +239,46 @@ https://live2.zktsva.app/live/307240.flv
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ffedc80007e84cc7a80f4e483952bcea.png" group-title="French Ligue 1",Toulouse FC vs Angers SCO | 03:00 03/01 | Server 2
 https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/eb94d405064044c0954f1ea4db301288.png" group-title="French Ligue 1",Troyes vs Stade Rennais FC | 03:00 03/01 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/eb94d405064044c0954f1ea4db301288.png" group-title="French Ligue 1",Troyes vs Stade Rennais FC | 03:00 03/01 | Server 2
+https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4cafa9091c17436c940653e5d9982aed.png" group-title="Spanish La Liga",RCD Espanyol de Barcelona vs FC Barcelona | 03:00 03/01 | Server 1
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4cafa9091c17436c940653e5d9982aed.png" group-title="Spanish La Liga",RCD Espanyol de Barcelona vs FC Barcelona | 03:00 03/01 | Server 2
 https://live2.zktsva.app/live/126492.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="Portuguese Primeria Liga",Sporting CP vs Santa Clara | 03:30 03/01 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png" group-title="Portuguese Primeria Liga",Sporting CP vs Santa Clara | 03:30 03/01 | Server 2
+https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="Australia A-League",Melbourne Victory vs Perth Glory | 13:00 03/01 | Server 1
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="Australia A-League",Melbourne Victory vs Perth Glory | 13:00 03/01 | Server 2
 https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9ede3e338ae946a3d257ff8d65449c6e.png" group-title="Chinese Hong Kong Premier League",Hong Kong Football Club vs Southern District | 15:30 03/01 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9ede3e338ae946a3d257ff8d65449c6e.png" group-title="Chinese Hong Kong Premier League",Hong Kong Football Club vs Southern District | 15:30 03/01 | Server 2
+https://live2.zktsva.app/live/306290.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d1bba4fe3e0e715cf55d89f74aa65bd2.png" group-title="Myanmar Professional League",Yadanarbon FC vs Chinland FC | 16:00 03/01 | Server 1
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d1bba4fe3e0e715cf55d89f74aa65bd2.png" group-title="Myanmar Professional League",Yadanarbon FC vs Chinland FC | 16:00 03/01 | Server 2
 https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/406ca14f2a4772451935dac64313c574.png" group-title="Myanmar Professional League",Myawady vs Thitsar Arman FC | 16:30 03/01 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/406ca14f2a4772451935dac64313c574.png" group-title="Myanmar Professional League",Myawady vs Thitsar Arman FC | 16:30 03/01 | Server 2
+https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9eec5ce9b0aa3a7010cf0de17509948a.png" group-title="Vietnam National Cup",SHB Da Nang vs Thep Can Tho | 18:00 03/01 | Server 1
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9eec5ce9b0aa3a7010cf0de17509948a.png" group-title="Vietnam National Cup",SHB Da Nang vs Thep Can Tho | 18:00 03/01 | Server 2
 https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png" group-title="Vietnam National Cup",Ninh Binh FC vs Hung Yen | 18:00 03/01 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png" group-title="Vietnam National Cup",Ninh Binh FC vs Hung Yen | 18:00 03/01 | Server 2
+https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="Italian Serie A",Inter Milan vs Sassuolo | 18:30 03/01 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png" group-title="Italian Serie A",Inter Milan vs Sassuolo | 18:30 03/01 | Server 2
+https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="Scottish Premiership",Rangers F.C. vs Celtic FC | 19:00 03/01 | Server 1
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="Scottish Premiership",Rangers F.C. vs Celtic FC | 19:00 03/01 | Server 2
@@ -275,6 +299,18 @@ https://live2.zktsva.app/live/931452.flv
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png" group-title="Vietnam National Cup",The Cong-Viettel vs Ho Chi Minh City | 19:15 03/01 | Server 2
 https://live2.zktsva.app/live/741294.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png" group-title="Spanish La Liga",Villarreal CF vs Sevilla FC | 20:00 03/01 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c23f7906c95f439eafebb8575c30e7e3.png" group-title="Spanish La Liga",Villarreal CF vs Sevilla FC | 20:00 03/01 | Server 2
+https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cd6fd11fd9ca07c46747cb03b87f4dbb.png" group-title="Spanish Segunda Division",Cordoba vs Andorra CF | 20:00 03/01 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cd6fd11fd9ca07c46747cb03b87f4dbb.png" group-title="Spanish Segunda Division",Cordoba vs Andorra CF | 20:00 03/01 | Server 2
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/facf1e6e177848b3ac6a9405f2493c33.png" group-title="Italian Serie A",Udinese vs Atalanta | 21:00 03/01 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/facf1e6e177848b3ac6a9405f2493c33.png" group-title="Italian Serie A",Udinese vs Atalanta | 21:00 03/01 | Server 2
+https://live2.zktsva.app/live/795819.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1c6cbee0ec814ae9bd3748ecaadf2cd9.png" group-title="Italian Serie A",Como vs Lecce | 21:00 03/01 | Server 1
 https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1c6cbee0ec814ae9bd3748ecaadf2cd9.png" group-title="Italian Serie A",Como vs Lecce | 21:00 03/01 | Server 2
@@ -295,6 +331,10 @@ https://live2.zktsva.app/live/303098.flv
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png" group-title="Spanish La Liga",Real Madrid vs Getafe | 22:15 03/01 | Server 2
 https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13ad117ddb310052841244f0d1ed3c1e.png" group-title="Spanish Segunda Division",Cadiz CF vs Albacete Balompié SAD | 22:15 03/01 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13ad117ddb310052841244f0d1ed3c1e.png" group-title="Spanish Segunda Division",Cadiz CF vs Albacete Balompié SAD | 22:15 03/01 | Server 2
+https://live2.zktsva.app/live/796315.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ee5b1bcc98e7232350988a477974fb26.png" group-title="Portuguese Primeria Liga",Moreirense vs Viseu | 22:30 03/01 | Server 1
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ee5b1bcc98e7232350988a477974fb26.png" group-title="Portuguese Primeria Liga",Moreirense vs Viseu | 22:30 03/01 | Server 2
