@@ -1,12 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png" group-title="English Football League Championship",Burnley vs Sheffield United | LIVE | Hiệp 2: 73' | Server 1
-https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png" group-title="English Football League Championship",Burnley vs Sheffield United | LIVE | Hiệp 2: 73' | Server 2
-https://live2.zktsva.app/live/301238.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4aa578d66de64e7cb0d61073529bcb07.png" group-title="English Premier League",Leeds United vs Everton | 03:00 02/01 | Server 1
-https://live2.zktsva.app/live/126492.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4aa578d66de64e7cb0d61073529bcb07.png" group-title="English Premier League",Leeds United vs Everton | 03:00 02/01 | Server 2
-https://live2.zktsva.app/live/126492.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bd2e5251a95a8006067d443d020d64e8.png" group-title="Australia A-League",Wellington Phoenix vs Newcastle Jets | 11:00 02/01 | Server 1
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bd2e5251a95a8006067d443d020d64e8.png" group-title="Australia A-League",Wellington Phoenix vs Newcastle Jets | 11:00 02/01 | Server 2
@@ -287,3 +279,87 @@ https://live2.zktsva.app/live/931452.flv
 https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png" group-title="English Premier League",Manchester City vs Tottenham Hotspur | 23:30 03/01 | Server 4
 https://live2.zktsva.app/live/126492.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4bcaf303d62c48df9e94380c0d8981a2.png" group-title="Italian Serie A",Parma vs Napoli | 00:00 04/01 | Server 1
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4bcaf303d62c48df9e94380c0d8981a2.png" group-title="Italian Serie A",Parma vs Napoli | 00:00 04/01 | Server 2
+https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png" group-title="Spanish La Liga",Malaga vs Elche CF | 00:30 04/01 | Server 1
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png" group-title="Spanish La Liga",Malaga vs Elche CF | 00:30 04/01 | Server 2
+https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0747bed6010b493bbb243d7aaeb7e4a0.png" group-title="Spanish La Liga",Racing Santander vs Athletic Club | 00:30 04/01 | Server 1
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0747bed6010b493bbb243d7aaeb7e4a0.png" group-title="Spanish La Liga",Racing Santander vs Athletic Club | 00:30 04/01 | Server 2
+https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/eff9bb17ae54a84068dfc3b9f1f628cb.png" group-title="Spanish Segunda Division",UD Las Palmas vs Tenerife | 00:30 04/01 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/eff9bb17ae54a84068dfc3b9f1f628cb.png" group-title="Spanish Segunda Division",UD Las Palmas vs Tenerife | 00:30 04/01 | Server 2
+https://live2.zktsva.app/live/795819.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/21551996567bcd206ee574043d509a84.png" group-title="Spanish Segunda Division",Real Oviedo vs Castellon | 00:30 04/01 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/21551996567bcd206ee574043d509a84.png" group-title="Spanish Segunda Division",Real Oviedo vs Castellon | 00:30 04/01 | Server 2
+https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png" group-title="Portuguese Cup",Gil Vicente vs Sporting Braga | 01:00 04/01 | Server 1
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png" group-title="Portuguese Cup",Gil Vicente vs Sporting Braga | 01:00 04/01 | Server 2
+https://live2.zktsva.app/live/741294.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/eb20b43a3e12a15bb8e10d8deb15fd0d.png" group-title="Algerian Ligue Professionnelle 1",MC Alger vs CR Belouizdad | 02:00 04/01 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/eb20b43a3e12a15bb8e10d8deb15fd0d.png" group-title="Algerian Ligue Professionnelle 1",MC Alger vs CR Belouizdad | 02:00 04/01 | Server 2
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/de1764657d2642e0893928e7ed86a19c.png" group-title="Italian Serie A",Bologna vs Juventus | 02:45 04/01 | Server 1
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/de1764657d2642e0893928e7ed86a19c.png" group-title="Italian Serie A",Bologna vs Juventus | 02:45 04/01 | Server 2
+https://live2.zktsva.app/live/931452.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png" group-title="French Ligue 1",RC Lens vs Paris Saint Germain | 02:45 04/01 | Server 1
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png" group-title="French Ligue 1",RC Lens vs Paris Saint Germain | 02:45 04/01 | Server 2
+https://live2.zktsva.app/live/304565.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png" group-title="Spanish La Liga",RC Celta vs RC Deportivo | 03:00 04/01 | Server 1
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png" group-title="Spanish La Liga",RC Celta vs RC Deportivo | 03:00 04/01 | Server 2
+https://live2.zktsva.app/live/432017.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdef90456d2a2eee09976c558457aec7.png" group-title="Spanish Segunda Division",RCD Mallorca vs Sporting Gijon | 03:00 04/01 | Server 1
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fdef90456d2a2eee09976c558457aec7.png" group-title="Spanish Segunda Division",RCD Mallorca vs Sporting Gijon | 03:00 04/01 | Server 2
+https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png" group-title="Portuguese Primeria Liga",Vitoria Guimaraes vs Rio Ave | 03:30 04/01 | Server 1
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png" group-title="Portuguese Primeria Liga",Vitoria Guimaraes vs Rio Ave | 03:30 04/01 | Server 2
+https://live2.zktsva.app/live/289650.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png" group-title="Costa Rica Primera Division",Deportivo Saprissa vs CS Cartagines | 05:00 04/01 | Server 1
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png" group-title="Costa Rica Primera Division",Deportivo Saprissa vs CS Cartagines | 05:00 04/01 | Server 2
+https://live2.zktsva.app/live/306290.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47751f681935a504ad45c35e813c6baf.png" group-title="Myanmar Professional League",ISPE FC vs Ayeyawady united | 16:30 04/01 | Server 1
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47751f681935a504ad45c35e813c6baf.png" group-title="Myanmar Professional League",ISPE FC vs Ayeyawady united | 16:30 04/01 | Server 2
+https://live2.zktsva.app/live/795819.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png" group-title="Saudi Arabia Division 1",Al-Raed SFC vs Al-Orobah FC | 19:25 04/01 | Server 1
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png" group-title="Saudi Arabia Division 1",Al-Raed SFC vs Al-Orobah FC | 19:25 04/01 | Server 2
+https://live2.zktsva.app/live/931452.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png" group-title="Saudi Arabia Division 1",Al-Jandal vs Al Najma(KSA) | 19:35 04/01 | Server 1
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png" group-title="Saudi Arabia Division 1",Al-Jandal vs Al Najma(KSA) | 19:35 04/01 | Server 2
+https://live2.zktsva.app/live/301263.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png" group-title="Saudi Arabia Division 1",Al Okhdood vs Al-Tai | 19:50 04/01 | Server 1
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png" group-title="Saudi Arabia Division 1",Al Okhdood vs Al-Tai | 19:50 04/01 | Server 2
+https://live2.zktsva.app/live/796315.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/27d74dd45a5374da142edbe28bef2235.png" group-title="Malaysian Super League",Star City Football Club vs Sabah FC | 20:00 04/01 | Server 1
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/27d74dd45a5374da142edbe28bef2235.png" group-title="Malaysian Super League",Star City Football Club vs Sabah FC | 20:00 04/01 | Server 2
+https://live2.zktsva.app/live/303098.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png" group-title="Indian League Division 1",Nagaland vs Rajasthan United FC | 20:00 04/01 | Server 1
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png" group-title="Indian League Division 1",Nagaland vs Rajasthan United FC | 20:00 04/01 | Server 2
+https://live2.zktsva.app/live/301238.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png" group-title="Egyptian Premier League",Pyramids FC vs El Mokawloon El Arab | 22:00 04/01 | Server 1
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png" group-title="Egyptian Premier League",Pyramids FC vs El Mokawloon El Arab | 22:00 04/01 | Server 2
+https://live2.zktsva.app/live/307240.flv
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/992f94f20f0b09f361394f3564698ce3.png" group-title="Algerian Ligue Professionnelle 1",ES Setif vs USM Alger | 23:45 04/01 | Server 1
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/992f94f20f0b09f361394f3564698ce3.png" group-title="Algerian Ligue Professionnelle 1",ES Setif vs USM Alger | 23:45 04/01 | Server 2
+https://live2.zktsva.app/live/289650.flv
