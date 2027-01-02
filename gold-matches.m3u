@@ -1,23 +1,15 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bd2e5251a95a8006067d443d020d64e8.png" group-title="Australia A-League",Wellington Phoenix vs Newcastle Jets | 11:00 02/01 | Server 1
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bd2e5251a95a8006067d443d020d64e8.png" group-title="Australia A-League",Wellington Phoenix vs Newcastle Jets | 11:00 02/01 | Server 2
-https://live2.zktsva.app/live/741294.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/64f6d95d32cb430272a5a69e1288b5cc.png" group-title="Australia W-League",Sydney FC Women vs Brisbane Roar Women | 12:50 02/01 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/64f6d95d32cb430272a5a69e1288b5cc.png" group-title="Australia W-League",Sydney FC Women vs Brisbane Roar Women | LIVE | Hiệp 2: 61' | Server 1
 https://live2.zktsva.app/live/432017.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/64f6d95d32cb430272a5a69e1288b5cc.png" group-title="Australia W-League",Sydney FC Women vs Brisbane Roar Women | 12:50 02/01 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/64f6d95d32cb430272a5a69e1288b5cc.png" group-title="Australia W-League",Sydney FC Women vs Brisbane Roar Women | LIVE | Hiệp 2: 61' | Server 2
 https://live2.zktsva.app/live/432017.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd8ad42f4f7a3b8cbe094e6d166a0b2c.png" group-title="Australia W-League",Canberra United Women vs Melbourne Victory Women | 13:00 02/01 | Server 1
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fd8ad42f4f7a3b8cbe094e6d166a0b2c.png" group-title="Australia W-League",Canberra United Women vs Melbourne Victory Women | 13:00 02/01 | Server 2
-https://live2.zktsva.app/live/306290.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2cbde39fd9624cdc34557182ba6ea18.png" group-title="Chinese Hong Kong Premier League",Eastern District vs Lee Man | 14:00 02/01 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2cbde39fd9624cdc34557182ba6ea18.png" group-title="Chinese Hong Kong Premier League",Eastern District vs Lee Man | LIVE | Hiệp 1: 6' | Server 1
 https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2cbde39fd9624cdc34557182ba6ea18.png" group-title="Chinese Hong Kong Premier League",Eastern District vs Lee Man | 14:00 02/01 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b2cbde39fd9624cdc34557182ba6ea18.png" group-title="Chinese Hong Kong Premier League",Eastern District vs Lee Man | LIVE | Hiệp 1: 6' | Server 2
 https://live2.zktsva.app/live/307240.flv
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="Australia W-League",WS Wanderers Women vs Adelaide United Women | 14:00 02/01 | Server 1
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="Australia W-League",WS Wanderers Women vs Adelaide United Women | LIVE | Hiệp 1: 6' | Server 1
 https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="Australia W-League",WS Wanderers Women vs Adelaide United Women | 14:00 02/01 | Server 2
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png" group-title="Australia W-League",WS Wanderers Women vs Adelaide United Women | LIVE | Hiệp 1: 6' | Server 2
 https://live2.zktsva.app/live/931452.flv
 #EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png" group-title="Myanmar Professional League",Shan United vs Yangon City | 15:30 02/01 | Server 1
 https://live2.zktsva.app/live/795819.m3u8
